@@ -142,3 +142,5 @@ html{scroll-behavior:auto}
 
 /* 히어로 슬라이드 6개: 모바일 탭 줄바꿈 */
 @media(max-width:560px){.hero-tabs{gap:6px}.hero-tabs button,.hero-tabs button:nth-child(5){font-size:10px;overflow-wrap:anywhere}}
+
+.about-visual picture{display:block;height:100%}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jb2b.co.kr/sitemap.xml
