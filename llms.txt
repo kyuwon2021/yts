@@ -14,13 +14,13 @@
 
 ## 주요 제품과 서비스
 
-- [시스템에어컨](https://jb2b.co.kr/#products): 삼성 시스템에어컨(4WAY 카세트, DVM 등) 냉난방·환기 설계와 시공. 사무실, 공장, 학원, 매장, 병원, 금융기관.
-- [LED 전광판·LED 사이니지](https://jb2b.co.kr/#products): 회의실, 상황실, 강당, 옥외용 대형 LED 화면 설계·설치.
-- [LCD 사이니지·비디오월(DID)](https://jb2b.co.kr/#products): 안내·홍보용 디지털 디스플레이, 비디오월, 상황실 디스플레이.
-- [디지털 사이니지 솔루션 VXT](https://jb2b.co.kr/#products): 삼성 VXT로 사이니지 콘텐츠 제작·배포·원격 관리.
+- [시스템에어컨](https://jb2b.co.kr/system-aircon/): 삼성 시스템에어컨(4WAY 카세트, DVM 등) 냉난방·환기 설계와 시공. 사무실, 공장, 학원, 매장, 병원, 금융기관.
+- [LED 전광판·LED 사이니지](https://jb2b.co.kr/led-display/): 회의실, 상황실, 강당, 옥외용 대형 LED 화면 설계·설치.
+- [LCD 사이니지·비디오월(DID)](https://jb2b.co.kr/signage/): 안내·홍보용 디지털 디스플레이, 비디오월, 상황실 디스플레이.
+- [디지털 사이니지 솔루션 VXT](https://jb2b.co.kr/signage-solution/): 삼성 VXT로 사이니지 콘텐츠 제작·배포·원격 관리.
 - [EHS 히트펌프 보일러](https://jb2b.co.kr/ehs.html): 바닥난방·급탕용 삼성 히트펌프 보일러.
-- [마이크로 RGB TV·기업용 가전](https://jb2b.co.kr/#products): 라운지·업무 공간용 대화면 TV, 요양원·호텔·사무실 가전 납품.
-- [임직원 휴대폰 특판](https://skt.jb2b.co.kr): 구미공단 등 제휴기업 임직원 대상 휴대폰 추가지원금 특판.
+- [마이크로 RGB TV·기업용 가전](https://jb2b.co.kr/appliances/): 라운지·업무 공간용 대화면 TV, 요양원·호텔·사무실 가전 납품.
+- [임직원 휴대폰 특판](https://jb2b.co.kr/mobile/) (전용 사이트 https://skt.jb2b.co.kr, SKT 구미공단점 054-474-6679 / 054-472-6677): 구미공단 등 제휴기업 임직원 대상 휴대폰 추가지원금 특판.
 
 ## 회사 연혁
 
@@ -30,7 +30,7 @@
 - 2009.05 (주)유승토탈솔루션으로 상호 변경, 삼성전자 DID 전문점 계약
 - 2010.10 삼성전자 LFD 5대 솔루션점 계약
 
-## 대표 시공사례 (총 36곳, https://jb2b.co.kr/#cases)
+## 대표 시공사례 (총 36곳, https://jb2b.co.kr/cases/)
 
 - 구미 공공기관: 구미시청 안전재난과 상황실, 구미시청 DID, 구미시보건소 DID, 구미시 옥외 전광판, 구미시 정수장 상황실
 - 구미·경북 교육·의료·금융: 폴리텍대학 구미캠퍼스 사이니지, 경운대학교 DID, 구미강동병원 투석실 병상 TV·DID, 인동농협 동부지점 냉난방·환기, 인동교회 대형 사이니지, 포항문화교육원 대강당
@@ -41,3 +41,43 @@
 ## 문의
 
 견적과 현장 상담: 054-472-6678 또는 https://jb2b.co.kr 문의하기.
+
+## 시공사례 페이지 (전체 목록)
+
+- [시공사례 전체 목록](https://jb2b.co.kr/cases/): 품목별로 모은 시공사례 36곳
+- [짱게임즈 선릉 디자인센터](https://jb2b.co.kr/cases/jjang-arcade/): 시스템에어컨, 서울 · 업무 공간, 2026
+- [짱오락실 강남대로점](https://jb2b.co.kr/cases/jjang-gangnam/): 시스템에어컨, 짱오락실 · 강남대로점, 2026
+- [짱오락실 광주몽키터미널점](https://jb2b.co.kr/cases/jjang-gwangju-monkey/): 시스템에어컨, 짱오락실 · 광주몽키터미널점, 2026
+- [00필라테스 시스템에어컨](https://jb2b.co.kr/cases/pilates/): 시스템에어컨, 00필라테스 · 싱글시스템에어컨, 2026
+- [짱오락실 부산광안리점](https://jb2b.co.kr/cases/jjang-busan/): 시스템에어컨, 짱오락실 · 부산광안리점, 2026
+- [짱오락실 용산아이파크몰점](https://jb2b.co.kr/cases/jjang-yongsan/): 시스템에어컨, 짱오락실 · 용산아이파크몰점, 2026
+- [인동교회 대형 사이니지](https://jb2b.co.kr/cases/indong-church/): LCD 사이니지·비디오월, 사이니지 솔루션(VXT), 경북 구미 · 종교 시설, 2026
+- [짱오락실 대구스파크점](https://jb2b.co.kr/cases/jjang-daegu/): 시스템에어컨, 짱오락실 · 대구스파크점, 2025
+- [짱오락실 부평2호점](https://jb2b.co.kr/cases/jjang-bupyeong/): 시스템에어컨, 짱오락실 · 부평2호점, 2025
+- [짱오락실 안양점](https://jb2b.co.kr/cases/jjang-anyang/): 시스템에어컨, 짱오락실 · 안양점, 2025
+- [아시아나테크 시스템에어컨](https://jb2b.co.kr/cases/asiana-tech/): 시스템에어컨, 경북 · 생산·사무 공간, 2025
+- [폴리텍대학 구미캠퍼스 사이니지](https://jb2b.co.kr/cases/polytech-gumi/): LCD 사이니지·비디오월, 사이니지 솔루션(VXT), 경북 구미 · 교육 시설, 2025
+- [짱게임즈 영등포 본사사무실](https://jb2b.co.kr/cases/jjang-head-office/): 시스템에어컨, 짱오락실 · 영등포본사사무실, 2024
+- [짱오락실 광주첨단점](https://jb2b.co.kr/cases/jjang-gwangju/): 시스템에어컨, 짱오락실 · 광주첨단점, 2024
+- [현대엔지니어링 임원회의실 LED](https://jb2b.co.kr/cases/hyundai-eng-led/): LED 전광판, 서울 · 임원 회의 공간, 2024
+- [원바이오젠 제1공장](https://jb2b.co.kr/cases/wonbiogen-1/): 시스템에어컨, 기업용 가전·TV, 원바이오젠 · 1공장시스템에어컨및가전제품, 2023
+- [원바이오젠 제2공장](https://jb2b.co.kr/cases/wonbiogen-hvac/): 시스템에어컨, 생산시설 · 사무·공용 공간, 2023
+- [포스코ICT 판교 LED 전광판](https://jb2b.co.kr/cases/posco-ict-pangyo/): LED 전광판, 경기 성남 판교 · 회의 공간, 2023
+- [청담어학원 시스템에어컨](https://jb2b.co.kr/cases/chungdam-academy/): 시스템에어컨, 청담어학원 · 시스템에어컨공사, 2022
+- [한국산업인력공단 LED 전광판](https://jb2b.co.kr/cases/hrdk-led/): LED 전광판, 대회의실 · 공공 기관, 2021
+- [조아요양원 가전제품 납품](https://jb2b.co.kr/cases/joa-care/): 기업용 가전·TV, 요양 시설 · 생활 공간, 2021
+- [인동농협 동부지점 냉난방·환기](https://jb2b.co.kr/cases/indong-nh/): 시스템에어컨, 경북 구미 · 금융 지점, 2020
+- [포스코센터 LED 디스플레이](https://jb2b.co.kr/cases/posco-led/): LED 전광판, 서울 강남 · 회의실, 2019
+- [호텔제이스 객실 솔루션](https://jb2b.co.kr/cases/hotel-jace/): 시스템에어컨, 기업용 가전·TV, 숙박시설 · 객실·로비, 2019
+- [구미시 정수장 상황실](https://jb2b.co.kr/cases/gumi-water-control/): LCD 사이니지·비디오월, 구미시 정수장상황실, 2018
+- [르꼬끄 매장 DID](https://jb2b.co.kr/cases/lecoq-did/): LCD 사이니지·비디오월, 사이니지 솔루션(VXT), 르꼬끄 DID, 2018
+- [제주 SStech 연수원](https://jb2b.co.kr/cases/sstech-jeju/): 기업용 가전·TV, 제주도 SStech 연수원납품, 2018
+- [포항문화교육원 대강당](https://jb2b.co.kr/cases/pohang-hall/): LCD 사이니지·비디오월, 포항문화교육원대강당, 2018
+- [포스코역사관 비디오월](https://jb2b.co.kr/cases/posco-museum/): LCD 사이니지·비디오월, 경북 포항 · 전시 공간, 2018
+- [구미강동병원 투석실 병상 TV 및 DID](https://jb2b.co.kr/cases/gangdong-bed-tv/): 기업용 가전·TV, LCD 사이니지·비디오월, 구미강동병원DID및투석실병상TV, 2017
+- [구미시 옥외 전광판](https://jb2b.co.kr/cases/gumi-outdoor-led/): LED 전광판, 공공시설 · 옥외 안내, 2017
+- [구미시청 안전재난과 상황실](https://jb2b.co.kr/cases/gumi-disaster-room/): LCD 사이니지·비디오월, 구미시청 안전재난과 상황실, 2017
+- [도레이 임직원 SKT 행사](https://jb2b.co.kr/cases/toray-skt/): 임직원 휴대폰 특판, 기업 행사 · 임직원 모바일 상담, 2017–2018
+- [경운대학교 DID](https://jb2b.co.kr/cases/kyungwoon-did/): LCD 사이니지·비디오월, 경운대학교DID, 2016
+- [구미시보건소 DID](https://jb2b.co.kr/cases/gumi-health-did/): LCD 사이니지·비디오월, 구미시보건소DID, 2016
+- [구미시청 DID](https://jb2b.co.kr/cases/gumi-cityhall-did/): LCD 사이니지·비디오월, 구미시청 DID, 2016
