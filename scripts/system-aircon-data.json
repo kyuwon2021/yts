@@ -1,0 +1,9147 @@
+{
+ "checked": "2026-12-21",
+ "pages": [
+  {
+   "id": "dvms",
+   "label": "대형건물용",
+   "url": "https://www.samsung.com/sec/business/dvms/all-dvms/",
+   "samsungCount": 10,
+   "samsungModels": 68,
+   "listCount": 10
+  },
+  {
+   "id": "single",
+   "label": "중소건물용",
+   "url": "https://www.samsung.com/sec/business/cooling-single/all-cooling-single/",
+   "samsungCount": 23,
+   "samsungModels": 117,
+   "listCount": 23
+  },
+  {
+   "id": "resi",
+   "label": "주거용",
+   "url": "https://www.samsung.com/sec/business/cooling-for-residential/all-cooling-for-residential/",
+   "samsungCount": 25,
+   "samsungModels": 83,
+   "listCount": 25
+  },
+  {
+   "id": "ehs",
+   "label": "바닥난방/급탕 솔루션",
+   "url": "https://www.samsung.com/sec/business/heat-pump-boilers/all-heat-pump-boilers/",
+   "samsungCount": 2,
+   "samsungModels": 8,
+   "listCount": 2
+  },
+  {
+   "id": "vent",
+   "label": "환기 솔루션",
+   "url": "https://www.samsung.com/sec/business/ventilations/all-ventilations/",
+   "samsungCount": 3,
+   "samsungModels": 10,
+   "listCount": 3
+  },
+  {
+   "id": "central",
+   "label": "중앙공조",
+   "url": "https://www.samsung.com/sec/business/central-air-conditionings/all-central-air-conditionings/",
+   "samsungCount": 8,
+   "samsungModels": 28,
+   "listCount": 8
+  },
+  {
+   "id": "cold",
+   "label": "콜드체인 시스템",
+   "url": "https://www.samsung.com/sec/business/Cold_Chain_System/all-Cold_Chain_System/",
+   "samsungCount": 2,
+   "samsungModels": 5,
+   "listCount": 2
+  },
+  {
+   "id": "sol",
+   "label": "솔루션",
+   "url": "https://www.samsung.com/sec/business/system-air-conditioners/",
+   "samsungCount": 4,
+   "samsungModels": 4,
+   "listCount": 4,
+   "gnbOnly": true
+  }
+ ],
+ "groups": [
+  {
+   "id": "dvms0",
+   "page": "dvms",
+   "name": "유형",
+   "items": [
+    {
+     "v": "dvms-outdoor",
+     "label": "실외기",
+     "samsung": 6
+    },
+    {
+     "v": "dvms-indoor",
+     "label": "실내기",
+     "samsung": 4
+    }
+   ]
+  },
+  {
+   "id": "dvms1",
+   "page": "dvms",
+   "name": "실외기 유형",
+   "items": [
+    {
+     "v": "dvm-s",
+     "label": "DVM S",
+     "samsung": 4
+    },
+    {
+     "v": "dvm-s-geo-water",
+     "label": "DVM S GEO/WATER",
+     "samsung": 1
+    },
+    {
+     "v": "ghp",
+     "label": "GHP",
+     "samsung": 1
+    }
+   ]
+  },
+  {
+   "id": "dvms2",
+   "page": "dvms",
+   "name": "실내기 유형",
+   "items": [
+    {
+     "v": "c360",
+     "label": "천장형 360",
+     "samsung": 0
+    },
+    {
+     "v": "cassette-wind-free",
+     "label": "천장형 카세트(무풍)",
+     "samsung": 2
+    },
+    {
+     "v": "ceiling-duct",
+     "label": "천장매립 덕트형",
+     "samsung": 1
+    },
+    {
+     "v": "floor",
+     "label": "바닥 상치형",
+     "samsung": 1
+    }
+   ]
+  },
+  {
+   "id": "dvms3",
+   "page": "dvms",
+   "name": "냉/난방",
+   "items": [
+    {
+     "v": "cool-heat",
+     "label": "냉/난방 겸용",
+     "samsung": 6
+    }
+   ]
+  },
+  {
+   "id": "dvms4",
+   "page": "dvms",
+   "name": "카세트 유형",
+   "items": [
+    {
+     "v": "1-way",
+     "label": "1 Way",
+     "samsung": 0
+    },
+    {
+     "v": "4-way_single",
+     "label": "4 Way (싱글)",
+     "samsung": 1
+    },
+    {
+     "v": "4-way_multi",
+     "label": "4 Way (멀티)",
+     "samsung": 1
+    }
+   ]
+  },
+  {
+   "id": "single0",
+   "page": "single",
+   "name": "유형",
+   "items": [
+    {
+     "v": "cooling-single-outdoor",
+     "label": "실외기",
+     "samsung": 2
+    },
+    {
+     "v": "cooling-single-indoor",
+     "label": "실내기",
+     "samsung": 19
+    }
+   ]
+  },
+  {
+   "id": "single1",
+   "page": "single",
+   "name": "실외기 유형",
+   "items": [
+    {
+     "v": "dvm-s-eco",
+     "label": "DVM S Eco",
+     "samsung": 2
+    }
+   ]
+  },
+  {
+   "id": "single2",
+   "page": "single",
+   "name": "실내기 유형",
+   "items": [
+    {
+     "v": "360",
+     "label": "천장형 360",
+     "samsung": 1
+    },
+    {
+     "v": "cassette",
+     "label": "천장형 카세트",
+     "samsung": 9
+    },
+    {
+     "v": "cassette-wind-free",
+     "label": "천장형 카세트(무풍)",
+     "samsung": 8
+    },
+    {
+     "v": "ceiling",
+     "label": "천장형 실링",
+     "samsung": 1
+    },
+    {
+     "v": "stand",
+     "label": "스탠드형",
+     "samsung": 8
+    },
+    {
+     "v": "other",
+     "label": "기타",
+     "samsung": 3
+    },
+    {
+     "v": "wall-mount",
+     "label": "벽걸이형",
+     "samsung": 0
+    }
+   ]
+  },
+  {
+   "id": "single3",
+   "page": "single",
+   "name": "냉/난방",
+   "items": [
+    {
+     "v": "cool-heat",
+     "label": "냉/난방 겸용",
+     "samsung": 15
+    },
+    {
+     "v": "cool-only",
+     "label": "냉방 전용",
+     "samsung": 4
+    }
+   ]
+  },
+  {
+   "id": "single4",
+   "page": "single",
+   "name": "카세트 유형",
+   "items": [
+    {
+     "v": "1-way",
+     "label": "1 Way",
+     "samsung": 3
+    },
+    {
+     "v": "4-way",
+     "label": "4 Way",
+     "samsung": 5
+    }
+   ]
+  },
+  {
+   "id": "single5",
+   "page": "single",
+   "name": "사용전원",
+   "items": [
+    {
+     "v": "220v-1-phase",
+     "label": "일반 전원 (220V, 단상)",
+     "samsung": 5
+    },
+    {
+     "v": "380v-3-phase",
+     "label": "공장 전원 (380V, 3상)",
+     "samsung": 2
+    }
+   ]
+  },
+  {
+   "id": "resi0",
+   "page": "resi",
+   "name": "유형",
+   "items": [
+    {
+     "v": "cooling-for-residential-outdoor",
+     "label": "실외기",
+     "samsung": 7
+    },
+    {
+     "v": "cooling-for-residential-indoor",
+     "label": "실내기",
+     "samsung": 12
+    },
+    {
+     "v": "dehumidifiers",
+     "label": "제습기",
+     "samsung": 1
+    },
+    {
+     "v": "cooling-for-residential-other",
+     "label": "기타",
+     "samsung": 5
+    }
+   ]
+  },
+  {
+   "id": "resi1",
+   "page": "resi",
+   "name": "실외기 유형",
+   "items": [
+    {
+     "v": "general-housing",
+     "label": "아파트/주택용",
+     "samsung": 3
+    },
+    {
+     "v": "complex-building",
+     "label": "주상복합용",
+     "samsung": 1
+    },
+    {
+     "v": "renewal",
+     "label": "리뉴얼 전용",
+     "samsung": 1
+    }
+   ]
+  },
+  {
+   "id": "resi2",
+   "page": "resi",
+   "name": "실내기 유형",
+   "items": [
+    {
+     "v": "cassette",
+     "label": "천장형 카세트",
+     "samsung": 0
+    },
+    {
+     "v": "cassette-wind-free",
+     "label": "천장형 카세트(무풍)",
+     "samsung": 9
+    },
+    {
+     "v": "dehumidifiers-erv",
+     "label": "천장형 제습환기",
+     "samsung": 2
+    },
+    {
+     "v": "other",
+     "label": "기타",
+     "samsung": 2
+    },
+    {
+     "v": "wall-mount",
+     "label": "벽걸이형",
+     "samsung": 9
+    }
+   ]
+  },
+  {
+   "id": "resi3",
+   "page": "resi",
+   "name": "냉/난방",
+   "items": [
+    {
+     "v": "cool-heat",
+     "label": "냉/난방 겸용",
+     "samsung": 0
+    },
+    {
+     "v": "cool-only",
+     "label": "냉방 전용",
+     "samsung": 6
+    }
+   ]
+  },
+  {
+   "id": "resi4",
+   "page": "resi",
+   "name": "카세트 유형",
+   "items": [
+    {
+     "v": "1-way",
+     "label": "1 Way",
+     "samsung": 3
+    }
+   ]
+  },
+  {
+   "id": "ehs0",
+   "page": "ehs",
+   "name": "유형",
+   "items": [
+    {
+     "v": "heat-pump-boilers-outdoor",
+     "label": "실외기",
+     "samsung": 0
+    },
+    {
+     "v": "heat-pump-ehs-for-air-heat",
+     "label": "공기열 히트펌프",
+     "samsung": 1
+    }
+   ]
+  },
+  {
+   "id": "vent0",
+   "page": "vent",
+   "name": "용도",
+   "items": [
+    {
+     "v": "commercial",
+     "label": "상업용",
+     "samsung": 1
+    },
+    {
+     "v": "housing",
+     "label": "주거용",
+     "samsung": 1
+    }
+   ]
+  },
+  {
+   "id": "central0",
+   "page": "central",
+   "name": "유형",
+   "items": [
+    {
+     "v": "outdoor",
+     "label": "실외기",
+     "samsung": 1
+    },
+    {
+     "v": "indoor",
+     "label": "실내기",
+     "samsung": 7
+    }
+   ]
+  },
+  {
+   "id": "central1",
+   "page": "central",
+   "name": "사용전원",
+   "items": [
+    {
+     "v": "220v-1-phase",
+     "label": "일반 전원 (220V, 단상)",
+     "samsung": 8
+    },
+    {
+     "v": "380v-3-phase",
+     "label": "공장 전원 (380V, 3상)",
+     "samsung": 1
+    }
+   ]
+  }
+ ],
+ "facts": [
+  [
+   "cool",
+   "냉방 능력"
+  ],
+  [
+   "heat",
+   "난방 능력"
+  ],
+  [
+   "air",
+   "풍량"
+  ],
+  [
+   "dim",
+   "제품 치수"
+  ],
+  [
+   "ref",
+   "냉매"
+  ]
+ ],
+ "products": [
+  {
+   "id": "G000181210",
+   "name": "무풍 4Way 냉난방",
+   "pages": [
+    "dvms",
+    "single"
+   ],
+   "tags": [
+    "dvms0|dvms-indoor",
+    "dvms2|cassette-wind-free",
+    "dvms4|4-way_multi",
+    "single0|cooling-single-indoor",
+    "single2|cassette",
+    "single2|cassette-wind-free",
+    "single3|cool-heat",
+    "single4|4-way",
+    "single5|220v-1-phase"
+   ],
+   "type": {
+    "dvms": [
+     "실내기"
+    ],
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "직바람없이 시원한 무풍냉방",
+    "무풍 지능냉방으로 자동 조절",
+    "인체감지 지능냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comdvms-indoor/am-bn4dbh1/AM052BN4DBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181210",
+     "model": "AM052BN4DBH1",
+     "o": [
+      "5.2 kW",
+      ""
+     ],
+     "img": [
+      "am052bn4dbh1.webp",
+      639,
+      640
+     ],
+     "f": {
+      "cool": "5.20 kW",
+      "heat": "6.00 kW",
+      "air": "15.50/14.00/12.00 CMM",
+      "dim": "840 x 204 x 840 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181211",
+     "model": "AM060BN4DBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "am060bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "6.00 kW",
+      "heat": "6.80 kW",
+      "air": "16.50/15.50/13.00 CMM",
+      "dim": "840 x 204 x 840 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181212",
+     "model": "AM072BN4DBH1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "am072bn4dbh1.webp",
+      561,
+      562
+     ],
+     "f": {
+      "cool": "7.20 kW",
+      "heat": "8.10 kW",
+      "air": "17.50/16.00/14.00 CMM",
+      "dim": "840 x 204 x 840 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181213",
+     "model": "AM083BN4DBH1",
+     "o": [
+      "8.3 kW",
+      ""
+     ],
+     "img": [
+      "am083bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "8.30 kW",
+      "heat": "9.30 kW",
+      "air": "19.50/17.00/16.00 CMM",
+      "dim": "840 x 204 x 840 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181214",
+     "model": "AM100BN4DBH1",
+     "o": [
+      "9.9 kW",
+      ""
+     ],
+     "img": [
+      "am100bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "10.00 kW",
+      "heat": "11.00 kW",
+      "air": "22.00/19.50/17.00 CMM",
+      "dim": "840 x 204 x 840 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181215",
+     "model": "AM110BN4DBH1",
+     "o": [
+      "11.0 kW",
+      ""
+     ],
+     "img": [
+      "am110bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "11.00 kW",
+      "heat": "12.80 kW",
+      "air": "24.00/22.00/20.00 CMM",
+      "dim": "840 x 246 x 840 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181216",
+     "model": "AM130BN4DBH1",
+     "o": [
+      "13.0 kW",
+      ""
+     ],
+     "img": [
+      "am130bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "13.00 kW",
+      "heat": "14.50 kW",
+      "air": "27.00/25.00/22.00 CMM",
+      "dim": "840 x 288 x 840 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181217",
+     "model": "AM145BN4DBH1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "am145bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "14.50 kW",
+      "heat": "16.30 kW",
+      "air": "29.00/27.00/24.00 CMM",
+      "dim": "840 x 288 x 840 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181218",
+     "model": "AM160BN4DBH1",
+     "o": [
+      "16.0 kW",
+      ""
+     ],
+     "img": [
+      "am160bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "16.00 kW",
+      "heat": "18.00 kW",
+      "air": "38.00/35.00/31.00 CMM",
+      "dim": "840 x 288 x 840 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181219",
+     "model": "AM170BN4DBH1",
+     "o": [
+      "17.0 kW",
+      ""
+     ],
+     "img": [
+      "am170bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "17.00 kW",
+      "heat": "19.00 kW",
+      "air": "34.00/29.00/26.00 CMM",
+      "dim": "840 x 372 x 840 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000180647",
+   "name": "DVM S2 고효율 한랭지형",
+   "pages": [
+    "dvms"
+   ],
+   "tags": [
+    "dvms0|dvms-outdoor",
+    "dvms1|dvm-s",
+    "dvms3|cool-heat"
+   ],
+   "type": {
+    "dvms": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "시스템에어컨의 AI 제어 선도",
+    "대용량 열교환기",
+    "혁신적인 기술로 고효율 구현"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comdvms-outdoor/dvm-s2-axvshh1/AM080AXVSHH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000180647",
+     "model": "AM080AXVSHH1",
+     "o": [
+      "23.3 kW",
+      ""
+     ],
+     "img": [
+      "am080axvshh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "23.3 kW",
+      "heat": "26.5 kW",
+      "air": "132 CMM",
+      "dim": "930x1695x765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180648",
+     "model": "AM100AXVSHH1",
+     "o": [
+      "29.0 kW",
+      ""
+     ],
+     "img": [
+      "am100axvshh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "29.0 kW",
+      "heat": "32.6 kW",
+      "air": "157 CMM",
+      "dim": "930x1695x765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180649",
+     "model": "AM120AXVSHH1",
+     "o": [
+      "34.8 kW",
+      ""
+     ],
+     "img": [
+      "am120axvshh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "34.8 kW",
+      "heat": "39.2 kW",
+      "air": "187 CMM",
+      "dim": "930x1695x765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180650",
+     "model": "AM140AXVSHH1",
+     "o": [
+      "40.6 kW",
+      ""
+     ],
+     "img": [
+      "am140axvshh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "40.6 kW",
+      "heat": "45.7 kW",
+      "air": "281 CMM",
+      "dim": "1295x1695x765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180651",
+     "model": "AM160AXVSHH1",
+     "o": [
+      "46.4 kW",
+      ""
+     ],
+     "img": [
+      "am160axvshh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "46.4 kW",
+      "heat": "52.2 kW",
+      "air": "282 CMM",
+      "dim": "1295x1695x765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180652",
+     "model": "AM180AXVSHH1",
+     "o": [
+      "52.2 kW",
+      ""
+     ],
+     "img": [
+      "am180axvshh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "52.2 kW",
+      "heat": "59.1 kW",
+      "air": "282 CMM",
+      "dim": "1295x1695x765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180653",
+     "model": "AM200AXVSHH1",
+     "o": [
+      "58.0 kW",
+      ""
+     ],
+     "img": [
+      "am200axvshh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "58.0 kW",
+      "heat": "63.0 kW",
+      "air": "302 CMM",
+      "dim": "1295x1695x765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180654",
+     "model": "AM220AXVSHH1",
+     "o": [
+      "64.0 kW",
+      ""
+     ],
+     "img": [
+      "am220axvshh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "64.0 kW",
+      "heat": "72.0 kW",
+      "air": "330 CMM",
+      "dim": "1295x1695x765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180655",
+     "model": "AM240AXVSHH1",
+     "o": [
+      "67.5 kW",
+      ""
+     ],
+     "img": [
+      "am240axvshh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "67.5 kW",
+      "heat": "74.0 kW",
+      "air": "344 CMM",
+      "dim": "1295x1695x765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000180586",
+   "name": "무풍 4Way 프리미엄",
+   "pages": [
+    "dvms"
+   ],
+   "tags": [
+    "dvms0|dvms-indoor",
+    "dvms2|cassette-wind-free",
+    "dvms4|4-way_single"
+   ],
+   "type": {
+    "dvms": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "직바람없이 시원한 무풍냉방",
+    "지능 냉방으로 자동 조절",
+    "최대 50 % 에너지 절감"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comdvms-indoor/4way-bn4pbh1/AC060BN4PBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000180586",
+     "model": "AC060BN4PBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ac060bn4pbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "2.00 / 6.00 / 8.00 kW",
+      "heat": "2.10 / 7.20 / 9.50 kW",
+      "air": "실내기 18.0 / 16.0 / 14.0 ㎥/min",
+      "dim": "실내기 840 x 204 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180588",
+     "model": "AC090BN4PBH1",
+     "o": [
+      "9.0 kW",
+      ""
+     ],
+     "img": [
+      "ac090bn4pbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "3.40 / 9.00 / 11.00 kW",
+      "heat": "2.60 / 11.00 / 13.40 kW",
+      "air": "실내기 28.0 / 23.0 / 19.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180589",
+     "model": "AC100BN4PBH1",
+     "o": [
+      "9.9 kW",
+      ""
+     ],
+     "img": [
+      "ac100bn4pbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.10 / 10.00 / 12.50 kW",
+      "heat": "3.90 / 12.90 / 14.50 kW",
+      "air": "실내기 30.0 / 24.0 / 19.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180590",
+     "model": "AC110BN4PBH1",
+     "o": [
+      "11.0 kW",
+      ""
+     ],
+     "img": [
+      "ac110bn4pbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.20 / 11.00 / 13.50 kW",
+      "heat": "4.00 / 13.20 / 15.80 kW",
+      "air": "실내기 30.0 / 24.0 / 19.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180591",
+     "model": "AC130BN4PBH1",
+     "o": [
+      "13.0 kW",
+      ""
+     ],
+     "img": [
+      "ac130bn4pbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.20 / 13.00 / 15.00 kW",
+      "heat": "4.00 / 15.00 / 18.00 kW",
+      "air": "실내기 30.0 / 25.0 / 20.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000180495",
+   "name": "DVM S2 표준형",
+   "pages": [
+    "dvms"
+   ],
+   "tags": [
+    "dvms0|dvms-outdoor",
+    "dvms1|dvm-s",
+    "dvms3|cool-heat"
+   ],
+   "type": {
+    "dvms": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "시스템에어컨의 AI 제어 선도",
+    "대용량 열교환기",
+    "혁신적인 기술로 고효율 구현"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comdvms-outdoor/dvm-s2-axvghh1/AM080AXVGHH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000180495",
+     "model": "AM080AXVGHH1",
+     "o": [
+      "23.3 kW",
+      ""
+     ],
+     "img": [
+      "am080axvghh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "23.30 kW",
+      "heat": "26.50 kW",
+      "air": "133 CMM",
+      "dim": "930 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180496",
+     "model": "AM100AXVGHH1",
+     "o": [
+      "29.0 kW",
+      ""
+     ],
+     "img": [
+      "am100axvghh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "29.00 kW",
+      "heat": "32.60 kW",
+      "air": "158 CMM",
+      "dim": "930 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180497",
+     "model": "AM120AXVGHH1",
+     "o": [
+      "34.8 kW",
+      ""
+     ],
+     "img": [
+      "am120axvghh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "34.80 kW",
+      "heat": "39.20 kW",
+      "air": "178 CMM",
+      "dim": "930 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180498",
+     "model": "AM140AXVGHH1",
+     "o": [
+      "40.6 kW",
+      ""
+     ],
+     "img": [
+      "am140axvghh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "40.60 kW",
+      "heat": "45.70 kW",
+      "air": "201 CMM",
+      "dim": "930 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180499",
+     "model": "AM160AXVGHH1",
+     "o": [
+      "46.4 kW",
+      ""
+     ],
+     "img": [
+      "am160axvghh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "46.40 kW",
+      "heat": "52.20 kW",
+      "air": "307 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180500",
+     "model": "AM180AXVGHH1",
+     "o": [
+      "52.2 kW",
+      ""
+     ],
+     "img": [
+      "am180axvghh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "52.20 kW",
+      "heat": "59.10 kW",
+      "air": "293 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180501",
+     "model": "AM200AXVGHH1",
+     "o": [
+      "58.0 kW",
+      ""
+     ],
+     "img": [
+      "am200axvghh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "58.00 kW",
+      "heat": "63.00 kW",
+      "air": "302 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180502",
+     "model": "AM220AXVGHH1",
+     "o": [
+      "63.8 kW",
+      ""
+     ],
+     "img": [
+      "am220axvghh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "63.80 kW",
+      "heat": "69.30 kW",
+      "air": "330 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180503",
+     "model": "AM240AXVGHH1",
+     "o": [
+      "69.6 kW",
+      ""
+     ],
+     "img": [
+      "am240axvghh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "69.60 kW",
+      "heat": "78.20 kW",
+      "air": "339 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180504",
+     "model": "AM260AXVGHH1",
+     "o": [
+      "75.4 kW",
+      ""
+     ],
+     "img": [
+      "am260axvghh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "75.40 kW",
+      "heat": "81.90 kW",
+      "air": "344 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180505",
+     "model": "AM280AXVGHH1",
+     "o": [
+      "78.4 kW",
+      ""
+     ],
+     "img": [
+      "am280axvghh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "78.40 kW",
+      "heat": "88.20 kW",
+      "air": "344 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180506",
+     "model": "AM300AXVGHH1",
+     "o": [
+      "84.0 kW",
+      ""
+     ],
+     "img": [
+      "am300axvghh1.webp",
+      640,
+      584
+     ],
+     "f": {
+      "cool": "84.0 kW",
+      "heat": "94.5 kW",
+      "air": "377 CMM",
+      "dim": "1,860 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180507",
+     "model": "AM320AXVGHH1",
+     "o": [
+      "89.6 kW",
+      ""
+     ],
+     "img": [
+      "am320axvghh1.webp",
+      640,
+      584
+     ],
+     "f": {
+      "cool": "89.6 kW",
+      "heat": "100.8 kW",
+      "air": "377 CMM",
+      "dim": "1,860 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180508",
+     "model": "AM340AXVGHH1",
+     "o": [
+      "95.2 kW",
+      ""
+     ],
+     "img": [
+      "am340axvghh1.webp",
+      640,
+      584
+     ],
+     "f": {
+      "cool": "95.2 kW",
+      "heat": "107.1 kW",
+      "air": "390 CMM",
+      "dim": "1,860 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000180023",
+   "name": "DVM S2 프레스티지",
+   "pages": [
+    "dvms"
+   ],
+   "tags": [
+    "dvms0|dvms-outdoor",
+    "dvms1|dvm-s",
+    "dvms3|cool-heat"
+   ],
+   "type": {
+    "dvms": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "시스템에어컨의 AI 제어 선도",
+    "대용량 열교환기",
+    "혁신적인 기술로 고효율 구현"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comdvms-outdoor/dvm-s2-axvuhh1/AM080AXVUHH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000180023",
+     "model": "AM080AXVUHH1",
+     "o": [
+      "23.3 kW",
+      ""
+     ],
+     "img": [
+      "am080axvuhh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "23.3 kW",
+      "heat": "26.5 kW",
+      "air": "157 CMM",
+      "dim": "930 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180024",
+     "model": "AM100AXVUHH1",
+     "o": [
+      "29.0 kW",
+      ""
+     ],
+     "img": [
+      "am100axvuhh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "29.0 kW",
+      "heat": "32.6 kW",
+      "air": "173 CMM",
+      "dim": "930 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180025",
+     "model": "AM120AXVUHH1",
+     "o": [
+      "34.8 kW",
+      ""
+     ],
+     "img": [
+      "am120axvuhh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "34.8 kW",
+      "heat": "39.2 kW",
+      "air": "187 CMM",
+      "dim": "930 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180026",
+     "model": "AM140AXVUHH1",
+     "o": [
+      "40.6 kW",
+      ""
+     ],
+     "img": [
+      "am140axvuhh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "40.6 kW",
+      "heat": "45.7 kW",
+      "air": "281 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180027",
+     "model": "AM160AXVUHH1",
+     "o": [
+      "46.4 kW",
+      ""
+     ],
+     "img": [
+      "am160axvuhh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "46.4 kW",
+      "heat": "52.2 kW",
+      "air": "282 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180028",
+     "model": "AM180AXVUHH1",
+     "o": [
+      "52.2 kW",
+      ""
+     ],
+     "img": [
+      "am180axvuhh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "52.2 kW",
+      "heat": "59.1 kW",
+      "air": "302 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180029",
+     "model": "AM200AXVUHH1",
+     "o": [
+      "57.0 kW",
+      ""
+     ],
+     "img": [
+      "am200axvuhh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "57.0 kW",
+      "heat": "63.0 kW",
+      "air": "330 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180466",
+     "model": "AM220AXVUHH1",
+     "o": [
+      "63.8 kW",
+      ""
+     ],
+     "img": [
+      "am220axvuhh1.webp",
+      640,
+      584
+     ],
+     "f": {
+      "cool": "63.8 kW",
+      "heat": "71.8 kW",
+      "air": "364 CMM",
+      "dim": "1,860 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180467",
+     "model": "AM240AXVUHH1",
+     "o": [
+      "69.6 kW",
+      ""
+     ],
+     "img": [
+      "am240axvuhh1.webp",
+      640,
+      584
+     ],
+     "f": {
+      "cool": "69.6 kW",
+      "heat": "78.4 kW",
+      "air": "364 CMM",
+      "dim": "1,860 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000180030",
+   "name": "DVM S2 프라임",
+   "pages": [
+    "dvms"
+   ],
+   "tags": [
+    "dvms0|dvms-outdoor",
+    "dvms1|dvm-s",
+    "dvms3|cool-heat"
+   ],
+   "type": {
+    "dvms": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "시스템에어컨의 AI 제어 선도",
+    "대용량 열교환기",
+    "혁신적인 기술로 고효율 구현"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comdvms-outdoor/dvm-s2-axvhhh1/AM200AXVHHH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000180036",
+     "model": "AM080AXVHHH1",
+     "o": [
+      "23.3 kW",
+      ""
+     ],
+     "img": [
+      "am080axvhhh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "23.3 kW",
+      "heat": "26.5 kW",
+      "air": "157 CMM",
+      "dim": "930 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180035",
+     "model": "AM100AXVHHH1",
+     "o": [
+      "29.0 kW",
+      ""
+     ],
+     "img": [
+      "am100axvhhh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "29.0 kW",
+      "heat": "32.6 kW",
+      "air": "173 CMM",
+      "dim": "930 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180034",
+     "model": "AM120AXVHHH1",
+     "o": [
+      "34.8 kW",
+      ""
+     ],
+     "img": [
+      "am120axvhhh1.webp",
+      352,
+      640
+     ],
+     "f": {
+      "cool": "34.8 kW",
+      "heat": "39.2 kW",
+      "air": "187 CMM",
+      "dim": "930 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180033",
+     "model": "AM140AXVHHH1",
+     "o": [
+      "40.6 kW",
+      ""
+     ],
+     "img": [
+      "am140axvhhh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "40.6 kW",
+      "heat": "45.7 kW",
+      "air": "281 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180032",
+     "model": "AM160AXVHHH1",
+     "o": [
+      "46.4 kW",
+      ""
+     ],
+     "img": [
+      "am160axvhhh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "46.4 kW",
+      "heat": "52.2 kW",
+      "air": "282 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180031",
+     "model": "AM180AXVHHH1",
+     "o": [
+      "52.2 kW",
+      ""
+     ],
+     "img": [
+      "am180axvhhh1.webp",
+      492,
+      640
+     ],
+     "f": {
+      "cool": "52.2 kW",
+      "heat": "59.1 kW",
+      "air": "302 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180030",
+     "model": "AM200AXVHHH1",
+     "o": [
+      "57.0 kW",
+      ""
+     ],
+     "img": [
+      "am200axvhhh1.webp",
+      446,
+      581
+     ],
+     "f": {
+      "cool": "57.0 kW",
+      "heat": "63.0 kW",
+      "air": "330 CMM",
+      "dim": "1,295 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180468",
+     "model": "AM220AXVHHH1",
+     "o": [
+      "63.8 kW",
+      ""
+     ],
+     "img": [
+      "am220axvhhh1.webp",
+      640,
+      584
+     ],
+     "f": {
+      "cool": "63.8 kW",
+      "heat": "71.8 kW",
+      "air": "364 CMM",
+      "dim": "1,860 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180469",
+     "model": "AM240AXVHHH1",
+     "o": [
+      "69.6 kW",
+      ""
+     ],
+     "img": [
+      "am240axvhhh1.webp",
+      640,
+      584
+     ],
+     "f": {
+      "cool": "69.6 kW",
+      "heat": "78.4 kW",
+      "air": "364 CMM",
+      "dim": "1,860 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 6
+  },
+  {
+   "id": "G500155490",
+   "name": "GHP",
+   "pages": [
+    "dvms"
+   ],
+   "tags": [
+    "dvms0|dvms-outdoor",
+    "dvms1|ghp",
+    "dvms3|cool-heat"
+   ],
+   "type": {
+    "dvms": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "다양한 지원제도 활용 가능",
+    "간편한 설치와 뛰어난 공간 활용성",
+    "경제적인 운전비용 절감"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comdvms-outdoor/ghp-dvms-outoor/AM160NXGGBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500155492",
+     "model": "AM200NXGGBH1",
+     "o": [
+      "56.0 kW (F)",
+      ""
+     ],
+     "img": [
+      "am200nxggbh1.webp",
+      522,
+      640
+     ],
+     "f": {
+      "cool": "56.0 kW",
+      "heat": "63.0 kW",
+      "air": "319 CMM",
+      "dim": "1,660x2,245x880 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500155494",
+     "model": "AM250NXGGBH1",
+     "o": [
+      "71.0 kW (F)",
+      ""
+     ],
+     "img": [
+      "am250nxggbh1.webp",
+      522,
+      640
+     ],
+     "f": {
+      "cool": "71.0 kW",
+      "heat": "80.0 kW",
+      "air": "370 CMM",
+      "dim": "1,660x2,245x880 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500136281",
+     "model": "AM300JXGGBH1",
+     "o": [
+      "85.0 kW",
+      ""
+     ],
+     "img": [
+      "am300jxggbh1.webp",
+      522,
+      640
+     ],
+     "f": {
+      "cool": "85.0 kW",
+      "heat": "95.0 kW",
+      "air": "372 CMM",
+      "dim": "1,660x2,245x880 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500154569",
+     "model": "AM320NXGGBH1",
+     "o": [
+      "90.0 kW",
+      ""
+     ],
+     "img": [
+      "am320nxggbh1.webp",
+      522,
+      640
+     ],
+     "f": {
+      "cool": "90.0 kW",
+      "heat": "100.0 kW",
+      "air": "372 CMM",
+      "dim": "1,660x2,245x880 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500155490",
+     "model": "AM160NXGGBH1",
+     "o": [
+      "45.0 kW (E)",
+      ""
+     ],
+     "img": [
+      "am160nxggbh1.webp",
+      468,
+      574
+     ],
+     "f": {
+      "cool": "45.0 kW",
+      "heat": "50.0 kW",
+      "air": "291 CMM",
+      "dim": "1,660x2,245x880 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 4
+  },
+  {
+   "id": "G500130299",
+   "name": "덕트형 고정압(HSP)",
+   "pages": [
+    "dvms"
+   ],
+   "tags": [
+    "dvms0|dvms-indoor",
+    "dvms2|ceiling-duct"
+   ],
+   "type": {
+    "dvms": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "고급스럽고 깔끔한 실내 인테리어 연출",
+    "폭넓은 라인업",
+    "뛰어난 설치 유동성"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comdvms-indoor/indoor-ceiling-duct-hsp/AM290HNHDBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500130299",
+     "model": "AM290HNHDBH1",
+     "o": [
+      "29.0 kW",
+      ""
+     ],
+     "img": [
+      "am290hnhdbh1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "29.00 kW",
+      "heat": "32.60 kW",
+      "air": "69.80 / 63.10 / 56.30 CMM",
+      "dim": "1240 x 470 x 1040 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G500135091",
+   "name": "바닥상치형",
+   "pages": [
+    "dvms"
+   ],
+   "tags": [
+    "dvms0|dvms-indoor",
+    "dvms2|floor"
+   ],
+   "type": {
+    "dvms": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "고천장 현장을 위한 최적 유로 설계",
+    "효과적인 냉난방 시스템",
+    "슬림 & 콤팩트 디자인"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comdvms-indoor/indoor-floor/AM040JNGDBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500135091",
+     "model": "AM040JNGDBH1",
+     "o": [
+      "4.0 kW",
+      ""
+     ],
+     "img": [
+      "am040jngdbh1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "4.00 kW",
+      "heat": "4.50 kW",
+      "air": "10.00 / 8.00 / 6.00 CMM",
+      "dim": "1169 x 600 x 220 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500135092",
+     "model": "AM072JNGDBH1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "am072jngdbh1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "7.20 kW",
+      "heat": "8.10 kW",
+      "air": "16.50 / 15.00 / 13.00 CMM",
+      "dim": "1449 x 600 x 220 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G500124803",
+   "name": "DVM S GEO/WATER",
+   "pages": [
+    "dvms"
+   ],
+   "tags": [
+    "dvms0|dvms-outdoor",
+    "dvms1|dvm-s-geo-water",
+    "dvms3|cool-heat"
+   ],
+   "type": {
+    "dvms": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "물-공기 멀티형 지열원 히트 펌프",
+    "다양한 현장에 맞는 Full 라인업 구축",
+    "에너지공단 KS 인증 설비"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comdvms-outdoor/geo-water-outdoor/AM080FXWAHR1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500124803",
+     "model": "AM080FXWAHR1",
+     "o": [
+      "23.0 kW",
+      ""
+     ],
+     "img": [
+      "am080fxwahr1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "23.00 kW",
+      "heat": "26.00 kW",
+      "dim": "770 x 1,000 x 545 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500124804",
+     "model": "AM100FXWAHR1",
+     "o": [
+      "29.0 kW",
+      ""
+     ],
+     "img": [
+      "am100fxwahr1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "29.00 kW",
+      "heat": "32.60 kW",
+      "dim": "770 x 1,000 x 545 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500124805",
+     "model": "AM120FXWAHR1",
+     "o": [
+      "34.8 kW",
+      ""
+     ],
+     "img": [
+      "am120fxwahr1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "34.80 kW",
+      "heat": "39.20 kW",
+      "dim": "770 x 1,000 x 545 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500124806",
+     "model": "AM200FXWAHR1",
+     "o": [
+      "58.0 kW",
+      ""
+     ],
+     "img": [
+      "am200fxwahr1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "58.00 kW",
+      "heat": "65.20 kW",
+      "dim": "1,100 x 1,000 x 545 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182770",
+   "name": "링크 제어기",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single2|other"
+   ],
+   "type": {},
+   "usp": [
+    "다양한 플랫폼으로 원격 제어",
+    "대시보드를 통한 직관적인 제어",
+    "에너지 절감 제어"
+   ],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/aim-b30npp/AIM-B30NPP/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182770",
+     "model": "AIM-B30NPP",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "aim-b30npp.webp",
+      640,
+      496
+     ],
+     "f": {
+      "dim": "182 X 33 X 142 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182748",
+   "name": "링크 제어기",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single2|other"
+   ],
+   "type": {},
+   "usp": [
+    "다양한 플랫폼으로 원격 제어",
+    "대시보드를 통한 직관적인 제어",
+    "에너지 절감 제어"
+   ],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/aim-b30n/AIM-B30N/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182748",
+     "model": "AIM-B30N",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "aim-b30n.webp",
+      640,
+      496
+     ],
+     "f": {
+      "dim": "182 X 33 X 142 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181694",
+   "name": "무풍 4Way 1등급",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|cassette",
+    "single2|cassette-wind-free",
+    "single4|4-way"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "에너지소비효율 1등급 취득",
+    "직바람 없이 시원한 무풍냉방",
+    "무풍 지능냉방으로 자동 조절"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ac-cn4f-h1/AC060CN4FBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181694",
+     "model": "AC060CN4FBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ac060cn4fbh1.webp",
+      561,
+      562
+     ],
+     "f": {
+      "cool": "1.70 / 6.00 / 9.50 kW",
+      "heat": "2.70 / 7.20 / 11.50 kW",
+      "air": "실내기 26.5 / 22.0 / 18.7 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181693",
+     "model": "AC072CN4FBH1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ac072cn4fbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "2.10 / 7.20 / 10.00 kW",
+      "heat": "2.80 / 9.00 / 14.50 kW",
+      "air": "실내기 26.2 / 22.7 / 19.5 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181692",
+     "model": "AC090CN4FBH1",
+     "o": [
+      "9.0 kW",
+      ""
+     ],
+     "img": [
+      "ac090cn4fbh1.webp",
+      561,
+      562
+     ],
+     "f": {
+      "cool": "2.20 / 9.00 / 14.50 kW",
+      "heat": "2.90 / 11.00 / 16.50 kW",
+      "air": "실내기 34.5 / 28.6 / 23.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181691",
+     "model": "AC100CN4FBH1",
+     "o": [
+      "10.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ac100cn4fbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "2.30 / 10.00 / 15.00 kW",
+      "heat": "3.00 / 12.90 / 17.00 kW",
+      "air": "실내기 37.0 / 31.0 / 25.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181690",
+     "model": "AC100CN4FHH1",
+     "o": [
+      "10.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ac100cn4fhh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "2.30 / 10.00 / 15.50 kW",
+      "heat": "3.00 / 12.90 / 19.00 kW",
+      "air": "실내기 37.0 / 31.0 / 25.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181689",
+     "model": "AC110CN4FBH1",
+     "o": [
+      "11.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ac110cn4fbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "2.30 / 11.00 / 15.50 kW",
+      "heat": "3.00 / 13.20 / 18.00 kW",
+      "air": "실내기 37.0 / 31.0 / 25.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181688",
+     "model": "AC110CN4FHH1",
+     "o": [
+      "11.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ac110cn4fhh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "2.30 / 11.00 / 16.00 kW",
+      "heat": "3.00 / 13.20 / 19.50 kW",
+      "air": "실내기 37.0 / 31.0 / 25.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181687",
+     "model": "AC130CN4FBH1",
+     "o": [
+      "13.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ac130cn4fbh1.webp",
+      639,
+      640
+     ],
+     "f": {
+      "cool": "4.60 / 13.00 / 17.00 kW",
+      "heat": "4.00 / 15.00 / 18.50 kW",
+      "air": "실내기 37.0 / 31.0 / 25.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181686",
+     "model": "AC130CN4FHH1",
+     "o": [
+      "13.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ac130cn4fhh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.60 / 13.00 / 17.00 kW",
+      "heat": "4.00 / 15.00 / 20.00 kW",
+      "air": "실내기 37.0 / 31.0 / 25.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181685",
+     "model": "AC145CN4FHH1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "ac145cn4fhh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.60 / 14.50 / 18.00 kW",
+      "heat": "4.10 / 16.70 / 21.00 kW",
+      "air": "실내기 37.0 / 31.0 / 25.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181667",
+   "name": "무풍 4Way 냉방전용",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|cassette",
+    "single2|cassette-wind-free",
+    "single3|cool-only",
+    "single4|4-way"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ac-cn4dbc1/AC060CN4DBC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181667",
+     "model": "AC060CN4DBC1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ac060cn4dbc1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "1.80 / 6.00 / 7.20 kW",
+      "air": "실내기 18.5 / 15.5 / 13.6 ㎥/min",
+      "dim": "실내기 840 x 204 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181668",
+     "model": "AC072CN4DBC1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ac072cn4dbc1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "2.50 / 7.20 / 9.30 kW",
+      "air": "실내기 24.0 / 21.0 / 18.0 ㎥/min",
+      "dim": "실내기 840 x 246 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181669",
+     "model": "AC083CN4DBC1",
+     "o": [
+      "8.3 kW",
+      ""
+     ],
+     "img": [
+      "ac083cn4dbc1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "2.60 / 8.30 / 9.70 kW",
+      "air": "실내기 25.0 / 22.0 / 19.0 ㎥/min",
+      "dim": "실내기 840 x 246 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181670",
+     "model": "AC100CN4DBC1",
+     "o": [
+      "9.9 kW",
+      ""
+     ],
+     "img": [
+      "ac100cn4dbc1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "3.00 / 10.00 / 11.80 kW",
+      "air": "실내기 28.0 / 23.0 / 19.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181671",
+     "model": "AC110CN4DBC1",
+     "o": [
+      "11.0 kW",
+      ""
+     ],
+     "img": [
+      "ac110cn4dbc1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "3.40 / 11.00 / 13.00 kW",
+      "air": "실내기 30.0 / 24.0 / 19.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181666",
+     "model": "AC145CN4DBC1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "ac145cn4dbc1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "5.00 / 14.50 / 16.50 kW",
+      "air": "실내기 31.0 / 26.0 / 21.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181681",
+   "name": "무풍 4Way 냉난방 프레스티지",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|cassette",
+    "single2|cassette-wind-free",
+    "single3|cool-heat",
+    "single4|4-way"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "직바람없이 시원한 무풍냉방",
+    "무풍 지능냉방",
+    "최대 50 % 에너지 절감"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ac-cn4pbh1/AC060CN4PBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181681",
+     "model": "AC060CN4PBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ac060cn4pbh1.webp",
+      639,
+      640
+     ],
+     "f": {
+      "cool": "1.70 / 6.00 / 8.00 kW",
+      "heat": "2.00 / 7.20 / 9.50 kW",
+      "air": "실내기 16.0 / 14.0 / 12.0 ㎥/min",
+      "dim": "실내기 840 x 204 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181680",
+     "model": "AC072CN4PBH1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ac072cn4pbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "2.25 / 7.20 / 9.50 kW",
+      "heat": "2.15 / 8.60 / 10.40 kW",
+      "air": "실내기 20.0 / 18.0 / 16.0 ㎥/min",
+      "dim": "실내기 840 x 246 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181679",
+     "model": "AC090CN4PBH1",
+     "o": [
+      "9.0 kW",
+      ""
+     ],
+     "img": [
+      "ac090cn4pbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "3.40 / 9.00 / 12.00 kW",
+      "heat": "2.80 / 11.00 / 13.40 kW",
+      "air": "실내기 29.0 / 24.5 / 21.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181678",
+     "model": "AC100CN4PBH1",
+     "o": [
+      "10.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ac100cn4pbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.10 / 10.00 / 13.00 kW",
+      "heat": "4.00 / 12.90 / 15.00 kW",
+      "air": "실내기 30.0 / 24.5 / 20.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181677",
+     "model": "AC100CN4PHH1",
+     "o": [
+      "10.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ac100cn4phh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.10 / 10.00 / 13.00 kW",
+      "heat": "4.00 / 12.90 / 16.50 kW",
+      "air": "실내기 30.0 / 24.5 / 20.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181676",
+     "model": "AC110CN4PBH1",
+     "o": [
+      "11.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ac110cn4pbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.20 / 11.00 / 14.50 kW",
+      "heat": "4.10 / 13.20 / 18.00 kW",
+      "air": "실내기 30.0 / 25.5 / 21.5 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181675",
+     "model": "AC110CN4PHH1",
+     "o": [
+      "11.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ac110cn4phh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.20 / 11.00 / 14.50 kW",
+      "heat": "4.10 / 13.20 / 18.50 kW",
+      "air": "실내기 30.0 / 25.5 / 21.5 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181674",
+     "model": "AC130CN4PBH1",
+     "o": [
+      "13.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ac130cn4pbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.20 / 13.00 / 15.50 kW",
+      "heat": "4.10 / 15.00 / 18.50 kW",
+      "air": "실내기 31.5 / 27.0 / 22.5 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181673",
+     "model": "AC130CN4PHH1",
+     "o": [
+      "13.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ac130cn4phh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.20 / 13.00 / 15.50 kW",
+      "heat": "4.10 / 15.00 / 19.00 kW",
+      "air": "실내기 31.5 / 27.0 / 22.5 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181672",
+     "model": "AC145CN4PHH1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "ac145cn4phh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 14.50 / 17.40 kW",
+      "heat": "4.10 / 16.70 / 19.50 kW",
+      "air": "실내기 33.0 / 28.0 / 23.5 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181682",
+   "name": "무풍 4Way 냉난방 디럭스",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|cassette",
+    "single2|cassette-wind-free",
+    "single3|cool-heat",
+    "single4|4-way"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "직바람없이 시원한 무풍냉방",
+    "무풍 지능냉방",
+    "최대 50 % 에너지 절감"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ac-cn4dhh1/AC160CN4DHH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181682",
+     "model": "AC160CN4DHH1",
+     "o": [
+      "16.0 kW",
+      ""
+     ],
+     "img": [
+      "ac160cn4dhh1.webp",
+      639,
+      640
+     ],
+     "f": {
+      "cool": "4.40 / 16.00 / 17.80 kW",
+      "heat": "4.00 / 18.00 / 20.00 kW",
+      "air": "실내기 37.0 / 32.0 / 27.0 ㎥/min",
+      "dim": "실내기 840 x 288 x 840 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181654",
+   "name": "무풍 1Way 냉방전용",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|cassette",
+    "single2|cassette-wind-free",
+    "single3|cool-only",
+    "single4|1-way"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "실내 공간을 더욱 넓게 사용",
+    "직바람 없이 시원한 무풍냉방",
+    "걱정 없이 사용하는 무풍청정"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ac-cn1dbc1/AC023CN1DBC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181654",
+     "model": "AC023CN1DBC1",
+     "o": [
+      "2.3 kW",
+      ""
+     ],
+     "img": [
+      "ac023cn1dbc1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "0.80 / 2.30 / 3.10 kW",
+      "air": "실내기 7.2 / 6.6 / 6.3 ㎥/min",
+      "dim": "실내기 970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181655",
+     "model": "AC032CN1DBC1",
+     "o": [
+      "3.2 kW",
+      ""
+     ],
+     "img": [
+      "ac032cn1dbc1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "1.10 / 3.20 / 3.90 kW",
+      "air": "실내기 8.0 / 7.2 / 6.6 ㎥/min",
+      "dim": "실내기 970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181656",
+     "model": "AC040CN1DBC1",
+     "o": [
+      "4.0 kW",
+      ""
+     ],
+     "img": [
+      "ac040cn1dbc1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "1.40 / 4.00 / 5.20 kW",
+      "air": "실내기 9.2 / 8.3 / 7.7 ㎥/min",
+      "dim": "실내기 970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181657",
+     "model": "AC052CN1DBC1",
+     "o": [
+      "5.2 kW",
+      ""
+     ],
+     "img": [
+      "ac052cn1dbc1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "1.75 / 5.20 / 5.70 kW",
+      "air": "실내기 15.0 / 13.2 / 11.9 ㎥/min",
+      "dim": "실내기 1200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181658",
+     "model": "AC060CN1DBC1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ac060cn1dbc1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "1.80 / 6.00 / 6.50 kW",
+      "air": "실내기 15.0 / 13.2 / 11.9 ㎥/min",
+      "dim": "실내기 1200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181659",
+     "model": "AC072CN1DBC1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ac072cn1dbc1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "2.20 / 7.20 / 7.80 kW",
+      "air": "실내기 16.6 / 14.2 / 11.9 ㎥/min",
+      "dim": "실내기 1200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181660",
+   "name": "무풍 1Way 냉난방",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|cassette",
+    "single2|cassette-wind-free",
+    "single3|cool-heat",
+    "single4|1-way"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "실내 공간을 더욱 넓게 사용",
+    "전 공간에 실내기 설치 가능",
+    "직바람 없이 시원한 무풍냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ac-cn1pbh1/AC023CN1PBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181660",
+     "model": "AC023CN1PBH1",
+     "o": [
+      "2.3 kW",
+      ""
+     ],
+     "img": [
+      "ac023cn1pbh1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "0.79 / 2.30 / 3.70 kW",
+      "heat": "0.70 / 2.80 / 5.30 kW",
+      "air": "실내기 7.2 / 6.6 / 6.3 ㎥/min",
+      "dim": "실내기 970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181661",
+     "model": "AC032CN1PBH1",
+     "o": [
+      "3.2 kW",
+      ""
+     ],
+     "img": [
+      "ac032cn1pbh1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "1.00 / 3.20 / 4.00 kW",
+      "heat": "0.85 / 3.60 / 5.90 kW",
+      "air": "실내기 8.0 / 7.2 / 6.6 ㎥/min",
+      "dim": "실내기 970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181662",
+     "model": "AC040CN1PBH1",
+     "o": [
+      "4.0 kW",
+      ""
+     ],
+     "img": [
+      "ac040cn1pbh1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "1.40 / 4.00 / 5.00 kW",
+      "heat": "1.40 / 5.00 / 7.00 kW",
+      "air": "실내기 9.2 / 8.3 / 7.7 ㎥/min",
+      "dim": "실내기 970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181663",
+     "model": "AC052CN1PBH1",
+     "o": [
+      "5.2 kW",
+      ""
+     ],
+     "img": [
+      "ac052cn1pbh1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "1.50 / 5.20 / 6.20 kW",
+      "heat": "1.40 / 6.00 / 8.20 kW",
+      "air": "실내기 14.0 / 13.0 / 12.0 ㎥/min",
+      "dim": "실내기 1200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181664",
+     "model": "AC060CN1PBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ac060cn1pbh1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "1.70 / 6.00 / 7.20 kW",
+      "heat": "1.50 / 7.20 / 8.50 kW",
+      "air": "실내기 14.5 / 13.0 / 12.0 ㎥/min",
+      "dim": "실내기 1200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181648",
+   "name": "중대형에어컨 냉난방 Bespoke",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|stand",
+    "single3|cool-heat"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "비스포크 공간에 맞춘 컬러 디자인",
+    "강력한 냉방 성능과 운전범위",
+    "초절전 제어로 경제적인 냉난방 제공"
+   ],
+   "optNames": [
+    "색상",
+    "용량"
+   ],
+   "src": "https://www.samsung.comcooling-single/ap-bnpph-/AP083BNPPBH6/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181648",
+     "model": "AP083BNPPBH6",
+     "o": [
+      "콰이어트 그레이",
+      "8.3 kW"
+     ],
+     "img": [
+      "ap083bnppbh6.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "3.10 / 8.30 / 10.50 kW",
+      "heat": "3.40 / 9.20 / 12.50 kW",
+      "air": "실내기 21.0 / 17.0 / 15.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181651",
+     "model": "AP145BNPPHH6",
+     "o": [
+      "콰이어트 그레이",
+      "14.5 kW"
+     ],
+     "img": [
+      "ap145bnpphh6.webp",
+      212,
+      640
+     ],
+     "f": {
+      "cool": "3.90 / 14.50 / 17.00 kW",
+      "heat": "3.80 / 16.70 / 20.50 kW",
+      "air": "실내기 36.0 / 31.0 / 28.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181649",
+     "model": "AP083BNPPBH7",
+     "o": [
+      "세이지 블루",
+      "8.3 kW"
+     ],
+     "img": [
+      "ap083bnppbh7.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "3.10 / 8.30 / 10.50 kW",
+      "heat": "3.40 / 9.20 / 12.50 kW",
+      "air": "실내기 21.0 / 17.0 / 15.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181652",
+     "model": "AP145BNPPHH7",
+     "o": [
+      "세이지 블루",
+      "14.5 kW"
+     ],
+     "img": [
+      "ap145bnpphh7.webp",
+      212,
+      640
+     ],
+     "f": {
+      "cool": "3.90 / 14.50 / 17.00 kW",
+      "heat": "3.80 / 16.70 / 20.50 kW",
+      "air": "실내기 36.0 / 31.0 / 28.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181650",
+     "model": "AP083BNPPBH8",
+     "o": [
+      "프라임 핑크",
+      "8.3 kW"
+     ],
+     "img": [
+      "ap083bnppbh8.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "3.10 / 8.30 / 10.50 kW",
+      "heat": "3.40 / 9.20 / 12.50 kW",
+      "air": "실내기 21.0 / 17.0 / 15.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181653",
+     "model": "AP145BNPPHH8",
+     "o": [
+      "프라임 핑크",
+      "14.5 kW"
+     ],
+     "img": [
+      "ap145bnpphh8.webp",
+      212,
+      640
+     ],
+     "f": {
+      "cool": "3.90 / 14.50 / 17.00 kW",
+      "heat": "3.80 / 16.70 / 20.50 kW",
+      "air": "실내기 36.0 / 31.0 / 28.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181638",
+   "name": "중대형에어컨 냉난방 프리미엄",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|stand",
+    "single3|cool-heat"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "초절전 디지털 인버터로 경제적인 냉방",
+    "넓은 공간도 빠르게 롱바람 운전",
+    "더욱 신속하게 빠른 냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ap-bnpph1/AP052BNPPBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181638",
+     "model": "AP052BNPPBH1",
+     "o": [
+      "5.4 kW",
+      ""
+     ],
+     "img": [
+      "ap052bnppbh1.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "1.80 / 5.20 / 7.20 kW",
+      "heat": "2.10 / 6.00 / 8.40 kW",
+      "air": "실내기 16.0 / 14.0 / 12.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181639",
+     "model": "AP072BNPPBH1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ap072bnppbh1.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "2.20 / 7.20 / 9.50 kW",
+      "heat": "2.80 / 8.50 / 11.50 kW",
+      "air": "실내기 21.0 / 17.0 / 15.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181643",
+     "model": "AP083BNPPBH1",
+     "o": [
+      "8.3 kW",
+      ""
+     ],
+     "img": [
+      "ap083bnppbh1.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "3.10 / 8.30 / 10.50 kW",
+      "heat": "3.40 / 9.20 / 12.50 kW",
+      "air": "실내기 21.0 / 17.0 / 15.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181640",
+     "model": "AP145BNPPHH1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "ap145bnpphh1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "3.90 / 14.50 / 17.00 kW",
+      "heat": "3.80 / 16.70 / 20.50 kW",
+      "air": "실내기 36.0 / 31.0 / 28.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181644",
+   "name": "중대형에어컨 냉방전용",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|stand",
+    "single3|cool-only"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "초절전 디지털 인버터로 경제적인 냉방",
+    "넓은 공간도 빠르게 롱바람 운전",
+    "더욱 신속하게 빠른 냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ap-cnpd-c1/AP083CNPDBC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181644",
+     "model": "AP083CNPDBC1",
+     "o": [
+      "8.3 kW",
+      ""
+     ],
+     "img": [
+      "ap083cnpdbc1.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "2.60 / 8.30 / 9.70 kW",
+      "air": "실내기 21.0 / 17.0 / 15.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x 320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181645",
+     "model": "AP110CNPDBC1",
+     "o": [
+      "11.0 kW",
+      ""
+     ],
+     "img": [
+      "ap110cnpdbc1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "3.40 / 11.00 / 13.00 kW",
+      "air": "실내기 29.0 / 25.0 / 23.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181646",
+     "model": "AP145CNPDHC1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "ap145cnpdhc1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "5.00 / 14.50 / 17.00 kW",
+      "air": "실내기 35.0 / 30.0 / 27.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181611",
+   "name": "360 냉난방",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|360",
+    "single2|cassette",
+    "single3|cool-heat"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "사각지대가 없는 균일한 냉방 제공",
+    "편안하고 쾌적한 냉방",
+    "인테리어 효과에 뛰어난 디자인 판넬"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ac-cn6p-h1/AC060CN6PBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181611",
+     "model": "AC060CN6PBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ac060cn6pbh1.webp",
+      582,
+      582
+     ],
+     "f": {
+      "cool": "1.70 / 6.00 / 8.00 kW",
+      "heat": "2.00 / 7.20 / 9.50 kW",
+      "air": "실내기 20.0 / 18.0 / 16.0 ㎥/min",
+      "dim": "실내기 947 x 365 x 947 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181612",
+     "model": "AC072CN6PBH1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ac072cn6pbh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "2.25 / 7.20 / 9.50 kW",
+      "heat": "2.15 / 8.60 / 10.40 kW",
+      "air": "실내기 22.0 / 20.0 / 18.0 ㎥/min",
+      "dim": "실내기 947 x 365 x 947 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181613",
+     "model": "AC090CN6PBH1",
+     "o": [
+      "9.0 kW",
+      ""
+     ],
+     "img": [
+      "ac090cn6pbh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "3.40 / 9.00 / 12.00 kW",
+      "heat": "2.60 / 11.00 / 13.40 kW",
+      "air": "실내기 28.0 / 24.0 / 20.0 ㎥/min",
+      "dim": "실내기 947 x 365 x 947 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181614",
+     "model": "AC100CN6PBH1",
+     "o": [
+      "10.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ac100cn6pbh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "4.10 / 10.00 / 12.50 kW",
+      "heat": "3.90 / 12.90 / 15.00 kW",
+      "air": "실내기 30.0 / 24.0 / 20.0 ㎥/min",
+      "dim": "실내기 947 x 365 x 947 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181616",
+     "model": "AC110CN6PBH1",
+     "o": [
+      "11.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ac110cn6pbh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "4.20 / 11.00 / 13.50 kW",
+      "heat": "4.00 / 13.20 / 17.50 kW",
+      "air": "실내기 30.0 / 24.0 / 20.0 ㎥/min",
+      "dim": "실내기 947 x 365 x 947 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181617",
+     "model": "AC110CN6PHH1",
+     "o": [
+      "11.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ac110cn6phh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "4.20 / 11.00 / 13.50 kW",
+      "heat": "4.00 / 13.20 / 18.00 kW",
+      "air": "실내기 30.0 / 24.0 / 20.0 ㎥/min",
+      "dim": "실내기 947 x 365 x 947 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181619",
+     "model": "AC130CN6PBH1",
+     "o": [
+      "13.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ac130cn6pbh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "4.20 / 13.00 / 15.00 kW",
+      "heat": "4.00 / 15.00 / 18.50 kW",
+      "air": "실내기 31.0 / 26.0 / 21.0 ㎥/min",
+      "dim": "실내기 947 x 365 x 947 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181620",
+     "model": "AC130CN6PHH1",
+     "o": [
+      "13.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ac130cn6phh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "4.20 / 13.00 / 15.00 kW",
+      "heat": "4.00 / 15.00 / 18.50 kW",
+      "air": "실내기 31.0 / 26.0 / 21.0 ㎥/min",
+      "dim": "실내기 947 x 365 x 947 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181621",
+     "model": "AC145CN6PHH1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "ac145cn6phh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "4.30 / 14.50 / 17.40 kW",
+      "heat": "4.00 / 16.70 / 19.50 kW",
+      "air": "실내기 31.0 / 26.0 / 21.0 ㎥/min",
+      "dim": "실내기 947 x 365 x 947 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181622",
+   "name": "중대형에어컨 냉난방 1등급",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|stand",
+    "single3|cool-heat"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "초절전 디지털 인버터로 전기료 절감",
+    "2가지 색상으로 인테리어 최적화",
+    "강력한 냉방 성능과 운전범위"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ap-cnpfbh-pp/AP052CNPFBH1PP/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181622",
+     "model": "AP052CNPFBH1PP",
+     "o": [
+      "5.4 kW",
+      ""
+     ],
+     "img": [
+      "ap052cnpfbh1pp.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "2.60 / 5.20 / 9.30 kW",
+      "heat": "2.50 / 6.00 / 10.70 kW",
+      "air": "실내기 26.0 / 23.0 / 20.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181623",
+     "model": "AP060CNPFBH1PP",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ap060cnpfbh1pp.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "2.80 / 6.00 / 10.25 kW",
+      "heat": "2.70 / 7.20 / 14.50 kW",
+      "air": "실내기 29.0 / 26.0 / 23.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181624",
+     "model": "AP072CNPFBH1PP",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ap072cnpfbh1pp.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "3.90 / 7.20 / 12.50 kW",
+      "heat": "3.10 / 8.50 / 16.00 kW",
+      "air": "실내기 34.0 / 29.0 / 26.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181625",
+     "model": "AP083CNPFBH1PP",
+     "o": [
+      "8.3 kW",
+      ""
+     ],
+     "img": [
+      "ap083cnpfbh1pp.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "4.20 / 8.30 / 14.00 kW",
+      "heat": "3.20 / 9.20 / 18.00 kW",
+      "air": "실내기 34.0 / 29.5 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": true
+    },
+    {
+     "gid": "G000181626",
+     "model": "AP083CNPFBH6PP",
+     "o": [
+      "8.3 kW",
+      ""
+     ],
+     "img": [
+      "ap083cnpfbh6pp.webp",
+      212,
+      640
+     ],
+     "f": {
+      "cool": "4.20 / 8.30 / 14.00 kW",
+      "heat": "3.20 / 9.20 / 18.00 kW",
+      "air": "실내기 34.0 / 29.5 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": true
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181629",
+   "name": "중대형에어컨 냉난방 프레스티지",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|stand",
+    "single3|cool-heat"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "초절전 디지털 인버터로 경제적인 냉방",
+    "넓은 공간도 빠르게 롱바람 운전",
+    "더욱 신속하게 빠른 냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ap-cnpp-h1/AP052CNPPBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181629",
+     "model": "AP052CNPPBH1",
+     "o": [
+      "5.4 kW",
+      ""
+     ],
+     "img": [
+      "ap052cnppbh1.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "1.80 / 5.20 / 7.20 kW",
+      "heat": "2.04 / 6.00 / 8.40 kW",
+      "air": "실내기 16.0 / 14.0 / 12.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181630",
+     "model": "AP060CNPPBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ap060cnppbh1.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "2.00 / 6.00 / 8.00 kW",
+      "heat": "2.00 / 7.20 / 9.00 kW",
+      "air": "실내기 18.0 / 16.0 / 14.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181631",
+     "model": "AP072CNPPBH1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ap072cnppbh1.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "2.20 / 7.20 / 9.50 kW",
+      "heat": "2.80 / 8.50 / 11.50 kW",
+      "air": "실내기 21.0 / 17.0 / 15.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181632",
+     "model": "AP083CNPPBH1",
+     "o": [
+      "8.3 kW",
+      ""
+     ],
+     "img": [
+      "ap083cnppbh1.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "3.10 / 8.30 / 10.50 kW",
+      "heat": "3.50 / 9.20 / 12.50 kW",
+      "air": "실내기 21.0 / 17.0 / 15.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181633",
+     "model": "AP110CNPPBH1",
+     "o": [
+      "11.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ap110cnppbh1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 11.00 / 13.50 kW",
+      "heat": "3.80 / 13.20 / 18.00 kW",
+      "air": "실내기 30.0 / 27.0 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181634",
+     "model": "AP110CNPPHH1",
+     "o": [
+      "11.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ap110cnpphh1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 11.00 / 13.50 kW",
+      "heat": "3.80 / 13.20 / 18.50 kW",
+      "air": "실내기 30.0 / 27.0 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181635",
+     "model": "AP130CNPPBH1",
+     "o": [
+      "13.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ap130cnppbh1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 13.00 / 15.70 kW",
+      "heat": "3.90 / 15.00 / 19.50 kW",
+      "air": "실내기 34.0 / 29.0 / 24.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181636",
+     "model": "AP130CNPPHH1",
+     "o": [
+      "13.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ap130cnpphh1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 13.00 / 15.70 kW",
+      "heat": "3.90 / 15.00 / 19.50 kW",
+      "air": "실내기 34.0 / 29.0 / 24.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181637",
+     "model": "AP145CNPPHH1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "ap145cnpphh1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "4.40 / 14.50 / 17.00 kW",
+      "heat": "4.00 / 16.70 / 20.50 kW",
+      "air": "실내기 35.0 / 30.0 / 27.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181609",
+   "name": "덕트 냉난방",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|other",
+    "single3|cool-heat"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "고급스럽고 깔끔한 실내 인테리어 연출",
+    "최적풍량을 맞춰주는 자동정압기능",
+    "보다 가볍고 작아 설치 편리"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ac-cnmdhh1/AC110CNMDHH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181609",
+     "model": "AC110CNMDHH1",
+     "o": [
+      "11.0 kW",
+      ""
+     ],
+     "img": [
+      "ac110cnmdhh1.webp",
+      640,
+      211
+     ],
+     "f": {
+      "cool": "4.00 / 11.00 / 13.00 kW",
+      "heat": "4.00 / 13.20 / 16.00 kW",
+      "air": "실내기 27.0 / 24.0 / 21.0 ㎥/min",
+      "dim": "실내기 1200 x 250 x 700 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181610",
+     "model": "AC145CNMDHH1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "ac145cnmdhh1.webp",
+      640,
+      211
+     ],
+     "f": {
+      "cool": "4.60 / 14.50 / 16.70 kW",
+      "heat": "3.90 / 16.70 / 20.50 kW",
+      "air": "실내기 44.0 / 37.0 / 30.0 ㎥/min",
+      "dim": "실내기 1300 x 300 x 700 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181608",
+   "name": "실링 냉난방",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|ceiling",
+    "single3|cool-heat"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "매립 공사 없이 설치가 편한 천장형 에어컨",
+    "넓은 공간도 빠르고 시원하게",
+    "천장과 자연스럽게 어울리는 세련된 디자인"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/ac-bncp-h1/AC145BNCPHH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181608",
+     "model": "AC145BNCPHH1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "ac145bncphh1.webp",
+      640,
+      164
+     ],
+     "f": {
+      "cool": "4.30 / 14.50 / 17.40 kW",
+      "heat": "4.00 / 16.70 / 19.50 kW",
+      "air": "실내기 33.0 / 28.0 / 23.0 ㎥/min",
+      "dim": "실내기 1650 x 235 x 675 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181220",
+   "name": "무풍 1Way 냉난방",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|cassette",
+    "single2|cassette-wind-free",
+    "single3|cool-heat",
+    "single4|1-way",
+    "single5|220v-1-phase"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "실내 공간을 더욱 넓게 사용",
+    "전 공간에 실내기 설치 가능",
+    "직바람 없이 시원한 무풍냉방"
+   ],
+   "optNames": [
+    "색상",
+    "용량"
+   ],
+   "src": "https://www.samsung.comcooling-single/am-bn1pbh1/AM016BN1PBH2/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181227",
+     "model": "AM060BN1PBH1",
+     "o": [
+      "화이트",
+      "6.0 kW"
+     ],
+     "img": [
+      "am060bn1pbh1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "6.00 kW",
+      "heat": "6.80 kW",
+      "air": "15.00/13.00/11.00 CMM",
+      "dim": "1200 x 138 x 450 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181228",
+     "model": "AM072BN1PBH1",
+     "o": [
+      "화이트",
+      "7.2 kW"
+     ],
+     "img": [
+      "am072bn1pbh1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "7.20 kW",
+      "heat": "8.10 kW",
+      "air": "16.50/14.50/12.00 CMM",
+      "dim": "1200 x 138 x 450 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181222",
+     "model": "AM020BN1PBH1",
+     "o": [
+      "화이트",
+      "2.0 kW"
+     ],
+     "img": [
+      "am020bn1pbh1.webp",
+      640,
+      279
+     ],
+     "f": {
+      "cool": "2.00 kW",
+      "heat": "2.30 kW",
+      "air": "6.00/5.00/4.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": true,
+     "dup": false
+    },
+    {
+     "gid": "G000181223",
+     "model": "AM023BN1PBH1",
+     "o": [
+      "화이트",
+      "2.3 kW"
+     ],
+     "img": [
+      "am020bn1pbh1.webp",
+      640,
+      279
+     ],
+     "f": {
+      "cool": "2.30 kW",
+      "heat": "2.60 kW",
+      "air": "6.00/5.00/4.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": true,
+     "dup": false
+    },
+    {
+     "gid": "G000181224",
+     "model": "AM032BN1PBH1",
+     "o": [
+      "화이트",
+      "3.2 kW"
+     ],
+     "img": [
+      "am020bn1pbh1.webp",
+      640,
+      279
+     ],
+     "f": {
+      "cool": "3.20 kW",
+      "heat": "3.60 kW",
+      "air": "7.00/6.00/5.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": true,
+     "dup": false
+    },
+    {
+     "gid": "G000181225",
+     "model": "AM040BN1PBH1",
+     "o": [
+      "화이트",
+      "4.0 kW"
+     ],
+     "img": [
+      "am020bn1pbh1.webp",
+      640,
+      279
+     ],
+     "f": {
+      "cool": "4.00 kW",
+      "heat": "4.50 kW",
+      "air": "8.00/7.00/6.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": true,
+     "dup": false
+    },
+    {
+     "gid": "G000181226",
+     "model": "AM052BN1PBH1",
+     "o": [
+      "화이트",
+      "5.2 kW"
+     ],
+     "img": [
+      "am020bn1pbh1.webp",
+      640,
+      279
+     ],
+     "f": {
+      "cool": "5.20 kW",
+      "heat": "6.00 kW",
+      "air": "12.00/11.00/10.00 CMM",
+      "dim": "1200 x 138 x 450 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": true,
+     "dup": false
+    },
+    {
+     "gid": "G000181220",
+     "model": "AM016BN1PBH2",
+     "o": [
+      "화이트",
+      "1.6 kW, 소형"
+     ],
+     "img": [
+      "am020bn1pbh1.webp",
+      640,
+      279
+     ],
+     "f": {
+      "cool": "1.60 kW",
+      "heat": "1.80 kW",
+      "air": "4.80/4.30/4.10 CMM",
+      "dim": "740 x 135 x 360 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": true,
+     "dup": false
+    },
+    {
+     "gid": "G000181221",
+     "model": "AM020BN1PBH2",
+     "o": [
+      "화이트",
+      "2.0 kW, 소형"
+     ],
+     "img": [
+      "am020bn1pbh1.webp",
+      640,
+      279
+     ],
+     "f": {
+      "cool": "2.00 kW",
+      "heat": "2.30 kW",
+      "air": "5.10/4.60/4.30 CMM",
+      "dim": "740 x 135 x 360 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": true,
+     "dup": false
+    }
+   ],
+   "default": 7
+  },
+  {
+   "id": "G000180529",
+   "name": "DVM S Compact",
+   "pages": [
+    "single",
+    "resi"
+   ],
+   "tags": [
+    "single0|cooling-single-outdoor",
+    "single1|dvm-s-eco",
+    "resi0|cooling-for-residential-outdoor",
+    "resi1|general-housing"
+   ],
+   "type": {
+    "single": [
+     "실외기"
+    ],
+    "resi": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "대형 용량 전면 토출 실외기",
+    "콤팩트 디자인으로 설치 공간 절약",
+    "하중 절감으로 설치 편의성 향상"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/am-bxmd/AM040BXMDBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000180529",
+     "model": "AM040BXMDBH1",
+     "o": [
+      "11.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "am040bxmdbh1.webp",
+      440,
+      582
+     ],
+     "f": {
+      "cool": "11.0 kW",
+      "heat": "12.4 kW",
+      "air": "95 CMM",
+      "dim": "940 x 1,210 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180530",
+     "model": "AM040BXMDHH1",
+     "o": [
+      "11.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "am040bxmdhh1.webp",
+      484,
+      640
+     ],
+     "f": {
+      "cool": "11.0 kW",
+      "heat": "12.4 kW",
+      "air": "95 CMM",
+      "dim": "940 x 1,210 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180531",
+     "model": "AM050BXMDHH1",
+     "o": [
+      "14.5 kW 3상",
+      ""
+     ],
+     "img": [
+      "am050bxmdhh1.webp",
+      484,
+      640
+     ],
+     "f": {
+      "cool": "14.5 kW",
+      "heat": "16.3 kW",
+      "air": "95 CMM",
+      "dim": "940 x 1,210 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180564",
+     "model": "AM050TXMDBH1",
+     "o": [
+      "14.5 kW 단상",
+      ""
+     ],
+     "img": [
+      "am050txmdbh1.webp",
+      484,
+      640
+     ],
+     "f": {
+      "cool": "14.5 kW",
+      "heat": "16.3 kW",
+      "air": "100 CMM",
+      "dim": "940×1,210×330 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180532",
+     "model": "AM060BXMDHH1",
+     "o": [
+      "16.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "am060bxmdhh1.webp",
+      484,
+      640
+     ],
+     "f": {
+      "cool": "16.0 kW",
+      "heat": "18.0 kW",
+      "air": "100 CMM",
+      "dim": "940 x 1,210 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180565",
+     "model": "AM060TXMDBH1",
+     "o": [
+      "16.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "am060txmdbh1.webp",
+      484,
+      640
+     ],
+     "f": {
+      "cool": "16.0 kW",
+      "heat": "18.0 kW",
+      "air": "105 CMM",
+      "dim": "940×1,420×330 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000179087",
+   "name": "비스포크 상업용 에어컨",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|stand",
+    "single3|cool-heat",
+    "single5|220v-1-phase"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "비즈니스 공간에 맞춘 컬러 디자인",
+    "강력한 냉방 성능과 운전범위",
+    "초절전 제어로 경제적인 냉난방 제공"
+   ],
+   "optNames": [
+    "색상",
+    "용량"
+   ],
+   "src": "https://www.samsung.comcooling-single/bespoke-airconditional-ap110rnppbh/AP110RNPPBH6/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000179087",
+     "model": "AP110RNPPBH6",
+     "o": [
+      "콰이어트 그레이",
+      "11.0 kW"
+     ],
+     "img": [
+      "ap110rnppbh6.webp",
+      212,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 11.00 / 13.50 kW",
+      "heat": "3.80 / 13.20 / 16.00 kW",
+      "air": "실내기 30.0 / 27.0 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000179088",
+     "model": "AP110RNPPBH7",
+     "o": [
+      "세이지 블루",
+      "11.0 kW"
+     ],
+     "img": [
+      "ap110rnppbh7.webp",
+      212,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 11.00 / 13.50 kW",
+      "heat": "3.80 / 13.20 / 16.00 kW",
+      "air": "실내기 30.0 / 27.0 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000179089",
+     "model": "AP110RNPPBH8",
+     "o": [
+      "프라임 핑크",
+      "11.0 kW"
+     ],
+     "img": [
+      "ap110rnppbh8.webp",
+      212,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 11.00 / 13.50 kW",
+      "heat": "3.80 / 13.20 / 16.00 kW",
+      "air": "실내기 30.0 / 27.0 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000179091",
+   "name": "비스포크 상업용 에어컨",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|stand",
+    "single3|cool-heat",
+    "single5|380v-3-phase"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "비즈니스 공간에 맞춘 컬러 디자인",
+    "강력한 냉방 성능과 운전범위",
+    "초절전 제어로 경제적인 냉난방 제공"
+   ],
+   "optNames": [
+    "색상",
+    "용량"
+   ],
+   "src": "https://www.samsung.comcooling-single/bespoke-airconditional-ap110rnpphh/AP110RNPPHH7/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000179091",
+     "model": "AP110RNPPHH7",
+     "o": [
+      "세이지 블루",
+      "11.0 kW"
+     ],
+     "img": [
+      "ap110rnpphh7.webp",
+      212,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 11.00 / 13.50 kW",
+      "heat": "3.80 / 13.20 / 17.50 kW",
+      "air": "실내기 30.0 / 27.0 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000179090",
+     "model": "AP110RNPPHH6",
+     "o": [
+      "콰이엇 그레이",
+      "11.0 kW"
+     ],
+     "img": [
+      "ap110rnpphh6.webp",
+      212,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 11.00 / 13.50 kW",
+      "heat": "3.80 / 13.20 / 17.50 kW",
+      "air": "실내기 30.0 / 27.0 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000179092",
+     "model": "AP110RNPPHH8",
+     "o": [
+      "프라임 핑크",
+      "11.0 kW"
+     ],
+     "img": [
+      "ap110rnpphh8.webp",
+      212,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 11.00 / 13.50 kW",
+      "heat": "3.80 / 13.20 / 17.50 kW",
+      "air": "실내기 30.0 / 27.0 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G500154504",
+   "name": "중대형 에어컨 냉난방 프리미엄",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-indoor",
+    "single2|stand",
+    "single3|cool-heat",
+    "single5|220v-1-phase",
+    "single5|380v-3-phase"
+   ],
+   "type": {
+    "single": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "초절전 디지털 인버터로 경제적인 냉방",
+    "넓은 공간도 빠르게 롱바람 운전",
+    "더욱 신속하게 빠른 냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/AP060RNPPBH1/AP060RNPPBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500154504",
+     "model": "AP060RNPPBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ap060rnppbh1.webp",
+      182,
+      640
+     ],
+     "f": {
+      "cool": "2.00 / 6.00 / 8.00 kW",
+      "heat": "2.10 / 7.20 / 9.00 kW",
+      "air": "실내기 18.0 / 16.0 / 14.0 ㎥/min",
+      "dim": "실내기 525 x 1850 x 320 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500154364",
+     "model": "AP110RNPPBH1",
+     "o": [
+      "11.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ap110rnppbh1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 11.00 / 13.50 kW",
+      "heat": "3.80 / 13.20 / 16.00 kW",
+      "air": "실내기 30.0 / 27.0 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500154578",
+     "model": "AP110RNPPHH1",
+     "o": [
+      "11.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ap110rnpphh1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 11.00 / 13.50 kW",
+      "heat": "3.80 / 13.20 / 17.50 kW",
+      "air": "실내기 30.0 / 27.0 / 25.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500154228",
+     "model": "AP130RNPPBH1",
+     "o": [
+      "13.0 kW 단상",
+      ""
+     ],
+     "img": [
+      "ap130rnppbh1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 13.00 / 15.70 kW",
+      "heat": "3.90 / 15.00 / 19.50 kW",
+      "air": "실내기 34.0 / 29.0 / 24.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500154579",
+     "model": "AP130RNPPHH1",
+     "o": [
+      "13.0 kW 3상",
+      ""
+     ],
+     "img": [
+      "ap130rnpphh1.webp",
+      210,
+      640
+     ],
+     "f": {
+      "cool": "4.30 / 13.00 / 15.70 kW",
+      "heat": "3.90 / 15.00 / 19.50 kW",
+      "air": "실내기 34.0 / 29.0 / 24.0 ㎥/min",
+      "dim": "실내기 610 x 1850 x 400 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G500124070",
+   "name": "DVM S Compact 냉방전용",
+   "pages": [
+    "single"
+   ],
+   "tags": [
+    "single0|cooling-single-outdoor",
+    "single1|dvm-s-eco",
+    "single3|cool-only",
+    "single5|220v-1-phase"
+   ],
+   "type": {
+    "single": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "대형 용량 전면 토출 실외기",
+    "콤팩트 디자인으로 설치 공간 절약",
+    "하중 절감으로 설치 편의성 향상"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-single/dvm-s-eco-cooling/AM040FXMDBC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500124070",
+     "model": "AM040FXMDBC1",
+     "o": [
+      "11.0 kW, 냉방전용",
+      ""
+     ],
+     "img": [
+      "am040fxmdbc1.webp",
+      330,
+      330
+     ],
+     "f": {
+      "cool": "11.0 kW",
+      "air": "70 CMM",
+      "dim": "940×998×330 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500124165",
+     "model": "AM050FXMDBC1",
+     "o": [
+      "14.5 kW, 냉방전용",
+      ""
+     ],
+     "img": [
+      "am050fxmdbc1.webp",
+      330,
+      330
+     ],
+     "f": {
+      "cool": "14.5 kW",
+      "air": "70 CMM",
+      "dim": "940×998×330 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000184440",
+   "name": "DVM-Home 고효율 실외기 다배관",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-outdoor"
+   ],
+   "type": {
+    "resi": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "에너지소비효율 1등급 고효율 실외기",
+    "향상된 설치와 점검이 편리한 후면 연결 구조",
+    "원하는대로 쾌적제습, 맞춤건조"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/dvm-home-outdoor-aj025hch4bc1-b2b/AJ025HCH4BC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000184440",
+     "model": "AJ025HCH4BC1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "aj025hch4bc1.webp",
+      640,
+      574
+     ],
+     "f": {
+      "cool": "7.2 kW",
+      "air": "61 CMM",
+      "dim": "880 x 798 x 310 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184439",
+     "model": "AJ030HCH4BC1",
+     "o": [
+      "9.2 kW",
+      ""
+     ],
+     "img": [
+      "aj030hch4bc1.webp",
+      640,
+      574
+     ],
+     "f": {
+      "cool": "9.2 kW",
+      "air": "61 CMM",
+      "dim": "880 x 798 x 310 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184438",
+     "model": "AJ040HCH4BC1",
+     "o": [
+      "10.0 kW",
+      ""
+     ],
+     "img": [
+      "aj040hch4bc1.webp",
+      640,
+      574
+     ],
+     "f": {
+      "cool": "11 kW",
+      "air": "61 CMM",
+      "dim": "880 x 798 x 310 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184437",
+     "model": "AJ050HCH5BC1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "aj050hch5bc1.webp",
+      590,
+      640
+     ],
+     "f": {
+      "cool": "14.5 kW",
+      "air": "79 CMM",
+      "dim": "940 x 998 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000184436",
+   "name": "DVM-Home 고효율 실외기 단배관",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-outdoor"
+   ],
+   "type": {
+    "resi": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "에너지소비효율 1등급 고효율 실외기",
+    "향상된 설치와 점검이 편리한 후면 연결 구조",
+    "원하는대로 쾌적제습, 맞춤건조"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/dvm-home-outdoor-aj025hchnbc1-b2b/AJ025HCHNBC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000184436",
+     "model": "AJ025HCHNBC1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "aj025hchnbc1.webp",
+      640,
+      574
+     ],
+     "f": {
+      "cool": "7.2 kW",
+      "air": "61 CMM",
+      "dim": "880 x 798 x 310 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184435",
+     "model": "AJ030HCHNBC1",
+     "o": [
+      "9.2 kW",
+      ""
+     ],
+     "img": [
+      "aj030hchnbc1.webp",
+      640,
+      574
+     ],
+     "f": {
+      "cool": "9.2 kW",
+      "air": "61 CMM",
+      "dim": "880 x 798 x 310 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184434",
+     "model": "AJ040HCHNBC1",
+     "o": [
+      "11.0 kW",
+      ""
+     ],
+     "img": [
+      "aj040hchnbc1.webp",
+      640,
+      574
+     ],
+     "f": {
+      "cool": "11 kW",
+      "air": "61 CMM",
+      "dim": "880 x 798 x 310 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184433",
+     "model": "AJ050HCHNBC1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "aj050hchnbc1.webp",
+      590,
+      640
+     ],
+     "f": {
+      "cool": "14.5 kW",
+      "air": "79 CMM",
+      "dim": "940 x 998 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184432",
+     "model": "AJ060HCHNBC1",
+     "o": [
+      "17.0 kW",
+      ""
+     ],
+     "img": [
+      "aj060hchnbc1.webp",
+      590,
+      640
+     ],
+     "f": {
+      "cool": "17 kW",
+      "air": "79 CMM",
+      "dim": "940 x 998 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183602",
+   "name": "Bespoke AI 에어 콤보",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor",
+    "resi2|dehumidifiers-erv"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "하루 최대 제습량 32L로 대용량 제습",
+    "제습 청정 환기를 하나로 통합 공기질 관리",
+    "집안 제습을 도와주어 에어컨의 에너지 절감"
+   ],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/sac-aircombo-aj020ferpbc/AJ020FERPBC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000183602",
+     "model": "AJ020FERPBC1",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "aj020ferpbc1.webp",
+      640,
+      549
+     ],
+     "f": {
+      "air": "200 CMH",
+      "dim": "700 X 380 X 700 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183603",
+   "name": "Bespoke AI 에어 콤보",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor",
+    "resi2|dehumidifiers-erv"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "하루 최대 제습량 32L로 대용량 제습",
+    "제습 청정 환기를 하나로 통합 공기질 관리",
+    "집안 제습을 도와주어 에어컨의 에너지 절감"
+   ],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/sac-aircombo-aj020ferpbc/AJ020FERPBC2/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000183603",
+     "model": "AJ020FERPBC2",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "aj020ferpbc2.webp",
+      640,
+      550
+     ],
+     "f": {
+      "air": "200 CMH",
+      "dim": "700 X 380 X 700 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183106",
+   "name": "Infinite Line 무풍 시스템에어컨 (UV 실내기)",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "공간의 품격을 높이는 인피니트 디자인",
+    "고효율 에너지 맞춤절전 와이드 무풍 냉방",
+    "레이더 센서로 또 한번 새로워진 인피니트 AI"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/sac-infinite-amdn1ubh1-b2b/AM020DN1UBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000183106",
+     "model": "AM020DN1UBH1",
+     "o": [
+      "2.0 kW",
+      ""
+     ],
+     "img": [
+      "am020dn1ubh1.webp",
+      640,
+      268
+     ],
+     "f": {
+      "cool": "2.00 kW",
+      "heat": "2.30 kW",
+      "air": "6.00/5.00/4.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000183107",
+     "model": "AM023DN1UBH1",
+     "o": [
+      "2.3 kW",
+      ""
+     ],
+     "img": [
+      "am023dn1ubh1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "2.30 kW",
+      "heat": "2.60 kW",
+      "air": "6.00/5.00/4.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000183108",
+     "model": "AM032DN1UBH1",
+     "o": [
+      "3.2 kW",
+      ""
+     ],
+     "img": [
+      "am032dn1ubh1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "3.20 kW",
+      "heat": "3.60 kW",
+      "air": "7.00/6.00/5.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000183109",
+     "model": "AM040DN1UBH1",
+     "o": [
+      "4.0 kW",
+      ""
+     ],
+     "img": [
+      "am040dn1ubh1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "4.00 kW",
+      "heat": "4.50 kW",
+      "air": "8.00/7.00/6.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000183103",
+     "model": "AM052DN1UBH1",
+     "o": [
+      "5.2 kW",
+      ""
+     ],
+     "img": [
+      "am052dn1ubh1.webp",
+      640,
+      226
+     ],
+     "f": {
+      "cool": "5.20 kW",
+      "heat": "6.00 kW",
+      "air": "12.00/11.00/10.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000183104",
+     "model": "AM060DN1UBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "am060dn1ubh1.webp",
+      640,
+      226
+     ],
+     "f": {
+      "cool": "6.00 kW",
+      "heat": "6.80 kW",
+      "air": "15.00/13.00/11.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000183105",
+     "model": "AM072DN1UBH1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "am072dn1ubh1.webp",
+      640,
+      226
+     ],
+     "f": {
+      "cool": "7.20 kW",
+      "heat": "8.10 kW",
+      "air": "16.50/14.50/12.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183113",
+   "name": "Infinite AI 무풍 시스템에어컨 판넬",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-other"
+   ],
+   "type": {
+    "resi": [
+     "기타"
+    ]
+   },
+   "usp": [
+    "공간과의 조화와 공존",
+    "본질에 온전히 집중한 변치않는 가치",
+    "인피니트 디자인"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/sac-infinite-nrk1nw/PC1YNRK1NW/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000183113",
+     "model": "PC1YNRK1NW",
+     "o": [
+      "4.0 kW 이하 (중형 판넬)",
+      ""
+     ],
+     "img": [
+      "pc1ynrk1nw.webp",
+      640,
+      267
+     ],
+     "f": {
+      "dim": "1,205 x 38 x 502 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000183114",
+     "model": "PC1ZNRK1NW",
+     "o": [
+      "5.2 kW 이상 (대형 판넬)",
+      ""
+     ],
+     "img": [
+      "pc1znrk1nw.webp",
+      640,
+      226
+     ],
+     "f": {
+      "dim": "1,426 x 38 x 502 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183111",
+   "name": "Infinite Line 무풍 시스템에어컨 일반 판넬",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-other"
+   ],
+   "type": {
+    "resi": [
+     "기타"
+    ]
+   },
+   "usp": [
+    "공간과의 조화와 공존",
+    "본질에 온전히 집중한 변치않는 가치",
+    "인피니트 디자인"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/sac-infinite-nwk1nw/PC1YNWK1NW/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000183111",
+     "model": "PC1YNWK1NW",
+     "o": [
+      "4.0 kW 이하 (중형 판넬)",
+      ""
+     ],
+     "img": [
+      "pc1ynwk1nw.webp",
+      640,
+      267
+     ],
+     "f": {
+      "dim": "1,205 x 38 x 502 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000183112",
+     "model": "PC1ZNWK1NW",
+     "o": [
+      "5.2 kW 이상 (대형 판넬)",
+      ""
+     ],
+     "img": [
+      "pc1znwk1nw.webp",
+      640,
+      226
+     ],
+     "f": {
+      "dim": "1,426 x 38 x 502 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182305",
+   "name": "Infinite Line 무풍 시스템에어컨 냉방전용 (일반 실내기)",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor",
+    "resi2|cassette-wind-free",
+    "resi2|wall-mount",
+    "resi3|cool-only",
+    "resi4|1-way"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "인피니트 디자인",
+    "엣지 라이팅",
+    "와이드 무풍 냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/sac-infinite-ajcn1fbc1-b2b/AJ020CN1FBC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182305",
+     "model": "AJ020CN1FBC1",
+     "o": [
+      "2.0 kW",
+      ""
+     ],
+     "img": [
+      "aj020cn1fbc1.webp",
+      640,
+      268
+     ],
+     "f": {
+      "cool": "2.0 kW",
+      "air": "6.00/5.00/4.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182306",
+     "model": "AJ023CN1FBC1",
+     "o": [
+      "2.3 kW",
+      ""
+     ],
+     "img": [
+      "aj023cn1fbc1.webp",
+      640,
+      268
+     ],
+     "f": {
+      "cool": "2.3 kW",
+      "air": "6.00/5.00/4.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182307",
+     "model": "AJ032CN1FBC1",
+     "o": [
+      "3.2 kW",
+      ""
+     ],
+     "img": [
+      "aj032cn1fbc1.webp",
+      640,
+      268
+     ],
+     "f": {
+      "cool": "3.2 kW",
+      "air": "7.00/6.00/5.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182308",
+     "model": "AJ040CN1FBC1",
+     "o": [
+      "4.0 kW",
+      ""
+     ],
+     "img": [
+      "aj040cn1fbc1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "4.0 kW",
+      "air": "8.00/7.00/6.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182309",
+     "model": "AJ052CN1FBC1",
+     "o": [
+      "5.2 kW",
+      ""
+     ],
+     "img": [
+      "aj052cn1fbc1.webp",
+      640,
+      227
+     ],
+     "f": {
+      "cool": "5.2 kW",
+      "air": "12.00/11.00/10.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182310",
+     "model": "AJ060CN1FBC1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "aj060cn1fbc1.webp",
+      640,
+      226
+     ],
+     "f": {
+      "cool": "6.0 kW",
+      "air": "15.00/13.00/11.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182311",
+     "model": "AJ072CN1FBC1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "aj072cn1fbc1.webp",
+      640,
+      227
+     ],
+     "f": {
+      "cool": "7.2 kW",
+      "air": "16.50/14.50/12.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182312",
+   "name": "Infinite Line 무풍 시스템에어컨 냉방전용 (UV 실내기)",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor",
+    "resi2|cassette-wind-free",
+    "resi2|wall-mount",
+    "resi3|cool-only",
+    "resi4|1-way"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "인피니트 디자인",
+    "엣지 라이팅",
+    "와이드 무풍 냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/sac-infinite-ajcn1ubc1-b2b/AJ020CN1UBC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182312",
+     "model": "AJ020CN1UBC1",
+     "o": [
+      "2.0 kW",
+      ""
+     ],
+     "img": [
+      "aj020cn1ubc1.webp",
+      640,
+      268
+     ],
+     "f": {
+      "cool": "2.0 kW",
+      "air": "6.00/5.00/4.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182313",
+     "model": "AJ023CN1UBC1",
+     "o": [
+      "2.3 kW",
+      ""
+     ],
+     "img": [
+      "aj023cn1ubc1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "2.3 kW",
+      "air": "6.00/5.00/4.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182314",
+     "model": "AJ032CN1UBC1",
+     "o": [
+      "3.2 kW",
+      ""
+     ],
+     "img": [
+      "aj032cn1ubc1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "3.2 kW",
+      "air": "7.00/6.00/5.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182315",
+     "model": "AJ040CN1UBC1",
+     "o": [
+      "4.0 kW",
+      ""
+     ],
+     "img": [
+      "aj040cn1ubc1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "4.0 kW",
+      "air": "8.00/7.00/6.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182316",
+     "model": "AJ052CN1UBC1",
+     "o": [
+      "5.2 kW",
+      ""
+     ],
+     "img": [
+      "aj052cn1ubc1.webp",
+      640,
+      227
+     ],
+     "f": {
+      "cool": "5.2 kW",
+      "air": "12.00/11.00/10.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182317",
+     "model": "AJ060CN1UBC1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "aj060cn1ubc1.webp",
+      640,
+      226
+     ],
+     "f": {
+      "cool": "6.0 kW",
+      "air": "15.00/13.00/11.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182318",
+     "model": "AJ072CN1UBC1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "aj072cn1ubc1.webp",
+      640,
+      227
+     ],
+     "f": {
+      "cool": "7.2 kW",
+      "air": "16.50/14.50/12.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183151",
+   "name": "프리미엄 솔라셀 리모트",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-other"
+   ],
+   "type": {
+    "resi": [
+     "기타"
+    ]
+   },
+   "usp": [
+    "플라스틱 재생 ABS 소재",
+    "폐건전지 배출 없는 재충전 사용",
+    "직관적인 OLED 스크린"
+   ],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/sac-infinite-ar-ch01/AR-CH01/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000183151",
+     "model": "AR-CH01",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "ar-ch01.webp",
+      143,
+      640
+     ],
+     "f": {
+      "dim": "160 x 13 x 36 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182475",
+   "name": "Infinite Line 무풍 시스템에어컨 83.3㎡ 3실 (청정, UV 적용) / 단배관",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor",
+    "resi2|cassette-wind-free",
+    "resi2|wall-mount"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "실내기: 면적 83.8㎡, 용량: 10.3Kw",
+    "실외기: 면적 83.6㎡, 용량: 9.2Kw",
+    "Infinite Line, 조합률: 112%"
+   ],
+   "optNames": [
+    "유형",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/packge-infinite-ai23adu3p26csy-b2b/AI23ADU3P26CSY/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182475",
+     "model": "AI23ADU3P26CSY",
+     "o": [
+      "청정, UV 적용",
+      ""
+     ],
+     "img": [
+      "ai23adu3p26csy.webp",
+      604,
+      640
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182474",
+     "model": "AI23ADU3P26SSY",
+     "o": [
+      "UV 적용",
+      ""
+     ],
+     "img": [
+      "ai23adu3p26ssy.webp",
+      604,
+      640
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182473",
+     "model": "AI23ADX3P26SSY",
+     "o": [
+      "일반형",
+      ""
+     ],
+     "img": [
+      "ai23adx3p26ssy.webp",
+      604,
+      640
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182483",
+   "name": "Infinite Line 무풍 시스템에어컨 83.3㎡ 3실 (청정, UV 적용) / 다배관",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor",
+    "resi2|cassette-wind-free",
+    "resi2|wall-mount"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "실내기: 면적 83.8㎡, 용량: 10.3Kw",
+    "실외기: 면적 83.6㎡, 용량: 9.2Kw",
+    "Infinite Line, 조합률: 112%"
+   ],
+   "optNames": [
+    "유형",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/packge-infinite-ai23bdu3p26csy-b2b/AI23BDU3P26CSY/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182483",
+     "model": "AI23BDU3P26CSY",
+     "o": [
+      "청정, UV 적용",
+      ""
+     ],
+     "img": [
+      "ai23bdu3p26csy.webp",
+      604,
+      640
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182482",
+     "model": "AI23BDU3P26SSY",
+     "o": [
+      "UV 적용",
+      ""
+     ],
+     "img": [
+      "ai23bdu3p26ssy.webp",
+      604,
+      640
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182481",
+     "model": "AI23BDX3P26SSY",
+     "o": [
+      "일반형",
+      ""
+     ],
+     "img": [
+      "ai23bdx3p26ssy.webp",
+      604,
+      640
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182478",
+   "name": "Infinite Line 무풍 시스템에어컨 114.6㎡ 4실 (청정, UV 적용) / 단배관",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor",
+    "resi2|cassette-wind-free",
+    "resi2|wall-mount"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "실내기: 면적 114.6㎡, 용량: 14.1Kw",
+    "실외기: 면적 100㎡, 용량: 11Kw",
+    "Infinite Line, 조합률: 128%"
+   ],
+   "optNames": [
+    "유형",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/packge-infinite-ai30adu4p36csy-b2b/AI30ADU4P36CSY/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182478",
+     "model": "AI30ADU4P36CSY",
+     "o": [
+      "청정, UV 적용",
+      ""
+     ],
+     "img": [
+      "ai30adu4p36csy.webp",
+      640,
+      513
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182477",
+     "model": "AI30ADU4P36SSY",
+     "o": [
+      "UV 적용",
+      ""
+     ],
+     "img": [
+      "ai30adu4p36ssy.webp",
+      640,
+      513
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182476",
+     "model": "AI30ADX4P36SSY",
+     "o": [
+      "일반형",
+      ""
+     ],
+     "img": [
+      "ai30adx4p36ssy.webp",
+      640,
+      513
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182486",
+   "name": "Infinite Line 무풍 시스템에어컨 114.6㎡ 4실 (청정, UV 적용) / 다배관",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor",
+    "resi2|cassette-wind-free",
+    "resi2|wall-mount"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "실내기: 면적 114.6㎡, 용량: 14.1Kw",
+    "실외기: 면적 100㎡, 용량: 11Kw",
+    "Infinite Line, 조합률: 128%"
+   ],
+   "optNames": [
+    "유형",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/packge-infinite-ai30bdu4p36csy-b2b/AI30BDU4P36CSY/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182486",
+     "model": "AI30BDU4P36CSY",
+     "o": [
+      "청정, UV 적용",
+      ""
+     ],
+     "img": [
+      "ai30bdu4p36csy.webp",
+      640,
+      513
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182485",
+     "model": "AI30BDU4P36SSY",
+     "o": [
+      "UV 적용",
+      ""
+     ],
+     "img": [
+      "ai30bdu4p36ssy.webp",
+      640,
+      513
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182484",
+     "model": "AI30BDX4P36SSY",
+     "o": [
+      "일반형",
+      ""
+     ],
+     "img": [
+      "ai30bdx4p36ssy.webp",
+      640,
+      513
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182480",
+   "name": "Infinite Line 무풍 시스템에어컨 140.6㎡ 5실 (청정, UV 적용) / 단배관",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor",
+    "resi2|cassette-wind-free",
+    "resi2|wall-mount"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "실내기: 면적 140.6㎡, 용량: 17.3Kw",
+    "실외기: 면적 131.8㎡, 용량: 14.5Kw",
+    "Infinite Line, 조합률: 119%"
+   ],
+   "optNames": [
+    "유형",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/packge-infinite-ai40adu5p44csy-b2b/AI40ADU5P44CSY/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182480",
+     "model": "AI40ADU5P44CSY",
+     "o": [
+      "청정, UV 적용",
+      ""
+     ],
+     "img": [
+      "ai40adu5p44csy.webp",
+      640,
+      485
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182479",
+     "model": "AI40ADX5P44SSY",
+     "o": [
+      "일반형",
+      ""
+     ],
+     "img": [
+      "ai40adx5p44ssy.webp",
+      640,
+      485
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182489",
+   "name": "Infinite Line 무풍 시스템에어컨 140.6㎡ 5실 (청정, UV 적용) / 다배관",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor",
+    "resi2|cassette-wind-free",
+    "resi2|wall-mount"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "실내기: 면적 140.6㎡, 용량: 17.3Kw",
+    "실외기: 면적 131.8㎡, 용량: 14.5Kw",
+    "Infinite Line, 조합률: 119%"
+   ],
+   "optNames": [
+    "유형",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/packge-infinite-ai40bdu5p44csy-b2b/AI40BDU5P44CSY/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182489",
+     "model": "AI40BDU5P44CSY",
+     "o": [
+      "청정, UV 적용",
+      ""
+     ],
+     "img": [
+      "ai40bdu5p44csy.webp",
+      640,
+      485
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182488",
+     "model": "AI40BDU5P44SSY",
+     "o": [
+      "UV 적용",
+      ""
+     ],
+     "img": [
+      "ai40bdu5p44ssy.webp",
+      640,
+      485
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182487",
+     "model": "AI40BDX5P44SSY",
+     "o": [
+      "일반형",
+      ""
+     ],
+     "img": [
+      "ai40bdx5p44ssy.webp",
+      640,
+      485
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181247",
+   "name": "무풍 1Way 냉방전용",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-indoor",
+    "resi2|cassette-wind-free",
+    "resi2|wall-mount",
+    "resi3|cool-only",
+    "resi4|1-way"
+   ],
+   "type": {
+    "resi": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "실내 공간을 더욱 넓게 사용",
+    "전 공간에 실내기 설치 가능",
+    "직바람 없이 시원한 무풍냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/aj-bn1pbc1/AJ012BN1PBC2/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181250",
+     "model": "AJ020BN1PBC1",
+     "o": [
+      "2.0 kW",
+      ""
+     ],
+     "img": [
+      "aj020bn1pbc1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "2.0 kW",
+      "air": "6.00/5.00/4.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181251",
+     "model": "AJ023BN1PBC1",
+     "o": [
+      "2.3 kW",
+      ""
+     ],
+     "img": [
+      "aj023bn1pbc1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "2.3 kW",
+      "air": "6.00/5.00/4.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181252",
+     "model": "AJ032BN1PBC1",
+     "o": [
+      "3.2 kW",
+      ""
+     ],
+     "img": [
+      "aj032bn1pbc1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "3.2 kW",
+      "air": "7.00/6.00/5.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181253",
+     "model": "AJ040BN1PBC1",
+     "o": [
+      "4.0 kW",
+      ""
+     ],
+     "img": [
+      "aj040bn1pbc1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "4.0 kW",
+      "air": "8.00/7.00/6.00 CMM",
+      "dim": "970 x 135 x 410 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181254",
+     "model": "AJ052BN1PBC1",
+     "o": [
+      "5.2 kW",
+      ""
+     ],
+     "img": [
+      "aj052bn1pbc1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "5.2 kW",
+      "air": "12.00/11.00/10.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181255",
+     "model": "AJ060BN1PBC1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "aj060bn1pbc1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "6.0 kW",
+      "air": "15.00/13.00/11.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181256",
+     "model": "AJ072BN1PBC1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "aj072bn1pbc1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "7.2 kW",
+      "air": "16.50/14.50/12.00 CMM",
+      "dim": "1,200 x 138 x 450 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181247",
+     "model": "AJ012BN1PBC2",
+     "o": [
+      "1.2 kW, 소형",
+      ""
+     ],
+     "img": [
+      "aj012bn1pbc2.webp",
+      640,
+      279
+     ],
+     "f": {
+      "cool": "1.2 kW",
+      "air": "4.60/4.10/3.80 CMM",
+      "dim": "740 x 135 x 360 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181248",
+     "model": "AJ016BN1PBC2",
+     "o": [
+      "1.6 kW, 소형",
+      ""
+     ],
+     "img": [
+      "aj016bn1pbc2.webp",
+      640,
+      279
+     ],
+     "f": {
+      "cool": "1.6 kW",
+      "air": "4.80/4.30/4.10 CMM",
+      "dim": "740 x 135 x 360 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000181249",
+     "model": "AJ020BN1PBC2",
+     "o": [
+      "2.0 kW, 소형",
+      ""
+     ],
+     "img": [
+      "aj020bn1pbc2.webp",
+      640,
+      280
+     ],
+     "f": {
+      "cool": "2.0 kW",
+      "air": "5.10/4.60/4.30 CMM",
+      "dim": "740 x 135 x 360 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 7
+  },
+  {
+   "id": "G000183613",
+   "name": "시스템에어컨 인테리어핏 판넬",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-other"
+   ],
+   "type": {
+    "resi": [
+     "기타"
+    ]
+   },
+   "usp": [
+    "다양한 환경에 핏되는 인테리어핏 디자인",
+    "낮은 천장 높이에도 설치 가능한 슬림핏 구조",
+    "빠르고 쉽게 결합할 수 있는 간편 설치"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/sac-interiorfit-sk1nrr/PC1MWSK1NRR/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000183613",
+     "model": "PC1MWSK1NRR",
+     "o": [
+      "소형 판넬",
+      ""
+     ],
+     "img": [
+      "pc1mwsk1nrr.webp",
+      640,
+      308
+     ],
+     "f": {
+      "dim": "1,090 x 73 x 525 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000183614",
+     "model": "PC1NWSK1NRR",
+     "o": [
+      "중형 판넬",
+      ""
+     ],
+     "img": [
+      "pc1nwsk1nrr.webp",
+      640,
+      291
+     ],
+     "f": {
+      "dim": "1,326 x 149 x 603 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000183615",
+     "model": "PC1BWSK1NRR",
+     "o": [
+      "대형 판넬",
+      ""
+     ],
+     "img": [
+      "pc1bwsk1nrr.webp",
+      640,
+      251
+     ],
+     "f": {
+      "dim": "1,546 x 176 x 603 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182394",
+   "name": "시스템 제습기",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|dehumidifiers",
+    "resi2|other"
+   ],
+   "type": {
+    "resi": [
+     "제습기"
+    ]
+   },
+   "usp": [
+    "뛰어난 공간 활용성",
+    "저소음 인버터 제습기",
+    "강력한 제습"
+   ],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/ay047ba1sba/AY047BA1SBA/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182394",
+     "model": "AY047BA1SBA",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "ay047ba1sba.webp",
+      640,
+      391
+     ],
+     "f": {
+      "dim": "535 x 150 x 290 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000179203",
+   "name": "DVM Home 다배관",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-outdoor",
+    "resi1|general-housing"
+   ],
+   "type": {
+    "resi": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "설치가 편리한 다배관 방식",
+    "경제적인 전기요금 절감",
+    "경제적인 초절전 냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/dvm-home-outdoor-residential-cooling-rxh5bc1/AJ050RXH5BC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000179203",
+     "model": "AJ050RXH5BC1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "aj050rxh5bc1.webp",
+      512,
+      558
+     ],
+     "f": {
+      "cool": "14.5 kW",
+      "air": "70 CMM",
+      "dim": "940 x 998 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G500147336",
+   "name": "DVM Home (무풍)단배관",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-outdoor",
+    "resi1|general-housing",
+    "resi3|cool-only"
+   ],
+   "type": {
+    "resi": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "최적의 주거용 공조 솔루션",
+    "실내기 최대 9대 연결",
+    "공간 제약없는 깔끔한 설치"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/dvm-home-outdoor-residential-cooling/AJ030MXHNBC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500147336",
+     "model": "AJ030MXHNBC1",
+     "o": [
+      "9.2 kW",
+      ""
+     ],
+     "img": [
+      "aj030mxhnbc1.webp",
+      595,
+      522
+     ],
+     "f": {
+      "cool": "9.2 kW",
+      "air": "60 CMM",
+      "dim": "880 x 798 x 310 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500147337",
+     "model": "AJ040MXHNBC1",
+     "o": [
+      "11.0 kW",
+      ""
+     ],
+     "img": [
+      "aj040mxhnbc1.webp",
+      640,
+      561
+     ],
+     "f": {
+      "cool": "11 kW",
+      "air": "60 CMM",
+      "dim": "880 x 798 x 310 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500147872",
+     "model": "AJ050MXHNBC1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "aj050mxhnbc1.webp",
+      530,
+      570
+     ],
+     "f": {
+      "cool": "14.5 kW",
+      "air": "70 CMM",
+      "dim": "940 x 998 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500147873",
+     "model": "AJ060MXHNBC1",
+     "o": [
+      "17.0 kW",
+      ""
+     ],
+     "img": [
+      "aj060mxhnbc1.webp",
+      440,
+      582
+     ],
+     "f": {
+      "cool": "17 kW",
+      "air": "100 CMM",
+      "dim": "940 x 1,210 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G500123060",
+   "name": "DVM S Renewal",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-outdoor",
+    "resi1|renewal",
+    "resi3|cool-only"
+   ],
+   "type": {
+    "resi": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "국내 '유일' 리뉴얼 전용 시스템에어컨",
+    "배관공사 없이 최신제품 업그레이드",
+    "공사 비용 및 시간 단축"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/dvm-s-eco-renewal-outdoor/AM075FXMRHC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500123059",
+     "model": "AM050FXMRHC1",
+     "o": [
+      "14.5 kW",
+      ""
+     ],
+     "img": [
+      "am050fxmrhc1.webp",
+      330,
+      330
+     ],
+     "f": {
+      "cool": "14.5 kW",
+      "air": "110 CMM",
+      "dim": "940×1,210×330 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500123060",
+     "model": "AM075FXMRHC1",
+     "o": [
+      "20.0 kW",
+      ""
+     ],
+     "img": [
+      "am075fxmrhc1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "20.0 kW",
+      "air": "110 CMM",
+      "dim": "940x1,420x330 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 1
+  },
+  {
+   "id": "G500130897",
+   "name": "DVM S SLIM",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-outdoor",
+    "resi1|complex-building",
+    "resi3|cool-only"
+   ],
+   "type": {
+    "resi": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "주상복합 최적 공조 솔루션",
+    "원활한 토출풍 배출",
+    "10 m/s 강력한 토출풍"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/dvm-s-slim-outdoor-for-complex/AM080HXLDHC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500130897",
+     "model": "AM080HXLDHC1",
+     "o": [
+      "21.7 kW",
+      ""
+     ],
+     "img": [
+      "am080hxldhc1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "21.7 kW",
+      "air": "100 CMM",
+      "dim": "750 x 1,750 x 500 mm",
+      "ref": "R-410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000181178",
+   "name": "에어모니터 플러스",
+   "pages": [
+    "resi"
+   ],
+   "tags": [
+    "resi0|cooling-for-residential-other",
+    "resi2|other"
+   ],
+   "type": {
+    "resi": [
+     "기타"
+    ]
+   },
+   "usp": [
+    "공간 인테리어 완성",
+    "5가지 공기질 센싱",
+    "사용자 위치 중심의 AI 맞춤 케어"
+   ],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.comcooling-for-residential/airmonitor-acm-b1m1sc/ACM-B1M1SC/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000181178",
+     "model": "ACM-B1M1SC",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "acm-b1m1sc.webp",
+      526,
+      640
+     ],
+     "f": {
+      "dim": "82 x 87 x 82 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000184153",
+   "name": "EHS 히트펌프 보일러",
+   "pages": [
+    "ehs"
+   ],
+   "tags": [
+    "ehs0|heat-pump-ehs-for-air-heat"
+   ],
+   "type": {
+    "ehs": [
+     "공기열 히트펌프"
+    ]
+   },
+   "usp": [
+    "혹한 속에서도 유지되는 고온 성능",
+    "저온 환경에서 결빙 걱정 없는 안전성",
+    "첨단 소음 저감 기술 저소음 운전"
+   ],
+   "optNames": [
+    "용량",
+    "유형"
+   ],
+   "src": "https://www.samsung.comheat-pump-boilers/ehs-for-air-heat/AE080JCYDBG1/",
+   "detail": "/ehs.html",
+   "models": [
+    {
+     "gid": "G000184152",
+     "model": "AE080JCYDHG1",
+     "o": [
+      "8.0 kW",
+      "삼상"
+     ],
+     "img": [
+      "ae080jcydhg1.webp",
+      640,
+      512
+     ],
+     "f": {
+      "heat": "8.00 kW",
+      "dim": "실외기 1270 x 1018 x 530 mm",
+      "ref": "실외기 R32"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184153",
+     "model": "AE080JCYDBG1",
+     "o": [
+      "8.0 kW",
+      "단상"
+     ],
+     "img": [
+      "ae080jcydbg1.webp",
+      640,
+      512
+     ],
+     "f": {
+      "heat": "8.00 kW",
+      "dim": "실외기 1270 x 1018 x 530 mm",
+      "ref": "실외기 R32"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184148",
+     "model": "AE160JCYDHG1",
+     "o": [
+      "16.0 kW",
+      "삼상"
+     ],
+     "img": [
+      "ae160jcydhg1.webp",
+      640,
+      512
+     ],
+     "f": {
+      "heat": "16.00 kW",
+      "dim": "실외기 1270 x 1018 x 530 mm",
+      "ref": "실외기 R32"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184149",
+     "model": "AE160JCYDBG1",
+     "o": [
+      "16.0 kW",
+      "단상"
+     ],
+     "img": [
+      "ae160jcydbg1.webp",
+      640,
+      512
+     ],
+     "f": {
+      "heat": "16.00 kW",
+      "dim": "실외기 1270 x 1018 x 530 mm",
+      "ref": "실외기 R32"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184150",
+     "model": "AE120JCYDHG1",
+     "o": [
+      "12.0 kW",
+      "삼상"
+     ],
+     "img": [
+      "ae120jcydhg1.webp",
+      640,
+      512
+     ],
+     "f": {
+      "heat": "12.00 kW",
+      "dim": "실외기 1270 x 1018 x 530 mm",
+      "ref": "실외기 R32"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184151",
+     "model": "AE120JCYDBG1",
+     "o": [
+      "12.0 kW",
+      "단상"
+     ],
+     "img": [
+      "ae120jcydbg1.webp",
+      640,
+      512
+     ],
+     "f": {
+      "heat": "12.00 kW",
+      "dim": "실외기 1270 x 1018 x 530 mm",
+      "ref": "실외기 R32"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 1
+  },
+  {
+   "id": "G500124162",
+   "name": "히트펌프 보일러 (일반전기용)",
+   "pages": [
+    "ehs"
+   ],
+   "tags": [],
+   "type": {},
+   "usp": [
+    "경제적인 바닥난방 및 급탕 솔루션",
+    "일반 보일러 대비 뛰어난 경제성",
+    "공기열과 전기를 이용한 경제적인 시스템"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comheat-pump-boilers/ehs-for-general/AM520FNBDBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500124161",
+     "model": "AM320FNBDBH1",
+     "o": [
+      "32.0 kW",
+      ""
+     ],
+     "img": [
+      "am320fnbdbh1.webp",
+      623,
+      621
+     ],
+     "f": {
+      "cool": "29.0 kW",
+      "heat": "32.0 kW",
+      "dim": "518 x 627 x 330 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500124162",
+     "model": "AM520FNBDBH1",
+     "o": [
+      "52.0 kW",
+      ""
+     ],
+     "img": [
+      "am520fnbdbh1.webp",
+      623,
+      621
+     ],
+     "f": {
+      "cool": "46.4 kW",
+      "heat": "52.0 kW",
+      "dim": "518 x 627 x 330 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 1
+  },
+  {
+   "id": "G000184144",
+   "name": "가정용 환기 시스템",
+   "pages": [
+    "vent"
+   ],
+   "tags": [
+    "vent0|housing"
+   ],
+   "type": {},
+   "usp": [
+    "쾌적하고 경제적인 청정 환기 시스템",
+    "SmartThings Air Care 에어모니터 연동 솔루션",
+    "최대 39dB의 저소음 에어케어"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comventilations/system-erv-an4000e/AN010BSKGBN1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000184143",
+     "model": "AN015BSKGBN1",
+     "o": [
+      "150 CMH",
+      ""
+     ],
+     "img": [
+      "an015bskgbn1.webp",
+      640,
+      613
+     ],
+     "f": {
+      "dim": "700 X 268 X 600 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184144",
+     "model": "AN010BSKGBN1",
+     "o": [
+      "100 CMH",
+      ""
+     ],
+     "img": [
+      "an010bskgbn1.webp",
+      640,
+      613
+     ],
+     "f": {
+      "dim": "700 X 268 X 600 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184142",
+     "model": "AN020BSKGBN1",
+     "o": [
+      "200 CMH",
+      ""
+     ],
+     "img": [
+      "an020bskgbn1.webp",
+      640,
+      613
+     ],
+     "f": {
+      "dim": "700 X 268 X 600 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000184141",
+     "model": "AN025BSKGBN1",
+     "o": [
+      "250 CMH",
+      ""
+     ],
+     "img": [
+      "an025bskgbn1.webp",
+      640,
+      613
+     ],
+     "f": {
+      "dim": "700 X 268 X 600 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 1
+  },
+  {
+   "id": "G000182304",
+   "name": "시스템 청정환기",
+   "pages": [
+    "vent"
+   ],
+   "tags": [],
+   "type": {},
+   "usp": [
+    "환기와 공기청정을 한번에",
+    "무풍 청정환기",
+    "초미세청정 99.9"
+   ],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.comventilations/system-clean-ventilation-an005cn1pbn1/AN005CN1PBN1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182304",
+     "model": "AN005CN1PBN1",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "an005cn1pbn1.webp",
+      640,
+      115
+     ],
+     "f": {
+      "dim": "1200 x 183 x 320 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G500128013",
+   "name": "상업용 전열교환기",
+   "pages": [
+    "vent"
+   ],
+   "tags": [
+    "vent0|commercial"
+   ],
+   "type": {},
+   "usp": [
+    "쾌적하고 경제적인 청정 환기 시스템",
+    "전열교환 방식 시스템",
+    "환기로 절약하는 냉난방 에너지 세이빙"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comventilations/erv-for-commercial/AN025FSKLBN1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500128013",
+     "model": "AN025FSKLBN1",
+     "o": [
+      "250 ㎥/hr",
+      ""
+     ],
+     "img": [
+      "an025fsklbn1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "dim": "600x350x660 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500128014",
+     "model": "AN035FSKLBN1",
+     "o": [
+      "350 ㎥/hr",
+      ""
+     ],
+     "img": [
+      "an035fsklbn1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "dim": "1012x270x1000 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500128015",
+     "model": "AN050FSKLBN1",
+     "o": [
+      "500 ㎥/hr",
+      ""
+     ],
+     "img": [
+      "an050fsklbn1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "dim": "1012x270x1000 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500128016",
+     "model": "AN080FSKLBN1",
+     "o": [
+      "800 ㎥/hr",
+      ""
+     ],
+     "img": [
+      "an080fsklbn1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "dim": "1220x340x1135 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500125835",
+     "model": "AN100FSKLBN1",
+     "o": [
+      "1000 ㎥/hr",
+      ""
+     ],
+     "img": [
+      "an100fsklbn1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "dim": "1220x340x1135 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G500137224",
+   "name": "DVM 칠러",
+   "pages": [
+    "central"
+   ],
+   "tags": [
+    "central0|outdoor",
+    "central1|220v-1-phase",
+    "central1|380v-3-phase"
+   ],
+   "type": {
+    "central": [
+     "실외기"
+    ]
+   },
+   "usp": [
+    "모듈 조합으로 용량 확장 용이",
+    "고효율 제품으로 난방 신뢰성 우수",
+    "기존 Chiller 제품과 결합 가능"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcentral-air-conditionings/dvm-chiller/AG020KSVAJH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G500137221",
+     "model": "AG016KSVAHH1",
+     "o": [
+      "56.0 kW, 일반전원",
+      ""
+     ],
+     "img": [
+      "ag016ksvahh1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "56.0 kW",
+      "heat": "56.0 kW",
+      "air": "364(182 x 2) CMM",
+      "dim": "1,795 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500137223",
+     "model": "AG020KSVAHH1",
+     "o": [
+      "70.0 kW, 일반전원",
+      ""
+     ],
+     "img": [
+      "ag020ksvahh1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "65.0 kW",
+      "heat": "70.0 kW",
+      "air": "392(196 x 2) CMM",
+      "dim": "1,795 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G500137224",
+     "model": "AG020KSVAJH1",
+     "o": [
+      "70.0 kW, 공장전원",
+      ""
+     ],
+     "img": [
+      "ag020ksvajh1.webp",
+      640,
+      427
+     ],
+     "f": {
+      "cool": "65.0 kW",
+      "heat": "70.0 kW",
+      "air": "392(196 x 2) CMM",
+      "dim": "1,795 x 1,695 x 765 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 2
+  },
+  {
+   "id": "G000182543",
+   "name": "무풍 1Way (Wi-Fi 내장형)",
+   "pages": [
+    "central"
+   ],
+   "tags": [
+    "central0|indoor",
+    "central1|220v-1-phase"
+   ],
+   "type": {
+    "central": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "직바람 없이 시원한 무풍냉방",
+    "실내 공간을 더욱 넓게 사용",
+    "냉기를 더 멀리 더 빠르게 균일냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcentral-air-conditionings/ag-bn1dbh1/AG026BN1DBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182543",
+     "model": "AG026BN1DBH1",
+     "o": [
+      "2.6 kW",
+      ""
+     ],
+     "img": [
+      "ag026bn1dbh1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "2.60 kW",
+      "heat": "4.30 kW",
+      "air": "6.8 / 5.8 / 4.9 CMM",
+      "dim": "970 x 135 x 410 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182544",
+     "model": "AG032BN1DBH1",
+     "o": [
+      "3.2 kW",
+      ""
+     ],
+     "img": [
+      "ag032bn1dbh1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "3.20 kW",
+      "heat": "5.20 kW",
+      "air": "7.8 / 6.8 / 5.8 CMM",
+      "dim": "970 x 135 x 410 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182545",
+     "model": "AG042BN1DBH1",
+     "o": [
+      "4.15 kW",
+      ""
+     ],
+     "img": [
+      "ag042bn1dbh1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "4.15 kW",
+      "heat": "6.80 kW",
+      "air": "14.6 / 12.6 / 10.7 CMM",
+      "dim": "1,200 x 138 x 450 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182546",
+     "model": "AG047BN1DBH1",
+     "o": [
+      "4.7 kW",
+      ""
+     ],
+     "img": [
+      "ag047bn1dbh1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "4.70 kW",
+      "heat": "7.80 kW",
+      "air": "16.0 / 14.1 / 11.6 CMM",
+      "dim": "1,200 x 138 x 450 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182530",
+   "name": "무풍 1Way",
+   "pages": [
+    "central"
+   ],
+   "tags": [
+    "central0|indoor",
+    "central1|220v-1-phase"
+   ],
+   "type": {
+    "central": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "직바람 없이 시원한 무풍냉방",
+    "실내 공간을 더욱 넓게 사용",
+    "냉기를 더 멀리 더 빠르게 균일냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcentral-air-conditionings/ag-rn1dbh1/AG026RN1DBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182530",
+     "model": "AG026RN1DBH1",
+     "o": [
+      "2.6 kW",
+      ""
+     ],
+     "img": [
+      "ag026rn1dbh1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "조건 A / B : 2.60 / 2.70 kW",
+      "heat": "조건 A / B : 4.30 / 2.60 kW",
+      "air": "6.8 / 5.8 / 4.9 CMM",
+      "dim": "970 x 135 x 410 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182531",
+     "model": "AG032RN1DBH1",
+     "o": [
+      "3.2 kW",
+      ""
+     ],
+     "img": [
+      "ag032rn1dbh1.webp",
+      640,
+      267
+     ],
+     "f": {
+      "cool": "조건 A / B : 3.20 / 3.50 kW",
+      "heat": "조건 A / B : 5.20 / 3.10 kW",
+      "air": "7.8 / 6.8 / 5.8 CMM",
+      "dim": "970 x 135 x 410 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182532",
+     "model": "AG047RN1DBH1",
+     "o": [
+      "4.7 kW",
+      ""
+     ],
+     "img": [
+      "ag047rn1dbh1.webp",
+      640,
+      225
+     ],
+     "f": {
+      "cool": "조건 A / B : 4.70 / 5.10 kW",
+      "heat": "조건 A / B : 7.80 / 4.80 kW",
+      "air": "16.0 / 14.1 / 11.6 CMM",
+      "dim": "1,200 x 138 x 450 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182533",
+   "name": "2 Way",
+   "pages": [
+    "central"
+   ],
+   "tags": [
+    "central0|indoor",
+    "central1|220v-1-phase"
+   ],
+   "type": {
+    "central": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "공간 맞춤형 강력한 냉방",
+    "화사한 공간 연출",
+    "저소음 & 에너지 절감 실현"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcentral-air-conditionings/ag-cn2dbh1/AG040CN2DBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182533",
+     "model": "AG040CN2DBH1",
+     "o": [
+      "4.0 kW",
+      ""
+     ],
+     "img": [
+      "ag040cn2dbh1.webp",
+      640,
+      404
+     ],
+     "f": {
+      "cool": "조건 A / B : 4.00 / 4.30 kW",
+      "heat": "조건 A / B : 6.90 / 6.70 kW",
+      "air": "13.6 / 9.7 / 7.8 CMM",
+      "dim": "890 x 230 x 575 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182534",
+     "model": "AG045CN2DBH1",
+     "o": [
+      "4.46 kW",
+      ""
+     ],
+     "img": [
+      "ag045cn2dbh1.webp",
+      640,
+      404
+     ],
+     "f": {
+      "cool": "조건 A / B : 4.46 / 4.80 kW",
+      "heat": "조건 A / B : 8.00 / 7.80 kW",
+      "air": "15.5 / 13.6 / 9.7 CMM",
+      "dim": "890 x 230 x 575 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182535",
+   "name": "무풍 4Way",
+   "pages": [
+    "central"
+   ],
+   "tags": [
+    "central0|indoor",
+    "central1|220v-1-phase"
+   ],
+   "type": {
+    "central": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "직바람 없이 시원한 무풍냉방",
+    "무풍 지능냉방으로 자동 조절",
+    "인체감지 지능냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcentral-air-conditionings/ag-an4dbh1/AG060AN4DBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182535",
+     "model": "AG060AN4DBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ag060an4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "조건 A / B : 6.00 / 6.50 kW",
+      "heat": "조건 A / B : 11.50 / 7.00 kW",
+      "air": "18.9 / 16.5 / 13.6 CMM",
+      "dim": "840 x 204 x 840 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182536",
+     "model": "AG072AN4DBH1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ag072an4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "조건 A / B : 7.20 / 7.80 kW",
+      "heat": "조건 A / B : 12.50 / 7.60 kW",
+      "air": "21.3 / 18.9 / 16.5 CMM",
+      "dim": "840 x 204 x 840 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182537",
+     "model": "AG090AN4DBH1",
+     "o": [
+      "9.0 kW",
+      ""
+     ],
+     "img": [
+      "ag090an4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "조건 A / B : 9.00 / 9.72 kW",
+      "heat": "조건 A / B : 15.00 / 10.00 kW",
+      "air": "23.3 / 21.3 / 19.4 CMM",
+      "dim": "840 x 246 x 840 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182538",
+     "model": "AG105AN4DBH1",
+     "o": [
+      "10.5 kW",
+      ""
+     ],
+     "img": [
+      "ag105an4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "조건 A / B : 10.50 / 11.30 kW",
+      "heat": "조건 A / B : 18.00 / 11.00 kW",
+      "air": "30.1 / 28.1 / 26.2 CMM",
+      "dim": "840 x 246 x 840 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182547",
+   "name": "무풍 4Way (Wi-Fi 내장형)",
+   "pages": [
+    "central"
+   ],
+   "tags": [
+    "central0|indoor",
+    "central1|220v-1-phase"
+   ],
+   "type": {
+    "central": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "직바람 없이 시원한 무풍냉방",
+    "무풍 지능냉방으로 자동 조절",
+    "인체감지 지능냉방"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcentral-air-conditionings/ag-bn4dbh1/AG060BN4DBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182547",
+     "model": "AG060BN4DBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ag060bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "6.00 kW",
+      "heat": "11.50 kW",
+      "air": "18.9 / 16.5 / 15.5 CMM",
+      "dim": "840 x 204 x 840 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182548",
+     "model": "AG072BN4DBH1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ag072bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "7.20 kW",
+      "heat": "12.50 kW",
+      "air": "21.3 / 18.9 / 16.5 CMM",
+      "dim": "840 x 204 x 840 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182549",
+     "model": "AG090BN4DBH1",
+     "o": [
+      "9.0 kW",
+      ""
+     ],
+     "img": [
+      "ag090bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "9.00 kW",
+      "heat": "15.00 kW",
+      "air": "23.3 / 21.3 / 19.4 CMM",
+      "dim": "840 x 246 x 840 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182550",
+     "model": "AG105BN4DBH1",
+     "o": [
+      "10.5 kW",
+      ""
+     ],
+     "img": [
+      "ag105bn4dbh1.webp",
+      640,
+      640
+     ],
+     "f": {
+      "cool": "10.50 kW",
+      "heat": "18.00 kW",
+      "air": "30.1 / 28.1 / 26.2 CMM",
+      "dim": "840 x 246 x 840 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182551",
+   "name": "시스템에어컨 360 (Wi-Fi 내장형)",
+   "pages": [
+    "central"
+   ],
+   "tags": [
+    "central0|indoor",
+    "central1|220v-1-phase"
+   ],
+   "type": {
+    "central": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "사각지대가 없는 균일한 냉방",
+    "편안하고 쾌적한 냉방",
+    "인테리어 효과에 뛰어난 디자인 판넬"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcentral-air-conditionings/ag-bn6pbh1/AG060BN6PBH1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182551",
+     "model": "AG060BN6PBH1",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ag060bn6pbh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "6.00 kW",
+      "heat": "11.50 kW",
+      "air": "21.0 / 17.5 / 15.0 CMM",
+      "dim": "947 x 281 x 947 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182552",
+     "model": "AG072BN6PBH1",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ag072bn6pbh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "7.20 kW",
+      "heat": "12.50 kW",
+      "air": "22.0 / 19.0 / 16.0 CMM",
+      "dim": "947 x 365 x 947 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182553",
+     "model": "AG090BN6PBH1",
+     "o": [
+      "9.0 kW",
+      ""
+     ],
+     "img": [
+      "ag090bn6pbh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "9.00 kW",
+      "heat": "15.00 kW",
+      "air": "25.5 / 22.5 / 20.0 CMM",
+      "dim": "947 x 365 x 947 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182554",
+     "model": "AG105BN6PBH1",
+     "o": [
+      "10.5 kW",
+      ""
+     ],
+     "img": [
+      "ag105bn6pbh1.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "10.50 kW",
+      "heat": "18.00 kW",
+      "air": "31.5 / 27.0 / 24.0 CMM",
+      "dim": "947 x 365 x 947 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182564",
+   "name": "시스템에어컨 360 청정 (Wi-Fi 내장형)",
+   "pages": [
+    "central"
+   ],
+   "tags": [
+    "central0|indoor",
+    "central1|220v-1-phase"
+   ],
+   "type": {
+    "central": [
+     "실내기"
+    ]
+   },
+   "usp": [
+    "사각지대가 없는 균일한 냉방",
+    "편안하고 쾌적한 냉방",
+    "인테리어 효과에 뛰어난 디자인 판넬"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcentral-air-conditionings/ag-bn6pbh2-b2b/AG060BN6PBH2/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182564",
+     "model": "AG060BN6PBH2",
+     "o": [
+      "6.0 kW",
+      ""
+     ],
+     "img": [
+      "ag060bn6pbh2.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "6.00 kW",
+      "heat": "11.50 kW",
+      "air": "24.9/22.0/19.2 CMM",
+      "dim": "947 x 281 x 947 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182565",
+     "model": "AG072BN6PBH2",
+     "o": [
+      "7.2 kW",
+      ""
+     ],
+     "img": [
+      "ag072bn6pbh2.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "7.20 kW",
+      "heat": "12.50 kW",
+      "air": "29.8/27.0/24.3 CMM",
+      "dim": "947 x 365 x 947 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182566",
+     "model": "AG090BN6PBH2",
+     "o": [
+      "9.0 kW",
+      ""
+     ],
+     "img": [
+      "ag090bn6pbh2.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "9.00 kW",
+      "heat": "15.00 kW",
+      "air": "34.2/31.5/28.7 CMM",
+      "dim": "947 x 365 x 947 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182567",
+     "model": "AG105BN6PBH2",
+     "o": [
+      "10.5 kW",
+      ""
+     ],
+     "img": [
+      "ag105bn6pbh2.webp",
+      640,
+      639
+     ],
+     "f": {
+      "cool": "10.50 kW",
+      "heat": "18.00 kW",
+      "air": "35.3/32.0/28.7 CMM",
+      "dim": "947 x 365 x 947 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182050",
+   "name": "인버터 콘덴싱유닛",
+   "pages": [
+    "cold"
+   ],
+   "tags": [],
+   "type": {},
+   "usp": [
+    "고효율 & 저소음 운전",
+    "혹서기 안정적인 냉장 성능",
+    "야간 정음 모드"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcold_chain_system/aq-cxrdbc1/AQ020CXRDBC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182050",
+     "model": "AQ020CXRDBC1",
+     "o": [
+      "3.5 kW",
+      ""
+     ],
+     "img": [
+      "aq020cxrdbc1.webp",
+      640,
+      561
+     ],
+     "f": {
+      "cool": "3.5 kW",
+      "dim": "880 x 798 x 310 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182051",
+     "model": "AQ030CXRDBC1",
+     "o": [
+      "5.4 kW",
+      ""
+     ],
+     "img": [
+      "aq030cxrdbc1.webp",
+      640,
+      561
+     ],
+     "f": {
+      "cool": "5.4 kW",
+      "dim": "880 x 798 x 310 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182052",
+     "model": "AQ040CXRDBC1",
+     "o": [
+      "8.0 kW",
+      ""
+     ],
+     "img": [
+      "aq040cxrdbc1.webp",
+      589,
+      640
+     ],
+     "f": {
+      "cool": "8.0 kW",
+      "dim": "940 x 998 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182053",
+   "name": "인버터 콘덴싱유닛",
+   "pages": [
+    "cold"
+   ],
+   "tags": [],
+   "type": {},
+   "usp": [
+    "고효율 & 저소음 운전",
+    "혹서기 안정적인 냉장 성능",
+    "야간 정음 모드"
+   ],
+   "optNames": [
+    "용량",
+    ""
+   ],
+   "src": "https://www.samsung.comcold_chain_system/aq-cxrdhc1/AQ040CXRDHC1/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182053",
+     "model": "AQ040CXRDHC1",
+     "o": [
+      "8.0 kW",
+      ""
+     ],
+     "img": [
+      "aq040cxrdhc1.webp",
+      589,
+      640
+     ],
+     "f": {
+      "cool": "8.0 kW",
+      "dim": "940 x 998 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182054",
+     "model": "AQ050CXRDHC1",
+     "o": [
+      "9.9 kW",
+      ""
+     ],
+     "img": [
+      "aq050cxrdhc1.webp",
+      589,
+      640
+     ],
+     "f": {
+      "cool": "9.9 kW",
+      "dim": "940 x 998 x 330 mm",
+      "ref": "R410A"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183003",
+   "name": "빌딩통합솔루션 b.IoT",
+   "pages": [
+    "sol"
+   ],
+   "tags": [],
+   "type": {},
+   "usp": [],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.com/sec/business/sac-solution/sac-solution-ast-bl1a/AST-BL1A/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000183003",
+     "model": "AST-BL1A",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "ast-bl1a.webp",
+      640,
+      359
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183000",
+   "name": "통합관리시스템 DMS 2.5",
+   "pages": [
+    "sol"
+   ],
+   "tags": [],
+   "type": {},
+   "usp": [],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.com/sec/business/sac-solution/sac-solution-aim-d01an/AIM-D01AN/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000183000",
+     "model": "AIM-D01AN",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "aim-d01an.webp",
+      602,
+      640
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183001",
+   "name": "터치중앙제어기 2.0",
+   "pages": [
+    "sol"
+   ],
+   "tags": [],
+   "type": {},
+   "usp": [],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.com/sec/business/sac-solution/sac-solution-acm-a300bn/ACM-A300BN/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000183001",
+     "model": "ACM-A300BN",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "acm-a300bn.webp",
+      640,
+      430
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183002",
+   "name": "Wi-Fi Kit",
+   "pages": [
+    "sol"
+   ],
+   "tags": [],
+   "type": {},
+   "usp": [],
+   "optNames": [
+    "",
+    ""
+   ],
+   "src": "https://www.samsung.com/sec/business/sac-solution/sac-solution-aim-h04n/AIM-H04N/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000183002",
+     "model": "AIM-H04N",
+     "o": [
+      "",
+      ""
+     ],
+     "img": [
+      "aim-h04n.webp",
+      640,
+      447
+     ],
+     "f": {},
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "checked": "2026-12-21",
+ "pages": [
+  {
+   "id": "led",
+   "label": "LED 사이니지",
+   "url": "https://www.samsung.com/sec/business/led-signage/all-led-signage/",
+   "samsungCount": 4,
+   "samsungModels": 10,
+   "listCount": 4
+  }
+ ],
+ "groups": [
+  {
+   "id": "led0",
+   "page": "led",
+   "name": "유형",
+   "items": [
+    {
+     "v": "indoor",
+     "label": "실내용",
+     "samsung": 3
+    },
+    {
+     "v": "the-wall",
+     "label": "더월",
+     "samsung": 3
+    }
+   ]
+  },
+  {
+   "id": "led1",
+   "page": "led",
+   "name": "밝기",
+   "items": [
+    {
+     "v": "500nits ~ 1000nits",
+     "label": "500nits ~ 1000nits",
+     "samsung": 3
+    },
+    {
+     "v": "1001nits ~ 3000nits",
+     "label": "1001nits ~ 3000nits",
+     "samsung": 1
+    }
+   ]
+  },
+  {
+   "id": "led2",
+   "page": "led",
+   "name": "픽셀 피치",
+   "items": [
+    {
+     "v": "1.0-mm",
+     "label": "1.0 mm 미만",
+     "samsung": 2
+    },
+    {
+     "v": "1.1mm-over",
+     "label": "1.1mm 이상",
+     "samsung": 4
+    }
+   ]
+  }
+ ],
+ "facts": [
+  [
+   "pitch",
+   "픽셀 피치"
+  ],
+  [
+   "pixel",
+   "픽셀 구성"
+  ],
+  [
+   "bri",
+   "밝기"
+  ],
+  [
+   "hz",
+   "리프레시 속도"
+  ],
+  [
+   "dim",
+   "제품 크기"
+  ]
+ ],
+ "products": [
+  {
+   "id": "G000182728",
+   "name": "실내용 The Wall IWC",
+   "pages": [
+    "led"
+   ],
+   "tags": [
+    "led0|indoor",
+    "led0|the-wall",
+    "led1|1001nits ~ 3000nits",
+    "led2|1.0-mm",
+    "led2|1.1mm-over"
+   ],
+   "type": {
+    "led": [
+     "실내용",
+     "더월"
+    ]
+   },
+   "usp": [
+    "초대형 디스플레이의 정점, The Wall",
+    "The Wall 사상 가장 깊은 블랙 표현",
+    "정확하고 생동감 넘치는 컬러 '울트라 크로마'"
+   ],
+   "optNames": [
+    "픽셀 피치",
+    ""
+   ],
+   "src": "https://www.samsung.comled-signage/the-wall-iwcmws/LH008IWCMWS/XU/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182728",
+     "model": "LH008IWCMWS/XU",
+     "o": [
+      "0.84 mm",
+      ""
+     ],
+     "img": [
+      "lh008iwcmws-xu.webp",
+      640,
+      363
+     ],
+     "f": {
+      "pitch": "0.84 mm",
+      "pixel": "960 x 540",
+      "bri": "600 nit",
+      "hz": "3840 Hz"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182729",
+     "model": "LH012IWCMWS/XU",
+     "o": [
+      "1.26 mm",
+      ""
+     ],
+     "img": [
+      "lh012iwcmws-xu.webp",
+      640,
+      363
+     ],
+     "f": {
+      "pitch": "1.26 mm",
+      "pixel": "640 x 360",
+      "bri": "1000 nit",
+      "hz": "3840 Hz"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182730",
+     "model": "LH016IWCMWS/XU",
+     "o": [
+      "1.68 mm",
+      ""
+     ],
+     "img": [
+      "lh016iwcmws-xu.webp",
+      640,
+      363
+     ],
+     "f": {
+      "pitch": "1.68 mm",
+      "pixel": "480 x 270",
+      "bri": "1200 nit",
+      "hz": "3840 Hz"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182448",
+   "name": "LED 사이니지 올인원 IAC 시리즈",
+   "pages": [
+    "led"
+   ],
+   "tags": [
+    "led0|the-wall",
+    "led1|500nits ~ 1000nits",
+    "led2|1.1mm-over"
+   ],
+   "type": {
+    "led": [
+     "더월"
+    ]
+   },
+   "usp": [
+    "진정한 올인원 LED 사이니지의 완성",
+    "간편하고 빠른 자동 구성 설정",
+    "동급 최고 수준의 LED 화질"
+   ],
+   "optNames": [
+    "픽셀 피치",
+    ""
+   ],
+   "src": "https://www.samsung.comled-signage/IAC-Series/LH015IACCHS/KR/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182448",
+     "model": "LH015IACCHS/KR",
+     "o": [
+      "1.5 mm",
+      ""
+     ],
+     "img": [
+      "lh015iacchs-kr.webp",
+      640,
+      360
+     ],
+     "f": {
+      "pitch": "1.5 mm",
+      "pixel": "1920 x 1080",
+      "bri": "500 nit",
+      "hz": "3840 Hz",
+      "dim": "2888.5 x 1628.5 x 62.2 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182041",
+   "name": "실내용 IEA 시리즈",
+   "pages": [
+    "led"
+   ],
+   "tags": [
+    "led0|indoor",
+    "led1|500nits ~ 1000nits",
+    "led2|1.1mm-over"
+   ],
+   "type": {
+    "led": [
+     "실내용"
+    ]
+   },
+   "usp": [
+    "생생한 콘텐츠로 사로잡는 고객의 눈길",
+    "간편하고 경제적인 설치",
+    "다양한 공간에 설치 가능한 유연한 디자인"
+   ],
+   "optNames": [
+    "픽셀 피치",
+    ""
+   ],
+   "src": "https://www.samsung.comled-signage/IEA-Series/LH015IEACLS/KR/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000182041",
+     "model": "LH015IEACLS/KR",
+     "o": [
+      "1.5 mm",
+      ""
+     ],
+     "img": [
+      "lh015ieacls-kr.webp",
+      640,
+      413
+     ],
+     "f": {
+      "pitch": "1.5 mm",
+      "pixel": "640 x 360",
+      "bri": "500 nit",
+      "hz": "3840 Hz",
+      "dim": "960.0 x 540.0 x 79.5 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182045",
+     "model": "LH025IEACLS/KR",
+     "o": [
+      "2.5 mm",
+      ""
+     ],
+     "img": [
+      "lh025ieacls-kr.webp",
+      640,
+      413
+     ],
+     "f": {
+      "pitch": "2.5 mm",
+      "pixel": "384 X 216",
+      "bri": "500 nit",
+      "hz": "3840 Hz",
+      "dim": "960.0 x 540.0 x 79.5 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000182043",
+     "model": "LH020IEACLS/KR",
+     "o": [
+      "2 mm",
+      ""
+     ],
+     "img": [
+      "lh020ieacls-kr.webp",
+      640,
+      413
+     ],
+     "f": {
+      "pitch": "2 mm",
+      "pixel": "480 x 270",
+      "bri": "500 nit",
+      "hz": "3840 Hz",
+      "dim": "960.0 x 540.0 x 79.5 mm"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000180387",
+   "name": "실내용 The Wall IWA",
+   "pages": [
+    "led"
+   ],
+   "tags": [
+    "led0|indoor",
+    "led0|the-wall",
+    "led1|500nits ~ 1000nits",
+    "led2|1.0-mm",
+    "led2|1.1mm-over"
+   ],
+   "type": {
+    "led": [
+     "실내용",
+     "더월"
+    ]
+   },
+   "usp": [
+    "완벽에 가까운 블랙으로 향상된 깊이감",
+    "자연의 컬러를 생생하게 표현하는 '울트라 크로마'",
+    "원하는 만큼 연결할 수 있는 디자인"
+   ],
+   "optNames": [
+    "픽셀 피치",
+    ""
+   ],
+   "src": "https://www.samsung.comled-signage/the-wall-iwamws/LH012IWAMWS/XU/",
+   "detail": null,
+   "models": [
+    {
+     "gid": "G000180905",
+     "model": "LH008IWAMWS/XU",
+     "o": [
+      "0.84 mm",
+      ""
+     ],
+     "img": [
+      "lh008iwamws-xu.webp",
+      640,
+      368
+     ],
+     "f": {
+      "pitch": "0.84 mm",
+      "pixel": "960 x 540",
+      "bri": "500 nit",
+      "hz": "3840 Hz"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180387",
+     "model": "LH012IWAMWS/XU",
+     "o": [
+      "1.26 mm",
+      ""
+     ],
+     "img": [
+      "lh012iwamws-xu.webp",
+      640,
+      368
+     ],
+     "f": {
+      "pitch": "1.26 mm",
+      "pixel": "640 x 360",
+      "bri": "800 nit",
+      "hz": "3840 Hz"
+     },
+     "imgFallback": false,
+     "dup": false
+    },
+    {
+     "gid": "G000180388",
+     "model": "LH016IWAMWS/XU",
+     "o": [
+      "1.68 mm",
+      ""
+     ],
+     "img": [
+      "lh016iwamws-xu.webp",
+      640,
+      368
+     ],
+     "f": {
+      "pitch": "1.68 mm",
+      "pixel": "480 x 270",
+      "bri": "1000 nit",
+      "hz": "3840 Hz"
+     },
+     "imgFallback": false,
+     "dup": false
+    }
+   ],
+   "default": 1
+  }
+ ]
+}

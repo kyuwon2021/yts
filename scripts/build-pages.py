@@ -850,7 +850,7 @@ def build_flip_pro():
     write("flip-pro/index.html", page)
 
 
-# ---------------------------------------------------------------- 스마트 LCD 사이니지 전 제품 목록
+# ---------------------------------------------------------------- 제품 전체 목록(스마트 LCD 사이니지·LED 사이니지·시스템에어컨 공통)
 # 삼성 스마트 사이니지 전체 목록(all-smart-signage)의 제품·모델을 하나도 빼지 않고 싣는다.
 # 필터 항목 이름은 삼성 화면 그대로, cm 옆에는 항상 삼성 모델명의 인치를 함께 적는다. 가격 없음.
 SMART = load("scripts/smart-lcd-data.json")
@@ -936,7 +936,7 @@ SMART_CSS = """
 .sl-guide-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:100px;font-weight:680;font-size:15px;border:1px solid #121820}
 .sl-guide-actions a.dark{background:#121820;color:#fff}
 .sl-source{padding:26px 0 30px;font-size:11px;line-height:1.9;color:#7a838d}
-.sl-source a{text-decoration:underline;display:inline-block;padding:15px 0;margin:-15px 0}
+.sl-source a{text-decoration:underline;display:inline-block;min-width:48px;text-align:center;padding:15px 0;margin:-15px 0}
 .sl-backdrop{display:none}
 @media(max-width:1100px){.sl-wrap{width:calc(100% - 64px)}.sl-body{grid-template-columns:230px minmax(0,1fr);gap:28px}}
 @media(max-width:1024px){
@@ -959,38 +959,52 @@ html.sl-lock{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.sl-filter{transition:none}}
 """
 
-SMART_JS = r"""
+LIST_CSS = SMART_CSS + """
+.sl-opt input[type=radio]{border-radius:50%}
+.sl-opt input[type=radio]:checked{background:#fff;border-color:#143f78}
+.sl-opt input[type=radio]:checked:after{width:10px;height:10px;margin:0;border:0;border-radius:50%;background:#143f78;transform:none}
+.sl-hint{margin:6px 0 4px!important;font-size:12px;line-height:1.65;color:#6b7580}
+"""
+
+LIST_JS = r"""
 (function(){'use strict';
-var D=JSON.parse(document.getElementById('sl-data').textContent),P=D.products,G=['type','size','resolution','brightness'];
+var D=JSON.parse(document.getElementById('sl-data').textContent),P=D.P,G=D.G,dir=D.dir;
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-var state={type:[],size:[],resolution:[],brightness:[]},sel={};
-function okModel(p,m,st){st=st||state;
- if(st.type.length&&st.type.indexOf(p.type)<0)return false;
- if(st.size.length&&st.size.indexOf(m.size)<0)return false;
- if(st.resolution.length&&st.resolution.indexOf(m.resolution)<0)return false;
- if(st.brightness.length&&!m.brightness.some(function(b){return st.brightness.indexOf(b)>-1}))return false;return true}
+var state={pg:''},sel={};G.forEach(function(g){state[g]=[]});
+function has(p,m,t){return p.tags.indexOf(t)>-1||m.tags.indexOf(t)>-1}
+function okModel(p,m,st){st=st||state;if(st.pg&&p.pages.indexOf(st.pg)<0)return false;
+ for(var i=0;i<G.length;i++){var g=G[i],a=st[g];if(a.length&&!a.some(function(v){return has(p,m,g+'|'+v)}))return false}return true}
 function okProduct(p,st){return p.models.some(function(m){return okModel(p,m,st)})}
 function setModel(card,p,i){var m=p.models[i];sel[p.id]=i;
- var img=$('.sl-photo img',card);img.src='/assets/smart-lcd/'+m.img[0];img.width=m.img[1];img.height=m.img[2];img.alt=p.name+' '+m.model+' '+m.img[3].replace(p.name,'').trim();
- $('.sl-model',card).textContent=m.model;
- $$('[data-f]',card).forEach(function(dd){var k=dd.getAttribute('data-f'),v=k==='size'?m.cm+'cm ('+m.inch+'인치)':m[k];dd.textContent=v||'-';dd.classList.toggle('is-none',!v)});
+ var img=$('.sl-photo img',card);img.src=dir+m.img[0];img.width=m.img[1];img.height=m.img[2];img.alt=m.img[3];
+ $('.sl-model',card).textContent=m.model||'-';
+ $$('[data-f]',card).forEach(function(dd){var v=m.f[dd.getAttribute('data-f')];dd.textContent=v||'-';dd.classList.toggle('is-none',!v)});
  $$('.sl-chips button',card).forEach(function(b,j){b.setAttribute('aria-pressed',String(j===i))});
- var f=$('.sl-flip',card);if(f)f.href='/flip-pro/?model='+m.model}
-function render(){var n=0,act=0;
+ var a=$('.sl-detail',card);if(a)a.href=p.detail.replace('{model}',encodeURIComponent(m.model))}
+function labelOf(g,v){var i=$('input[name="'+g+'"][value="'+CSS.escape(v)+'"]');return i?i.closest('label').querySelector('span').textContent:v}
+function render(){var n=0,act=state.pg?1:0;
+ $$('.sl-group[data-page]').forEach(function(fs){fs.hidden=fs.getAttribute('data-page')!==state.pg});
  P.forEach(function(p){var card=document.getElementById('p-'+p.id),on=okProduct(p);card.hidden=!on;if(!on)return;n++;
   var cur=sel[p.id];if(!okModel(p,p.models[cur])){for(var i=0;i<p.models.length;i++)if(okModel(p,p.models[i])){setModel(card,p,i);break}}
   $$('.sl-chips button',card).forEach(function(b,j){b.classList.toggle('is-out',!okModel(p,p.models[j]))})});
  $('#sl-count').textContent=n;$('#sl-apply-count').textContent=n;$('#sl-empty').hidden=n>0;
- G.forEach(function(g){act+=state[g].length;$$('input[name="'+g+'"]').forEach(function(inp){var st={};G.forEach(function(k){st[k]=k===g?[inp.value]:state[k]});
+ G.forEach(function(g){act+=state[g].length;$$('input[name="'+g+'"]').forEach(function(inp){var st={pg:state.pg};G.forEach(function(k){st[k]=k===g?[inp.value]:state[k]});
   var c=P.filter(function(p){return okProduct(p,st)}).length,lab=inp.closest('label');$('small',lab).textContent='('+c+')';
   var off=c===0&&!inp.checked;inp.disabled=off;lab.classList.toggle('is-off',off)})});
  var badge=$('#sl-open-count');badge.textContent=act;badge.hidden=!act;
- $('#sl-active').innerHTML=G.map(function(g){return state[g].map(function(v){var l=$('input[name="'+g+'"][value="'+CSS.escape(v)+'"]').closest('label').querySelector('span').textContent;return '<button type="button" data-g="'+g+'" data-v="'+v.replace(/"/g,'&quot;')+'" aria-label="'+l.replace(/"/g,'&quot;')+' 필터 해제">'+l.replace(/</g,'&lt;')+' <span aria-hidden="true">×</span></button>'}).join('')}).join('')}
-$$('.sl-groups input').forEach(function(inp){inp.addEventListener('change',function(){var a=state[inp.name],i=a.indexOf(inp.value);if(inp.checked&&i<0)a.push(inp.value);if(!inp.checked&&i>-1)a.splice(i,1);render()})});
-function reset(){G.forEach(function(g){state[g]=[]});$$('.sl-groups input').forEach(function(i){i.checked=false});render()}
+ var on=state.pg?[['pg',state.pg]]:[];G.forEach(function(g){state[g].forEach(function(v){on.push([g,v])})});
+ $('#sl-active').innerHTML=on.map(function(x){var l=labelOf(x[0],x[1]);return '<button type="button" data-g="'+x[0]+'" data-v="'+x[1].replace(/"/g,'&quot;')+'" aria-label="'+l.replace(/"/g,'&quot;')+' 필터 해제">'+l.replace(/</g,'&lt;')+' <span aria-hidden="true">×</span></button>'}).join('')}
+function clearGroups(){G.forEach(function(g){state[g]=[]});$$('.sl-groups input[type=checkbox]').forEach(function(i){i.checked=false})}
+$$('.sl-groups input[type=checkbox]').forEach(function(inp){inp.addEventListener('change',function(){var a=state[inp.name],i=a.indexOf(inp.value);if(inp.checked&&i<0)a.push(inp.value);if(!inp.checked&&i>-1)a.splice(i,1);render()})});
+$$('input[name="pg"]').forEach(function(inp){inp.addEventListener('change',function(){if(!inp.checked)return;state.pg=inp.value;clearGroups();render()})});
+function setPage(v){var r=$('input[name="pg"][value="'+CSS.escape(v)+'"]');if(r){r.checked=true;state.pg=v}}
+function reset(){clearGroups();setPage('');render()}
 $$('[data-reset]').forEach(function(b){b.addEventListener('click',reset)});
-$('#sl-active').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var inp=$('input[name="'+b.getAttribute('data-g')+'"][value="'+CSS.escape(b.getAttribute('data-v'))+'"]');inp.checked=false;inp.dispatchEvent(new Event('change'))});
-P.forEach(function(p){var card=document.getElementById('p-'+p.id);sel[p.id]=p['default'];$$('.sl-chips button',card).forEach(function(b,j){b.addEventListener('click',function(){setModel(card,p,j)})})});
+$('#sl-active').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var g=b.getAttribute('data-g');
+ if(g==='pg'){reset();return}
+ var inp=$('input[name="'+g+'"][value="'+CSS.escape(b.getAttribute('data-v'))+'"]');inp.checked=false;inp.dispatchEvent(new Event('change'))});
+P.forEach(function(p){var card=document.getElementById('p-'+p.id);sel[p.id]=p.d;$$('.sl-chips button',card).forEach(function(b,j){b.addEventListener('click',function(){setModel(card,p,j)})})});
+var q=new URLSearchParams(location.search).get('cat');if(q)setPage(q);
 var panel=$('#sl-filter'),bd=$('#sl-backdrop'),opener=$('#sl-open'),mq=window.matchMedia('(max-width:1024px)');
 function openF(){panel.classList.add('is-open');bd.classList.add('is-open');document.documentElement.classList.add('sl-lock');panel.setAttribute('role','dialog');panel.setAttribute('aria-modal','true');opener.setAttribute('aria-expanded','true');setTimeout(function(){$('.sl-close',panel).focus()},50)}
 function closeF(){if(!panel.classList.contains('is-open'))return;panel.classList.remove('is-open');bd.classList.remove('is-open');document.documentElement.classList.remove('sl-lock');panel.removeAttribute('role');panel.removeAttribute('aria-modal');opener.setAttribute('aria-expanded','false');opener.focus({preventScroll:true})}
@@ -1002,6 +1016,135 @@ render();
 """
 
 
+def build_list(c):
+    """제품 전체 목록 페이지 한 장(스마트 LCD·LED 사이니지·시스템에어컨 공통).
+    c: slug, dir, label, eyebrow, lead, hero_img, links[(이름, 주소)], groups[{id, name, page, items[(값, 이름)]}],
+       scope[(분류 값, 이름)] 또는 None, products, facts[(키, 이름)], chip_label, note, guide(제목, 글, [(이름, 주소, 진하게)]),
+       source(HTML), title, desc, varies((schema.org 속성, 사양 키) 또는 None)
+    products: [{id, name, type, pages, tags, usp, detail(주소, {model} 자리 가능) 또는 None, default,
+                models: [{model, chip(굵게, 작게) 또는 None, img[파일, 가로, 세로, 대체문구], f{키: 값}, tags}]}]
+    필터 값은 "그룹|값" 태그로 제품 또는 모델에 붙인다. 그룹 안은 OR, 그룹끼리는 AND."""
+    prods, slug, idir = c["products"], c["slug"], c["dir"]
+    url = f"{SITE}/{slug}/"
+    nmodel = sum(len(p["models"]) for p in prods)
+    for p in prods:
+        for m in p["models"]:
+            assert os.path.exists(f'{idir}/{m["img"][0]}'), m["img"][0]
+
+    def count(gid, v):
+        t = f"{gid}|{v}"
+        return sum(1 for p in prods if t in p["tags"] or any(t in m["tags"] for m in p["models"]))
+
+    def opt(name, typ, v, lab, n, checked=False):
+        off = n == 0 and not checked
+        return (f'<label class="sl-opt{" is-off" if off else ""}"><input type="{typ}" name="{name}" value="{esc(v, quote=True)}"'
+                f'{" checked" if checked else ""}{" disabled" if off else ""}><span>{esc(lab)}</span><small>({n})</small></label>')
+
+    scope = ""
+    if c.get("scope"):
+        scope = (
+            '<fieldset class="sl-group"><legend>제품 분류</legend>' + opt("pg", "radio", "", "전체", len(prods), True)
+            + "".join(opt("pg", "radio", v, lab, sum(1 for p in prods if v in p["pages"])) for v, lab in c["scope"])
+            + '<p class="sl-hint">분류를 고르면 삼성전자 해당 목록과 같은 세부 필터가 나타납니다.</p></fieldset>'
+        )
+    groups = scope + "".join(
+        f'<fieldset class="sl-group"' + (f' data-page="{g["page"]}" hidden' if g.get("page") else "") + f'><legend>{esc(g["name"])}</legend>'
+        + "".join(opt(g["id"], "checkbox", v, lab, count(g["id"], v)) for v, lab in g["items"]) + "</fieldset>"
+        for g in c["groups"]
+    )
+    filt = (
+        '<aside class="sl-filter" id="sl-filter" aria-label="제품 필터"><div class="sl-filter-head"><h2>필터</h2>'
+        '<button type="button" class="sl-reset" data-reset>초기화</button><button type="button" class="sl-close" data-close aria-label="필터 닫기">×</button></div>'
+        f'<div class="sl-groups">{groups}</div>'
+        '<div class="sl-filter-foot"><button type="button" data-reset>초기화</button><button type="button" class="sl-apply" data-close><span id="sl-apply-count">'
+        f'{len(prods)}</span>개 제품 보기</button></div></aside>'
+    )
+    none = ' class="is-none"'
+
+    def card(p):
+        m = p["models"][p["default"]]
+        chips = ""
+        if any(x["chip"] for x in p["models"]):
+            for i, x in enumerate(p["models"]):
+                b, s = x["chip"] or (x["model"] or "-", "")
+                chips += (f'<button type="button" aria-pressed="{"true" if i == p["default"] else "false"}" aria-label="{esc((b + " " + s).strip(), quote=True)} · {esc(x["model"], quote=True)}">'
+                          f'<b>{esc(b)}</b>' + (f'<small>{esc(s)}</small>' if s else "") + "</button>")
+        # 삼성 사양에 없는 값은 지어내지 않고 "-"로 두어 카드끼리 사양 줄을 맞춘다
+        fl = "".join(f'<div><dt>{esc(t)}</dt><dd data-f="{k}"{"" if m["f"].get(k) else none}>{esc(m["f"].get(k) or "-")}</dd></div>' for k, t in c["facts"])
+        usp = "".join(f"<li>{esc(u)}</li>" for u in p["usp"])
+        acts = ""
+        if p["detail"]:
+            acts = f'<a class="sl-btn dark sl-detail" href="{esc(p["detail"].replace("{model}", m["model"]), quote=True)}">자세히 보기</a>'
+        acts += '<a class="sl-btn" href="/#contact">상담하기</a>'
+        return (
+            f'<article class="sl-card" id="p-{p["id"]}"><div class="sl-photo"><img src="/{idir}/{m["img"][0]}" alt="{esc(m["img"][3], quote=True)}" width="{m["img"][1]}" height="{m["img"][2]}" loading="lazy" decoding="async"></div>'
+            f'<p class="sl-type">{esc(p["type"])}</p><h3>{esc(p["name"])}</h3><p class="sl-model">{esc(m["model"] or "-")}</p>'
+            f'<div class="sl-chips" role="group" aria-label="{esc(p["name"], quote=True)} {esc(c["chip_label"])}">{chips}</div>'
+            f'<dl class="sl-facts">{fl}</dl><ul class="sl-usp">{usp}</ul>'  # 카드 안 8칸(subgrid) 수를 맞추려 빈 칸도 둔다
+            + f'<div class="sl-actions">{acts}</div></article>'
+        )
+
+    cards = "".join(card(p) for p in prods)
+    links = "".join(f'<a href="{h}">{esc(t)}</a>' for t, h in c["links"])
+    hero = (
+        f'<section class="sl-hero" style="--sl-hero:url({c["hero_img"]})"><div class="sl-wrap">'
+        f'<p class="sl-crumb"><a href="/">홈</a><span>/</span><a href="/#biz">제품</a><span>/</span><span>{esc(c["label"])}</span></p>'
+        f'<p class="sl-eyebrow">{esc(c["eyebrow"])}</p><h1>{esc(c["label"])}</h1>'
+        f'<p class="sl-lead">{esc(c["lead"])}</p><div class="sl-hero-links"><a href="#sl-list">전체 제품 보기</a>{links}</div></div></section>'
+    )
+    listing = (
+        f'<div class="sl-wrap sl-body" id="sl-list">{filt}<div class="sl-backdrop" id="sl-backdrop"></div><div class="sl-results">'
+        f'<div class="sl-bar"><p class="sl-count" aria-live="polite">총 <b id="sl-count">{len(prods)}</b>개 제품</p>'
+        '<button type="button" class="sl-open" id="sl-open" aria-controls="sl-filter" aria-expanded="false">필터 <b id="sl-open-count" hidden>0</b></button></div>'
+        '<div class="sl-active" id="sl-active"></div>'
+        f'<div class="sl-grid">{cards}</div>'
+        '<div class="sl-empty" id="sl-empty" hidden><p>선택한 조건에 맞는 제품이 없습니다.</p><button type="button" data-reset>필터 초기화</button></div>'
+        f'<p class="sl-note">{esc(c["note"])}</p></div></div>'
+    )
+    gh, gp, gacts = c["guide"]
+    guide = (
+        '<section class="sl-guide"><div class="sl-wrap sl-guide-inner"><div><p class="sl-eyebrow" style="color:#5f7897">INSTALLATION</p>'
+        f'<h2>{esc(gh)}</h2><p>{esc(gp)}</p></div><div class="sl-guide-actions">'
+        + "".join(f'<a{" class=" + chr(34) + "dark" + chr(34) if dark else ""} href="{h}">{esc(t)}</a>' for t, h, dark in gacts) + "</div></div></section>"
+    )
+    source = f'<div class="sl-wrap sl-source"><p>{c["source"]}</p></div>'
+    jdata = {"dir": f"/{idir}/", "G": [g["id"] for g in c["groups"]], "P": [
+        {"id": p["id"], "pages": p["pages"], "tags": p["tags"], "d": p["default"], "detail": p["detail"], "models": [
+            {"model": m["model"], "img": m["img"], "f": m["f"], "tags": m["tags"]} for m in p["models"]]}
+        for p in prods]}
+    jtxt = json.dumps(jdata, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    org = {k: v for k, v in BUSINESS.items() if k not in ("address",)}
+    varies = c.get("varies")
+
+    def group_ld(p):
+        g = {"@type": "ProductGroup", "name": p["name"], "brand": {"@type": "Brand", "name": "Samsung"}}
+        if varies:
+            g["variesBy"] = varies[0]
+        g["image"] = f'{SITE}/{idir}/{p["models"][p["default"]]["img"][0]}'
+        g["hasVariant"] = [{"@type": "Product", "name": f'{p["name"]} {m["model"]}', "sku": m["model"], "model": m["model"],
+                            **({"size": m["f"][varies[1]]} if varies and m["f"].get(varies[1]) else {})}
+                           for m in p["models"] if m["model"]]
+        return g
+
+    ld = [
+        org,
+        {"@context": "https://schema.org", "@type": "CollectionPage", "@id": url + "#page", "url": url, "name": c["title"], "description": c["desc"],
+         "publisher": {"@id": BUSINESS["@id"]},
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(prods), "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "item": group_ld(p)} for i, p in enumerate(prods)]}},
+        breadcrumb_ld([("홈", "/"), (c["label"], f"/{slug}/")]),
+    ]
+    body = (
+        f'<body class="cat-page sl-page">{HEADER}<main id="main" class="sl-main">' + hero + listing + guide + source + "</main>" + FOOTER
+        + '<a class="floating-contact" href="/#contact"><span>↗</span><b>상담문의</b></a>'
+        + f'<script type="application/json" id="sl-data">{jtxt}</script><script>{LIST_JS.strip()}</script></body></html>'
+    )
+    first = prods[0]["models"][prods[0]["default"]]["img"][0]
+    page = head(c["title"], c["desc"], url, f"{idir}/{first}", "website", ld).replace(
+        "</head>", f"<style>{LIST_CSS.strip()}</style></head>", 1) + body
+    write(f"{slug}/index.html", page)
+
+
 def smart_cm(m):
     return f'{m["cm"]}cm ({m["inch"]}인치)'
 
@@ -1009,12 +1152,8 @@ def smart_cm(m):
 def build_smart_lcd():
     d = SMART
     prods = d["products"]
-    url = f"{SITE}/smart-lcd-signage/"
     nmodel = sum(len(p["models"]) for p in prods)
     assert nmodel == d["samsungModels"] and len(prods) == d["samsungCount"]
-    for p in prods:
-        for m in p["models"]:
-            assert os.path.exists(f'{SMART_DIR}/{m["img"][0]}'), m["img"][0]
     F = d["filters"]
     type_label = dict(F["type"])
     # 사이즈 필터: 삼성 구간 이름 + 그 구간에 든 삼성 모델의 인치(모델명 기준, 계산·반올림 없음)
@@ -1025,109 +1164,123 @@ def build_smart_lcd():
             return f'{lab} ({"·".join(str(i) for i in inches[v])}인치)'
         return lab
 
-    def count(g, v):
-        if g == "type":
-            return sum(1 for p in prods if p["type"] == v)
-        key = {"size": "size", "resolution": "resolution", "brightness": "brightness"}[g]
-        return sum(1 for p in prods if any((v in m[key]) if g == "brightness" else m[key] == v for m in p["models"]))
-
     titles = {"type": "유형", "size": "사이즈", "resolution": "해상도", "brightness": "밝기"}
-    groups = "".join(
-        f'<fieldset class="sl-group"><legend>{titles[g]}</legend>'
-        + "".join(
-            f'<label class="sl-opt{" is-off" if count(g, v) == 0 else ""}"><input type="checkbox" name="{g}" value="{esc(v, quote=True)}"{" disabled" if count(g, v) == 0 else ""}>'
-            f'<span>{esc(opt_label(g, v, lab))}</span><small>({count(g, v)})</small></label>'
-            for v, lab in F[g]
-        ) + "</fieldset>"
-        for g in ("type", "size", "resolution", "brightness")
-    )
-    filt = (
-        '<aside class="sl-filter" id="sl-filter" aria-label="제품 필터"><div class="sl-filter-head"><h2>필터</h2>'
-        '<button type="button" class="sl-reset" data-reset>초기화</button><button type="button" class="sl-close" data-close aria-label="필터 닫기">×</button></div>'
-        f'<div class="sl-groups">{groups}</div>'
-        '<div class="sl-filter-foot"><button type="button" data-reset>초기화</button><button type="button" class="sl-apply" data-close><span id="sl-apply-count">'
-        f'{len(prods)}</span>개 제품 보기</button></div></aside>'
-    )
+    groups = [{"id": g, "name": t, "page": None, "items": [(v, opt_label(g, v, lab)) for v, lab in F[g]]} for g, t in titles.items()]
+    items = [{
+        "id": p["id"], "name": p["name"], "type": type_label[p["type"]], "pages": [], "tags": ["type|" + p["type"]], "usp": p["usp"],
+        "detail": "/flip-pro/?model={model}" if p["flip"] else None, "default": p["default"],
+        "models": [{
+            "model": m["model"], "chip": (f'{m["cm"]}cm', f'({m["inch"]}인치)'),
+            "img": [m["img"][0], m["img"][1], m["img"][2], (f'{p["name"]} {m["model"]} ' + m["img"][3].replace(p["name"], "").strip()).strip()],
+            "f": {"size": smart_cm(m), "res": m["res"], "bri": m["bri"], "hours": m["hours"]},
+            "tags": [f"{g}|{m[g]}" for g in ("size", "resolution") if m[g]] + ["brightness|" + b for b in m["brightness"]]}
+            for m in p["models"]]}
+        for p in prods]
+    build_list({
+        "slug": "smart-lcd-signage", "dir": SMART_DIR, "label": PRODUCT_LABEL["signage"], "eyebrow": "SMART LCD SIGNAGE",
+        "lead": f"삼성 스마트 사이니지 전 제품 {len(prods)}종, 사이즈별 {nmodel}개 모델을 한곳에 모았습니다. 유형·사이즈·해상도·밝기로 골라 보고, 설치 공간에 맞는 모델은 상담으로 함께 정하세요.",
+        "hero_img": "/assets/hero/lcd.webp", "links": [("설계·시공 안내", "/signage/"), ("시공사례", "/cases/#signage")],
+        "groups": groups, "scope": None, "products": items,
+        "facts": [("size", "화면 크기"), ("res", "해상도"), ("bri", "밝기"), ("hours", "사용 시간")], "chip_label": "사이즈 선택",
+        "note": "사이즈 버튼을 누르면 카드의 모델명·이미지·사양이 그 사이즈로 바뀝니다. cm 옆의 인치는 삼성 모델명 기준입니다. "
+                "상담하기를 누르면 도입 상담 폼으로 이동합니다. 문의 내용에 카드의 모델명을 적어 주시면 더 빠르게 안내해 드립니다.",
+        "guide": ("제품 선택부터 설치까지 함께합니다", "설치 공간의 크기와 밝기, 보는 거리를 확인한 뒤 알맞은 유형과 사이즈를 안내합니다.",
+                  [("도입 상담", "/#contact", True), ("설계·시공 안내 보기", "/signage/", False)]),
+        "source": f'제품 목록·이름·모델명·사양·이미지 출처: <a href="{d["source"]}" target="_blank" rel="noopener">삼성전자 스마트 사이니지 전체 제품</a> 및 각 모델 제품 페이지. 확인일: {d["checked"]}. '
+                  '삼성전자 목록에 있는 품절 제품도 모두 포함했습니다. 공식 이미지는 제품 이해를 위한 자료이며 자사 시공실적이 아닙니다. 제품 외관·사양은 변경될 수 있습니다.',
+        "title": f"삼성 스마트 LCD 사이니지 전 제품 {len(prods)}종 | 유승토탈솔루션",
+        "desc": (f"삼성 스마트 LCD 사이니지 전 제품 {len(prods)}종·{nmodel}개 모델. 단독형, 비즈니스TV, 비디오월, 실외용(창문형), 전자칠판, E Paper, "
+                 f"스페이셜 사이니지를 유형·사이즈(cm·인치)·해상도·밝기로 찾아보세요. 도입 상담 (주)유승토탈솔루션 {PHONE}."),
+        "varies": ("https://schema.org/size", "size"),
+    })
 
-    def card(p):
-        m = p["models"][p["default"]]
-        chips = "".join(
-            f'<button type="button" aria-pressed="{"true" if i == p["default"] else "false"}" aria-label="{esc(smart_cm(x), quote=True)} · {x["model"]}">'
-            f'<b>{x["cm"]}cm</b><small>({x["inch"]}인치)</small></button>'
-            for i, x in enumerate(p["models"])
-        )
-        facts = [("화면 크기", "size", smart_cm(m)), ("해상도", "res", m["res"]), ("밝기", "bri", m["bri"]), ("사용 시간", "hours", m["hours"])]
-        # 삼성 사양에 없는 값은 지어내지 않고 "-"로 두어 카드끼리 사양 줄을 맞춘다
-        none = ' class="is-none"'
-        fl = "".join(f'<div><dt>{t}</dt><dd data-f="{k}"{"" if v else none}>{esc(v or "-")}</dd></div>' for t, k, v in facts)
-        usp = "".join(f"<li>{esc(u)}</li>" for u in p["usp"])
-        acts = (f'<a class="sl-btn dark sl-flip" href="/flip-pro/?model={m["model"]}">자세히 보기</a>' if p["flip"] else "") + '<a class="sl-btn" href="/#contact">상담하기</a>'
-        alt = f'{p["name"]} {m["model"]} ' + m["img"][3].replace(p["name"], "").strip()
-        return (
-            f'<article class="sl-card" id="p-{p["id"]}"><div class="sl-photo"><img src="/{SMART_DIR}/{m["img"][0]}" alt="{esc(alt.strip(), quote=True)}" width="{m["img"][1]}" height="{m["img"][2]}" loading="lazy" decoding="async"></div>'
-            f'<p class="sl-type">{esc(type_label[p["type"]])}</p><h3>{esc(p["name"])}</h3><p class="sl-model">{m["model"]}</p>'
-            f'<div class="sl-chips" role="group" aria-label="{esc(p["name"], quote=True)} 사이즈 선택">{chips}</div>'
-            f'<dl class="sl-facts">{fl}</dl><ul class="sl-usp">{usp}</ul>'  # 카드 안 8칸(subgrid) 수를 맞추려 빈 목록도 둔다
-            + f'<div class="sl-actions">{acts}</div></article>'
-        )
 
-    cards = "".join(card(p) for p in prods)
-    hero_img = "/assets/hero/lcd.webp"
-    hero = (
-        f'<section class="sl-hero" style="--sl-hero:url({hero_img})"><div class="sl-wrap">'
-        '<p class="sl-crumb"><a href="/">홈</a><span>/</span><a href="/#biz">제품</a><span>/</span><span>스마트 LCD 사이니지</span></p>'
-        '<p class="sl-eyebrow">SMART LCD SIGNAGE</p><h1>스마트 LCD 사이니지</h1>'
-        f'<p class="sl-lead">삼성 스마트 사이니지 전 제품 {len(prods)}종, 사이즈별 {nmodel}개 모델을 한곳에 모았습니다. 유형·사이즈·해상도·밝기로 골라 보고, 설치 공간에 맞는 모델은 상담으로 함께 정하세요.</p>'
-        '<div class="sl-hero-links"><a href="#sl-list">전체 제품 보기</a><a href="/signage/">설계·시공 안내</a><a href="/cases/#signage">시공사례</a></div></div></section>'
-    )
-    listing = (
-        f'<div class="sl-wrap sl-body" id="sl-list">{filt}<div class="sl-backdrop" id="sl-backdrop"></div><div class="sl-results">'
-        f'<div class="sl-bar"><p class="sl-count" aria-live="polite">총 <b id="sl-count">{len(prods)}</b>개 제품</p>'
-        '<button type="button" class="sl-open" id="sl-open" aria-controls="sl-filter" aria-expanded="false">필터 <b id="sl-open-count" hidden>0</b></button></div>'
-        '<div class="sl-active" id="sl-active"></div>'
-        f'<div class="sl-grid">{cards}</div>'
-        '<div class="sl-empty" id="sl-empty" hidden><p>선택한 조건에 맞는 제품이 없습니다.</p><button type="button" data-reset>필터 초기화</button></div>'
-        '<p class="sl-note">사이즈 버튼을 누르면 카드의 모델명·이미지·사양이 그 사이즈로 바뀝니다. cm 옆의 인치는 삼성 모델명 기준입니다. '
-        '상담하기를 누르면 도입 상담 폼으로 이동합니다. 문의 내용에 카드의 모델명을 적어 주시면 더 빠르게 안내해 드립니다.</p></div></div>'
-    )
-    guide = (
-        '<section class="sl-guide"><div class="sl-wrap sl-guide-inner"><div><p class="sl-eyebrow" style="color:#5f7897">INSTALLATION</p>'
-        '<h2>제품 선택부터 설치까지 함께합니다</h2><p>설치 공간의 크기와 밝기, 보는 거리를 확인한 뒤 알맞은 유형과 사이즈를 안내합니다.</p></div>'
-        '<div class="sl-guide-actions"><a class="dark" href="/#contact">도입 상담</a><a href="/signage/">설계·시공 안내 보기</a></div></div></section>'
-    )
-    source = (
-        f'<div class="sl-wrap sl-source"><p>제품 목록·이름·모델명·사양·이미지 출처: <a href="{d["source"]}" target="_blank" rel="noopener">삼성전자 스마트 사이니지 전체 제품</a> 및 각 모델 제품 페이지. 확인일: {d["checked"]}. '
-        '삼성전자 목록에 있는 품절 제품도 모두 포함했습니다. 공식 이미지는 제품 이해를 위한 자료이며 자사 시공실적이 아닙니다. 제품 외관·사양은 변경될 수 있습니다.</p></div>'
-    )
-    jdata = {"products": [
-        {"id": p["id"], "name": p["name"], "type": p["type"], "default": p["default"], "models": [
-            {k: m[k] for k in ("model", "cm", "inch", "res", "bri", "hours", "size", "resolution", "brightness", "img")} for m in p["models"]]}
-        for p in prods]}
-    jtxt = json.dumps(jdata, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    title = f"삼성 스마트 LCD 사이니지 전 제품 {len(prods)}종 | 유승토탈솔루션"
-    desc = (f"삼성 스마트 LCD 사이니지 전 제품 {len(prods)}종·{nmodel}개 모델. 단독형, 비즈니스TV, 비디오월, 실외용(창문형), 전자칠판, E Paper, "
-            f"스페이셜 사이니지를 유형·사이즈(cm·인치)·해상도·밝기로 찾아보세요. 도입 상담 (주)유승토탈솔루션 {PHONE}.")
-    org = {k: v for k, v in BUSINESS.items() if k not in ("address",)}
-    ld = [
-        org,
-        {"@context": "https://schema.org", "@type": "CollectionPage", "@id": url + "#page", "url": url, "name": title, "description": desc,
-         "publisher": {"@id": BUSINESS["@id"]},
-         "mainEntity": {"@type": "ItemList", "numberOfItems": len(prods), "itemListElement": [
-             {"@type": "ListItem", "position": i + 1, "item": {
-                 "@type": "ProductGroup", "name": p["name"], "brand": {"@type": "Brand", "name": "Samsung"}, "variesBy": "https://schema.org/size",
-                 "image": f'{SITE}/{SMART_DIR}/{p["models"][p["default"]]["img"][0]}',
-                 "hasVariant": [{"@type": "Product", "name": f'{p["name"]} {m["model"]}', "sku": m["model"], "model": m["model"], "size": smart_cm(m)} for m in p["models"]]}}
-             for i, p in enumerate(prods)]}},
-        breadcrumb_ld([("홈", "/"), (PRODUCT_LABEL["signage"], "/smart-lcd-signage/")]),
-    ]
-    body = (
-        f'<body class="cat-page sl-page">{HEADER}<main id="main" class="sl-main">' + hero + listing + guide + source + "</main>" + FOOTER
-        + '<a class="floating-contact" href="/#contact"><span>↗</span><b>상담문의</b></a>'
-        + f'<script type="application/json" id="sl-data">{jtxt}</script><script>{SMART_JS.strip()}</script></body></html>'
-    )
-    page = head(title, desc, url, f'{SMART_DIR}/{prods[0]["models"][prods[0]["default"]]["img"][0]}', "website", ld).replace(
-        "</head>", f"<style>{SMART_CSS.strip()}</style></head>", 1) + body
-    write("smart-lcd-signage/index.html", page)
+# ---------------------------------------------------------------- LED 사이니지·시스템에어컨 전 제품 목록
+# scripts/led-signage-data.json, system-aircon-data.json: 삼성 비즈니스 목록 페이지를 그대로 모은 자료(제품·모델·필터·사양·이미지).
+# 필터는 삼성 목록처럼 제품 단위로 걸리고, 선택지(픽셀 피치·용량·색상·유형) 이름과 사양 값은 삼성 표기 그대로 쓴다.
+LED = load("scripts/led-signage-data.json")
+LED_DIR = "assets/led-signage"
+AIR = load("scripts/system-aircon-data.json")
+AIR_DIR = "assets/system-aircon"
+
+
+def samsung_items(d):
+    """삼성 목록 자료 -> build_list 제품·필터. 분류(page)마다 삼성 목록과 제품·모델 수가 같은지 확인한다."""
+    label = {pg["id"]: pg["label"] for pg in d["pages"]}
+    for pg in d["pages"]:
+        mine = [p for p in d["products"] if pg["id"] in p["pages"]]
+        assert len(mine) == pg["samsungCount"] == pg["listCount"], (pg["id"], len(mine), pg["samsungCount"])
+        assert sum(len(p["models"]) for p in mine) == pg["samsungModels"], pg["id"]
+    multi = len(d["pages"]) > 1
+    out = []
+    for p in d["products"]:
+        kinds = list(dict.fromkeys(t for v in p["type"].values() for t in v))
+        parts = ([" / ".join(label[x] for x in p["pages"])] if multi else []) + ([" / ".join(kinds)] if kinds else [])
+        models = []
+        for m in p["models"]:
+            a, b = m["o"]
+            chip = None
+            if a or b:
+                # 같은 선택지 이름이 두 모델에 붙은 경우(예: 8.3 kW 두 가지)는 모델명으로 구분
+                chip = (a or b, m["model"] if m["dup"] else (b if a else ""))
+            models.append({"model": m["model"], "chip": chip, "img": m["img"] + [f'{p["name"]} {m["model"]}'.strip()], "f": m["f"], "tags": []})
+        out.append({"id": p["id"], "name": p["name"], "type": " · ".join(parts) or "-", "pages": p["pages"], "tags": p["tags"],
+                    "usp": p["usp"], "detail": p["detail"], "default": p["default"], "models": models})
+    groups = [{"id": g["id"], "name": g["name"], "page": g["page"] if multi else None, "items": [(it["v"], it["label"]) for it in g["items"]]}
+              for g in d["groups"]]
+    return out, groups
+
+
+def samsung_source(d, what):
+    pages = ", ".join(f'<a href="{pg["url"]}" target="_blank" rel="noopener">{esc(pg["label"])}</a>' for pg in d["pages"] if not pg.get("gnbOnly"))
+    return (f'제품 목록·이름·모델명·사양·이미지 출처: 삼성전자 {what} 목록({pages}) 및 각 모델 제품 페이지. 확인일: {d["checked"]}. '
+            '삼성전자 목록에 있는 품절 제품도 모두 포함했습니다. 공식 이미지는 제품 이해를 위한 자료이며 자사 시공실적이 아닙니다. 제품 외관·사양은 변경될 수 있습니다.')
+
+
+LIST_NOTE_TAIL = ("사양 값은 삼성전자 제품 페이지 표기 그대로이며, 삼성 사양표에 없는 값은 -로 두었습니다. "
+                  "상담하기를 누르면 도입 상담 폼으로 이동합니다. 문의 내용에 카드의 모델명을 적어 주시면 더 빠르게 안내해 드립니다.")
+
+
+def build_led_signage():
+    items, groups = samsung_items(LED)
+    nmodel = sum(len(p["models"]) for p in items)
+    build_list({
+        "slug": "led-signage", "dir": LED_DIR, "label": "LED 사이니지", "eyebrow": "LED SIGNAGE",
+        "lead": f"삼성 LED 사이니지 전 제품 {len(items)}종, 픽셀 피치별 {nmodel}개 모델을 한곳에 모았습니다. 유형·밝기·픽셀 피치로 골라 보고, 화면 크기와 설치 구조는 상담으로 함께 정하세요.",
+        "hero_img": "/assets/hero/led.webp", "links": [("설계·시공 안내", "/led-display/"), ("시공사례", "/cases/#led-display")],
+        "groups": groups, "scope": None, "products": items,
+        "facts": [tuple(x) for x in LED["facts"]], "chip_label": "픽셀 피치 선택",
+        "note": "픽셀 피치 버튼을 누르면 카드의 모델명·이미지·사양이 그 모델로 바뀝니다. " + LIST_NOTE_TAIL,
+        "guide": ("화면 설계부터 설치까지 함께합니다", "설치 벽의 크기와 보는 거리, 밝기를 확인한 뒤 알맞은 픽셀 피치와 화면 구성을 안내합니다.",
+                  [("도입 상담", "/#contact", True), ("설계·시공 안내 보기", "/led-display/", False)]),
+        "source": samsung_source(LED, "LED 사이니지"),
+        "title": f"삼성 LED 사이니지 전 제품 {len(items)}종 | 유승토탈솔루션",
+        "desc": (f"삼성 LED 사이니지 전 제품 {len(items)}종·{nmodel}개 모델을 유형·밝기·픽셀 피치로 찾아보세요. "
+                 f"모델별 픽셀 피치·밝기·리프레시 속도 비교, 도입 상담 (주)유승토탈솔루션 {PHONE}."),
+        "varies": None,
+    })
+
+
+def build_system_aircon():
+    items, groups = samsung_items(AIR)
+    nmodel = sum(len(p["models"]) for p in items)
+    names = ", ".join(pg["label"] for pg in AIR["pages"])
+    build_list({
+        "slug": "system-air-conditioner", "dir": AIR_DIR, "label": "시스템에어컨", "eyebrow": "SYSTEM AIR CONDITIONER",
+        "lead": f"삼성 시스템에어컨 전 제품 {len(items)}종, 용량·유형별 {nmodel}개 모델을 한곳에 모았습니다. 분류를 고르면 삼성전자 목록과 같은 필터로 좁혀 볼 수 있고, 건물에 맞는 구성은 상담으로 함께 정하세요.",
+        "hero_img": "/assets/hero/hvac.webp", "links": [("설계·시공 안내", "/system-aircon/"), ("시공사례", "/cases/#system-aircon")],
+        "groups": groups, "scope": [(pg["id"], pg["label"]) for pg in AIR["pages"]], "products": items,
+        "facts": [tuple(x) for x in AIR["facts"]], "chip_label": "옵션 선택",
+        "note": "용량·색상·유형 버튼을 누르면 카드의 모델명·이미지·사양이 그 모델로 바뀝니다. 용량은 삼성전자 표기 그대로입니다. "
+                "삼성 목록 두 곳에 함께 실린 제품은 카드 하나로 보여 주고 두 분류에 모두 표시했습니다. " + LIST_NOTE_TAIL,
+        "guide": ("냉난방 설계부터 시공까지 함께합니다", "건물 용도와 면적, 배관 경로를 확인한 뒤 알맞은 실내기·실외기 구성과 용량을 안내합니다.",
+                  [("도입 상담", "/#contact", True), ("설계·시공 안내 보기", "/system-aircon/", False)]),
+        "source": samsung_source(AIR, "시스템에어컨") + " 솔루션 제품은 삼성전자 시스템에어컨 메뉴의 솔루션 제품 페이지에서 확인했습니다.",
+        "title": f"삼성 시스템에어컨 전 제품 {len(items)}종 | 유승토탈솔루션",
+        "desc": (f"삼성 시스템에어컨 전 제품 {len(items)}종·{nmodel}개 모델. {names}을 삼성 목록과 같은 필터로 찾아보세요. "
+                 f"도입 상담 (주)유승토탈솔루션 {PHONE}."),
+        "varies": None,
+    })
 
 
 # ---------------------------------------------------------------- 사례 데이터
@@ -1274,6 +1427,10 @@ def build_category(slug):
         spec_block = f'<section class="cat-section" id="spec"><h2>{esc(c["spec_title"])}</h2><dl class="case-facts">{rows}</dl>{src_note}</section>'
     if slug == "signage":  # 전 제품 목록 페이지로 이어지는 링크
         gallery += f'<p class="cat-more"><a class="text-link" href="/smart-lcd-signage/">스마트 LCD 사이니지 전체 제품 {SMART_COUNT}종 보기 →</a></p>'
+    if slug == "led-display":
+        gallery += f'<p class="cat-more"><a class="text-link" href="/led-signage/">LED 사이니지 전체 제품 {len(LED["products"])}종 보기 →</a></p>'
+    if slug == "system-aircon":
+        gallery += f'<p class="cat-more"><a class="text-link" href="/system-air-conditioner/">시스템에어컨 전체 제품 {len(AIR["products"])}종 보기 →</a></p>'
     steps = "".join(f"<article><span>{i + 1:02d}</span><h3>{esc(n)}</h3><p>{esc(d)}</p></article>" for i, (n, d) in enumerate(c["process"]))
     body = (
         f'<body class="cat-page">{HEADER}<main id="main" class="detail-main"><div class="wrap">'
@@ -1376,7 +1533,7 @@ def build_case_index():
 
 # ---------------------------------------------------------------- sitemap / llms.txt
 def build_sitemap():
-    urls = [("/", "1.0"), ("/ehs.html", "0.7")] + [(f"/{s}/", "0.8") for s in CAT_ORDER] + [("/smart-lcd-signage/", "0.8"), ("/cases/", "0.7")] + [(f'/cases/{r["id"]}/', "0.6") for r in case_rows]
+    urls = [("/", "1.0"), ("/ehs.html", "0.7")] + [(f"/{s}/", "0.8") for s in CAT_ORDER] + [("/smart-lcd-signage/", "0.8"), ("/led-signage/", "0.8"), ("/system-air-conditioner/", "0.8"), ("/cases/", "0.7")] + [(f'/cases/{r["id"]}/', "0.6") for r in case_rows]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{LASTMOD}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
     xml += "</urlset>\n"
@@ -1402,6 +1559,8 @@ if __name__ == "__main__":
         else:
             build_category(slug)
     build_smart_lcd()  # 스마트 LCD 사이니지 전 제품 목록(유형·사이즈·해상도·밝기 필터)
+    build_led_signage()  # LED 사이니지 전 제품 목록(삼성 목록 필터 그대로)
+    build_system_aircon()  # 시스템에어컨 전 제품 목록(분류별 삼성 목록 필터 그대로)
     for r in case_rows:
         build_case(r)
     build_case_index()

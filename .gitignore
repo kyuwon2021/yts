@@ -98,3 +98,17 @@
 !/assets/smart-lcd/
 /assets/smart-lcd/*
 !/assets/smart-lcd/*.webp
+!/led-signage/
+/led-signage/*
+!/led-signage/index.html
+!/system-air-conditioner/
+/system-air-conditioner/*
+!/system-air-conditioner/index.html
+!/scripts/led-signage-data.json
+!/scripts/system-aircon-data.json
+!/assets/led-signage/
+/assets/led-signage/*
+!/assets/led-signage/*.webp
+!/assets/system-aircon/
+/assets/system-aircon/*
+!/assets/system-aircon/*.webp
