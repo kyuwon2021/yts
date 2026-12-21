@@ -873,7 +873,7 @@ SMART_CSS = """
 .sl-hero-links a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1px solid #ffffff73;border-radius:100px;font-size:14px;font-weight:650;color:#fff}
 .sl-hero-links a:first-child{background:#fff;color:#13284b;border-color:#fff}
 .sl-body{display:grid;grid-template-columns:264px minmax(0,1fr);gap:40px;padding:40px 0 72px}
-.sl-filter{position:sticky;top:100px;align-self:start;max-height:calc(100vh - 120px);overflow:auto;padding-right:6px}
+.sl-filter{align-self:start;min-width:0}
 .sl-filter-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:2px solid #121820}
 .sl-filter-head h2{font-size:18px;font-weight:750}
 .sl-reset{border:0;background:none;font:inherit;font-size:13px;color:#4d5864;text-decoration:underline;min-height:48px;min-width:48px;padding:0 4px;cursor:pointer}
@@ -881,7 +881,11 @@ SMART_CSS = """
 .sl-group legend{font-size:15px;font-weight:720;padding:0;margin-bottom:6px;float:left;width:100%}
 .sl-group legend+*{clear:both}
 .sl-opt{display:flex;align-items:center;gap:10px;min-height:48px;font-size:14px;line-height:1.35;color:#2c3640;cursor:pointer}
-.sl-opt input{width:20px;height:20px;margin:0;flex-shrink:0;accent-color:#143f78;cursor:pointer}
+.sl-opt input{appearance:none;-webkit-appearance:none;display:grid;place-items:center;box-sizing:border-box;width:20px;height:20px;min-width:0;min-height:0;padding:0;margin:0 0 0 1px;flex-shrink:0;border:1.5px solid #8b96a2;border-radius:4px;background:#fff;cursor:pointer}
+.sl-opt input:checked{background:#143f78;border-color:#143f78}
+.sl-opt input:checked:after{content:'';width:5px;height:10px;margin-top:-2px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.sl-opt input:focus-visible{outline:2px solid #143f78;outline-offset:2px}
+.sl-opt input:disabled{border-color:#d3d9df;background:#f4f6f8}
 .sl-opt span{flex:1}
 .sl-opt small{color:#8a939c;font-size:12px}
 .sl-opt.is-off{color:#a7afb7;cursor:default}
@@ -894,14 +898,15 @@ SMART_CSS = """
 .sl-open b{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:11px;background:#143f78;color:#fff;font-size:12px}
 .sl-active{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .sl-active button{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 16px;border:1px solid #cdd6e0;border-radius:100px;background:#f3f6fa;font:inherit;font-size:13px;color:#1d2d44;cursor:pointer}
-.sl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:22px;margin-top:22px}
-.sl-card{display:flex;flex-direction:column;border:1px solid #e4e8ed;border-radius:18px;padding:18px 18px 20px;background:#fff;min-width:0}
-.sl-photo{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:#f5f6f8;border-radius:12px;padding:22px}
-.sl-photo img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
-.sl-type{margin-top:16px!important;font-size:12px;font-weight:650;color:#53708f}
+.sl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));column-gap:20px;row-gap:0;margin-top:22px}
+.sl-card{display:grid;grid-template-rows:subgrid;grid-row:span 8;row-gap:0;align-content:start;border-radius:20px;padding:20px 20px 22px;margin-bottom:20px;background:#f4f6f8;min-width:0}
+.sl-card>*{min-width:0}
+.sl-photo{position:relative;aspect-ratio:4/3;background:#fff;border-radius:14px;overflow:hidden}
+.sl-photo img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain;object-position:center}
+.sl-type{margin-top:16px!important;font-size:12px;font-weight:650;color:#53708f;align-self:end}
 .sl-card h3{font-size:18px;font-weight:720;line-height:1.4;margin-top:4px;letter-spacing:-.04em}
 .sl-model{font-size:13px;color:#6b7580;letter-spacing:.03em;margin-top:4px!important;overflow-wrap:anywhere}
-.sl-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.sl-chips{display:flex;flex-wrap:wrap;align-content:flex-start;align-items:flex-start;gap:6px;margin-top:14px}
 .sl-chips button{min-width:76px;min-height:48px;padding:5px 8px;border:1px solid #d3d9df;border-radius:8px;background:#fff;font:inherit;color:#4f5a65;line-height:1.25;cursor:pointer}
 .sl-chips button b{display:block;font-size:13px;font-weight:650}
 .sl-chips button small{display:block;font-size:11px}
@@ -909,13 +914,14 @@ SMART_CSS = """
 .sl-chips button[aria-pressed=true] b{font-weight:760}
 .sl-chips button.is-out{border-style:dashed;color:#a3abb3}
 .sl-facts{margin:14px 0 0;font-size:13px}
-.sl-facts div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-top:1px solid #edf0f3}
+.sl-facts div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-top:1px solid #dfe4e9}
+.sl-facts dd.is-none{color:#9aa3ac;font-weight:500}
 .sl-facts dt{color:#6c7681;flex-shrink:0}
 .sl-facts dd{margin:0;text-align:right;font-weight:600;color:#25313d;overflow-wrap:anywhere}
 .sl-usp{margin:10px 0 0;padding:0;list-style:none;font-size:13px;color:#4f5a65;line-height:1.6}
 .sl-usp li{position:relative;padding-left:12px}
 .sl-usp li:before{content:'';position:absolute;left:0;top:.7em;width:4px;height:4px;border-radius:2px;background:#8fa3ba}
-.sl-actions{display:flex;gap:8px;margin-top:auto;padding-top:18px}
+.sl-actions{display:flex;gap:8px;align-self:end;padding-top:18px}
 .sl-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 14px;border-radius:100px;border:1px solid #121820;font-size:14px;font-weight:680;color:#121820;background:#fff;white-space:nowrap}
 .sl-btn.dark{background:#121820;color:#fff}
 .sl-btn:hover{background:#234771;border-color:#234771;color:#fff}
@@ -949,7 +955,7 @@ SMART_CSS = """
 html.sl-lock{overflow:hidden}
 }
 @media(min-width:1025px){.sl-close{display:none}}
-@media(max-width:700px){.sl-wrap{width:calc(100% - 32px)}.sl-hero .sl-wrap{padding:24px 0 34px;min-height:0}.sl-hero:before{background:linear-gradient(180deg,#13284bf5 0,#13284be6 60%,#13284bb3),var(--sl-hero) 70% center/cover no-repeat}.sl-crumb{margin-bottom:16px}.sl-hero p.sl-lead{font-size:14px}.sl-hero-links a{flex:1;justify-content:center;padding:0 14px}.sl-grid{gap:14px}.sl-card{padding:14px 14px 16px}.sl-guide{padding:44px 0}.sl-guide-inner{flex-direction:column;align-items:flex-start;gap:22px}.sl-guide-actions{width:100%}.sl-guide-actions a{flex:1}}
+@media(max-width:700px){.sl-wrap{width:calc(100% - 32px)}.sl-hero .sl-wrap{padding:24px 0 34px;min-height:0}.sl-hero:before{background:linear-gradient(180deg,#13284bf5 0,#13284be6 60%,#13284bb3),var(--sl-hero) 70% center/cover no-repeat}.sl-crumb{margin-bottom:16px}.sl-hero p.sl-lead{font-size:14px}.sl-hero-links a{flex:1;justify-content:center;padding:0 14px}.sl-grid{column-gap:14px}.sl-card{padding:14px 14px 16px;margin-bottom:14px}.sl-guide{padding:44px 0}.sl-guide-inner{flex-direction:column;align-items:flex-start;gap:22px}.sl-guide-actions{width:100%}.sl-guide-actions a{flex:1}}
 @media(prefers-reduced-motion:reduce){.sl-filter{transition:none}}
 """
 
@@ -967,7 +973,7 @@ function okProduct(p,st){return p.models.some(function(m){return okModel(p,m,st)
 function setModel(card,p,i){var m=p.models[i];sel[p.id]=i;
  var img=$('.sl-photo img',card);img.src='/assets/smart-lcd/'+m.img[0];img.width=m.img[1];img.height=m.img[2];img.alt=p.name+' '+m.model+' '+m.img[3].replace(p.name,'').trim();
  $('.sl-model',card).textContent=m.model;
- $$('[data-f]',card).forEach(function(dd){var k=dd.getAttribute('data-f'),v=k==='size'?m.cm+'cm ('+m.inch+'인치)':m[k];dd.textContent=v||'—';dd.parentNode.hidden=!v});
+ $$('[data-f]',card).forEach(function(dd){var k=dd.getAttribute('data-f'),v=k==='size'?m.cm+'cm ('+m.inch+'인치)':m[k];dd.textContent=v||'-';dd.classList.toggle('is-none',!v)});
  $$('.sl-chips button',card).forEach(function(b,j){b.setAttribute('aria-pressed',String(j===i))});
  var f=$('.sl-flip',card);if(f)f.href='/flip-pro/?model='+m.model}
 function render(){var n=0,act=0;
@@ -1051,7 +1057,9 @@ def build_smart_lcd():
             for i, x in enumerate(p["models"])
         )
         facts = [("화면 크기", "size", smart_cm(m)), ("해상도", "res", m["res"]), ("밝기", "bri", m["bri"]), ("사용 시간", "hours", m["hours"])]
-        fl = "".join(f'<div{"" if v else " hidden"}><dt>{t}</dt><dd data-f="{k}">{esc(v or "—")}</dd></div>' for t, k, v in facts)
+        # 삼성 사양에 없는 값은 지어내지 않고 "-"로 두어 카드끼리 사양 줄을 맞춘다
+        none = ' class="is-none"'
+        fl = "".join(f'<div><dt>{t}</dt><dd data-f="{k}"{"" if v else none}>{esc(v or "-")}</dd></div>' for t, k, v in facts)
         usp = "".join(f"<li>{esc(u)}</li>" for u in p["usp"])
         acts = (f'<a class="sl-btn dark sl-flip" href="/flip-pro/?model={m["model"]}">자세히 보기</a>' if p["flip"] else "") + '<a class="sl-btn" href="/#contact">상담하기</a>'
         alt = f'{p["name"]} {m["model"]} ' + m["img"][3].replace(p["name"], "").strip()
@@ -1059,7 +1067,7 @@ def build_smart_lcd():
             f'<article class="sl-card" id="p-{p["id"]}"><div class="sl-photo"><img src="/{SMART_DIR}/{m["img"][0]}" alt="{esc(alt.strip(), quote=True)}" width="{m["img"][1]}" height="{m["img"][2]}" loading="lazy" decoding="async"></div>'
             f'<p class="sl-type">{esc(type_label[p["type"]])}</p><h3>{esc(p["name"])}</h3><p class="sl-model">{m["model"]}</p>'
             f'<div class="sl-chips" role="group" aria-label="{esc(p["name"], quote=True)} 사이즈 선택">{chips}</div>'
-            f'<dl class="sl-facts">{fl}</dl>' + (f'<ul class="sl-usp">{usp}</ul>' if usp else "")
+            f'<dl class="sl-facts">{fl}</dl><ul class="sl-usp">{usp}</ul>'  # 카드 안 8칸(subgrid) 수를 맞추려 빈 목록도 둔다
             + f'<div class="sl-actions">{acts}</div></article>'
         )
 
