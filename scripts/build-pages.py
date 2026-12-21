@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 SITE = "https://jb2b.co.kr"
 LASTMOD = "2026-12-06"
-ASSET_V = "20261206"
+ASSET_V = "20261221"
 PHONE = "054-472-6678"
 PHONE_TEL = "tel:0544726678"
 EMAIL = "samsungdk@daum.net"
@@ -47,6 +47,7 @@ PRODUCT_LABEL = {
     "signage": "LCD 사이니지·비디오월",
     "signage-solution": "사이니지 솔루션(VXT)",
     "appliances": "기업용 가전·TV",
+    "flip-pro": "Flip Pro 전자칠판",
     "mobile": "임직원 휴대폰 특판",
     "ehs": "EHS 히트펌프 보일러",
 }
@@ -56,6 +57,7 @@ PRODUCT_URL = {
     "signage": "/signage/",
     "signage-solution": "/signage-solution/",
     "appliances": "/appliances/",
+    "flip-pro": "/flip-pro/",
     "mobile": "/mobile/",
     "ehs": "/ehs.html",
 }
@@ -274,6 +276,68 @@ CATS = {
             ("서비스 지역은 어디까지인가요?", COMMON_AREA, ""),
         ],
     },
+    # Flip Pro 전자칠판: 문구·수치·이미지는 삼성전자 공식 제품 페이지에 적힌 사실만 사용 (가격 없음)
+    "flip-pro": {
+        "title": "삼성 Flip Pro 전자칠판(WMFX) 도입 상담 | 유승토탈솔루션",
+        "h1": "삼성 Flip Pro 전자칠판",
+        "eyebrow": "SAMSUNG FLIP PRO · WMFX",
+        "service": "삼성 Flip Pro 전자칠판 도입 상담·설치",
+        "serviceType": "회의실·교육 공간용 삼성 전자칠판 공급·설치",
+        "desc": "삼성 Flip Pro 전자칠판(WMFX). 138.7~214.7cm 4가지 크기, 26ms 펜 반응, 최대 9대 무선 화면 공유, 삼성 녹스 보안. 구미·경북 도입 상담은 (주)유승토탈솔루션 054-472-6678.",
+        "lead": [
+            "한계 없는 협업을 위한 선택, 삼성 Flip Pro 전자칠판을 안내합니다.",
+            "판서, 화면 공유, 원격 PC 접속을 한 화면에서 쓰는 회의실·교육 공간용 디스플레이입니다.",
+            "경북 구미시를 중심으로 경상북도 기업·기관·학교에 도입 상담을 진행합니다.",
+        ],
+        "image": "assets/hero/flip-pro.webp",
+        "cover": ("assets/hero/flip-pro-front.webp", "삼성 Flip Pro 전자칠판 정면 제품 이미지"),
+        "products_title": "주요 기능",
+        "products_intro": "아래 내용은 삼성전자 공식 제품 페이지(LH75WMFWLGCXKR)에 소개된 기능입니다. 크기와 구성은 설치 공간에 맞춰 상담 후 정합니다.",
+        "products": [
+            ("4가지 크기", "138.7cm, 163.9cm, 189.3cm, 214.7cm 중에서 고를 수 있습니다."),
+            ("빠른 펜 반응", "26ms 펜 반응 속도와 2,048단계 압력 감지. 손가락이나 손바닥으로 바로 지울 수 있습니다."),
+            ("화이트보드 앱·AI 필기 도구", "콘텐츠를 옮기거나 크기를 바꿀 수 있고, 손글씨를 검색 가능한 글자로, 대충 그린 도형을 반듯한 도형으로 바꿉니다."),
+            ("영상·웹 위에 바로 판서", "캡처하거나 멈추지 않고 영상이나 웹 화면 위에 바로 메모합니다. 멀티 윈도우 모드를 지원합니다."),
+            ("무선 화면 공유", "스마트뷰+로 최대 9대 기기 화면을 무선으로 공유합니다(Windows·Android·iOS, 속도는 네트워크 환경에 따라 다름). AirPlay 2도 기본 지원합니다."),
+            ("Flip 홈·워크스페이스", "화이트보드·노트 온·워크스페이스·화면 공유 앱을 홈에 모아 씁니다. 워크스페이스로 원격 PC·네트워크 드라이브·Office 365에 접속합니다(지역별 지원, 구독 필요)."),
+            ("삼성 녹스 보안", "부팅부터 종료까지 여러 단계로 기기를 보호합니다."),
+            ("눈부심 방지·슬림 디자인", "450nit 밝기와 눈부심 방지 코팅. LH75WMFWLGCXKR·LH85WMFWLGCXKR 모델은 두께 43.5mm입니다."),
+            ("연결 단자", "USB-C 허브로 카메라·실물화상기를 연결 PC와 함께 쓰고, HDMI 출력으로 더 큰 화면이나 프로젝터에 미러링합니다. 75·85 모델은 OPS 슬롯 지원(OPS 모듈 별도)."),
+            ("운영 관리 솔루션", "삼성 VXT로 콘텐츠와 기기를 원격 관리하고, SmartThings Pro로 IoT 기기를 제어합니다(각각 별도 구매)."),
+        ],
+        "gallery": [
+            ("assets/hero/flip-pro-pen.webp", "Flip Pro 화면에 펜으로 판서하는 모습"),
+            ("assets/hero/flip-pro-share.webp", "여러 기기 화면을 Flip Pro로 무선 공유하는 모습"),
+            ("assets/hero/flip-pro-glare.webp", "밝은 회의실에서 눈부심 방지 화면을 보는 모습"),
+        ],
+        "spec_title": "주요 사양 (LH75WMFWLGCXKR 기준)",
+        "spec": [
+            ("해상도", "3,840 x 2,160"), ("밝기(Typ)", "450nit (유리 미포함)"), ("명암비", "4,000:1 (유리 미포함)"),
+            ("응답 속도", "8ms"), ("HDMI 입력", "2개 (HDMI 2.0)"), ("USB", "2개 (전면 1, 후면 1)"), ("터치", "지원"),
+            ("운영체제", "Tizen 9.0"), ("플래시 메모리", "64GB"), ("정격 입력", "AC 100~240V 50/60Hz"),
+            ("소비전력(On Mode)", "385W"), ("제품 크기", "1735.4 x 1038.5 x 83.7 mm"), ("포장 크기", "1885 x 1171 x 210 mm"),
+            ("무게", "53.6kg (포장 64.5kg)"), ("VESA", "400 x 400"), ("베젤 색상", "Gray White"),
+        ],
+        "source": ("https://www.samsung.com/sec/business/smart-signage/flip-pro-wmfx/LH75WMFWLGCXKR/",
+                   "제품 설명·사양·제품 이미지 출처: 삼성전자 공식 제품 페이지. 사진은 이해를 돕기 위해 연출된 이미지이며, 사양은 모델별로 다를 수 있습니다."),
+        "process": [
+            ("도입 상담", "사용할 공간과 인원, 회의·수업 방식, 필요한 크기를 확인합니다."),
+            ("현장 확인·견적", "설치 위치의 벽면·전원·네트워크를 확인하고 견적을 드립니다."),
+            ("납품·설치", "설치 방식에 맞춰 납품하고 화면·터치·연결을 확인합니다."),
+            ("사용 안내", "판서와 화면 공유 등 기본 사용법을 안내합니다."),
+        ],
+        "faq": [
+            ("Flip Pro 전자칠판 가격은 얼마인가요?",
+             "크기와 수량, 설치 방식, 함께 쓰는 구성에 따라 달라서 이 페이지에는 가격을 적지 않습니다. 상담 후 견적을 드립니다.", COST_FAQ_NOTE),
+            ("어떤 크기가 있나요?",
+             "138.7cm, 163.9cm, 189.3cm, 214.7cm 네 가지입니다. 공간 크기와 보는 거리에 맞춰 상담해 드립니다.", ""),
+            ("노트북이나 스마트폰 화면을 띄울 수 있나요?",
+             "스마트뷰+로 Windows·Android·iOS 기기 최대 9대의 화면을 무선으로 공유할 수 있고, AirPlay 2로 iPhone·iPad·Mac 화면도 띄울 수 있습니다. 속도는 네트워크 환경에 따라 다릅니다.", ""),
+            ("VXT나 SmartThings Pro가 기본으로 들어 있나요?",
+             "아니요. 삼성 VXT와 SmartThings Pro는 별도로 구매해야 합니다. VXT 운영은 사이니지 솔루션 페이지를 참고하세요.", ""),
+            ("서비스 지역은 어디까지인가요?", COMMON_AREA, ""),
+        ],
+    },
     "mobile": {
         "title": "구미 임직원 휴대폰 특판 안내(SKT 구미공단점) | 유승토탈솔루션",
         "h1": "구미 임직원 휴대폰 특판 안내",
@@ -313,7 +377,7 @@ CATS = {
         ],
     },
 }
-CAT_ORDER = ["system-aircon", "led-display", "signage", "signage-solution", "appliances", "mobile"]
+CAT_ORDER = ["system-aircon", "led-display", "signage", "signage-solution", "appliances", "flip-pro", "mobile"]
 SKT_PHONES = [("054-474-6679", "tel:0544746679"), ("054-472-6677", "tel:0544726677")]
 
 # ---------------------------------------------------------------- 공용 조각
@@ -469,7 +533,7 @@ def build_category(slug):
     selected = cases_for(slug)[:6]
     total = len(cases_for(slug))
     is_mobile = slug == "mobile"
-    image = selected[0]["cover"] if selected else "assets/og-image.jpg"
+    image = selected[0]["cover"] if selected else c.get("image", "assets/og-image.jpg")
     ld = [
         BUSINESS,
         {
@@ -518,14 +582,30 @@ def build_category(slug):
             '<div class="cat-cases">' + "".join(card(r) for r in selected) + "</div>" + more + "</section>"
         )
     spec = "".join(f"<li><b>{esc(n)}</b><span>{esc(d)}</span></li>" for n, d in c["products"])
+    cover = ""
+    if c.get("cover"):
+        src, alt = c["cover"]
+        cover = f'<img class="detail-cover" src="/{src}" alt="{esc(alt, quote=True)}"{dims(src)} fetchpriority="high">'
+    gallery = ""
+    if c.get("gallery"):
+        gallery = '<div class="detail-gallery is-wide">' + "".join(
+            f'<img src="/{s}" alt="{esc(a, quote=True)}"{dims(s)} loading="lazy" decoding="async">' for s, a in c["gallery"]) + "</div>"
+    spec_block = ""
+    if c.get("spec"):
+        rows = "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in c["spec"])
+        src_note = ""
+        if c.get("source"):
+            u, note = c["source"]
+            src_note = f'<p class="cat-intro cat-more">{esc(note)} <a class="text-link" href="{u}" target="_blank" rel="noopener">삼성전자 제품 페이지 ↗</a></p>'
+        spec_block = f'<section class="cat-section" id="spec"><h2>{esc(c["spec_title"])}</h2><dl class="case-facts">{rows}</dl>{src_note}</section>'
     steps = "".join(f"<article><span>{i + 1:02d}</span><h3>{esc(n)}</h3><p>{esc(d)}</p></article>" for i, (n, d) in enumerate(c["process"]))
     body = (
         f'<body class="cat-page">{HEADER}<main id="main" class="detail-main"><div class="wrap">'
         + breadcrumb_html([("홈", "/"), (PRODUCT_LABEL[slug], "")])
         + f'<div class="detail-heading"><p class="eyebrow">{esc(c["eyebrow"])}</p><h1>{esc(c["h1"])}</h1></div>'
-        + f'<p class="lead-copy">{lead}</p><div class="cat-actions">{actions}</div>'
-        + f'<section class="cat-section" id="products"><h2>취급 제품·구성</h2><p class="cat-intro">{esc(c["products_intro"])}</p><ul class="spec-list">{spec}</ul></section>'
-        + cases_block
+        + f'<p class="lead-copy">{lead}</p><div class="cat-actions">{actions}</div>' + cover
+        + f'<section class="cat-section" id="products"><h2>{esc(c.get("products_title", "취급 제품·구성"))}</h2><p class="cat-intro">{esc(c["products_intro"])}</p><ul class="spec-list">{spec}</ul>{gallery}</section>'
+        + spec_block + cases_block
         + f'<section class="cat-section" id="process"><h2>진행 과정</h2><div class="process-grid">{steps}</div></section>'
         + f'<section class="cat-section" id="faq"><h2>자주 묻는 질문</h2>{faq_html(c["faq"])}</section>'
         + f'<section class="cat-cta" id="contact"><div><h2>{cta_title}</h2><p>{esc(cta_text)}</p>{cta_phone}</div><div class="cat-actions">{cta_buttons}</div></section>'

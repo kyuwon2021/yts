@@ -55,6 +55,8 @@
 .product-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 8px;margin-top:28px}
 .product-links a{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:600;background:#fff}
 .product-links a:hover{border-color:var(--brand-600);color:var(--brand-600)}
+/* 가로로 긴 제품 이미지 갤러리: 자르지 않고 원본 비율로 */
+.cat-page .detail-gallery.is-wide img{height:auto;aspect-ratio:auto;border-radius:14px}
 @media(max-width:800px){
  .lead-copy{font-size:19px}
  .cat-cases{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
@@ -66,6 +68,7 @@
  .cat-page .detail-main,.case-page .detail-main{padding:32px 0 60px}
  .lead-copy{font-size:17px;line-height:1.75}
  .cat-cases{grid-template-columns:1fr}
+ .cat-page .detail-gallery.is-wide{grid-template-columns:1fr}
  .cat-section{padding:36px 0;margin-top:36px}
  .cat-section>h2{font-size:25px}
  .faq-list summary{font-size:16px}

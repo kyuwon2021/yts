@@ -74,6 +74,9 @@
 !/appliances/
 /appliances/*
 !/appliances/index.html
+!/flip-pro/
+/flip-pro/*
+!/flip-pro/index.html
 !/mobile/
 /mobile/*
 !/mobile/index.html

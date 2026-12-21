@@ -65,6 +65,34 @@
       "mobilePosition": "70% center"
     },
     {
+      "key": "lcd",
+      "eyebrow": "LCD 사이니지·비디오월",
+      "title": "안내 화면부터 상황실까지\nLCD 사이니지·비디오월",
+      "desc": "로비 안내 화면부터 여러 화면을 이은 비디오월까지.\n공간과 운영 목적에 맞춰 설계하고 설치합니다.",
+      "image": "assets/hero/lcd.webp",
+      "alt": "대리석 벽면에 설치된 세로형 LCD 사이니지 3대",
+      "label": "LCD 사이니지·비디오월",
+      "link": "signage/",
+      "cta": "자세히 보기",
+      "position": "center",
+      "mobilePosition": "58% center",
+      "concept": false
+    },
+    {
+      "key": "flip",
+      "eyebrow": "Flip Pro 전자칠판",
+      "title": "한계 없는 협업을 위한\n삼성 Flip Pro 전자칠판",
+      "desc": "26ms 펜 반응과 최대 9대 무선 화면 공유.\n회의실과 교육 공간의 판서와 협업을 한 화면에서.",
+      "image": "assets/hero/flip-pro.webp",
+      "alt": "회의실 벽면의 삼성 Flip Pro 전자칠판 앞에서 발표하는 모습 (삼성전자 연출 이미지)",
+      "label": "Flip Pro 전자칠판",
+      "link": "flip-pro/",
+      "cta": "자세히 보기",
+      "position": "center",
+      "mobilePosition": "40% center",
+      "concept": false
+    },
+    {
       "key": "mobile",
       "eyebrow": "SK텔레콤 임직원 특판",
       "title": "임직원을 위한\nSK 텔레콤 특판 대리점 ",
@@ -143,6 +171,13 @@
       "title": "VXT 솔루션",
       "desc": "콘텐츠 제작·배포·원격 관리",
       "image": "assets/hero/vxt.webp"
+    },
+    {
+      "key": "flip",
+      "title": "Flip Pro 전자칠판",
+      "desc": "회의실·교육 공간을 위한 삼성 전자칠판",
+      "image": "assets/hero/flip-pro.webp",
+      "link": "flip-pro/"
     },
     {
       "key": "mobile",
