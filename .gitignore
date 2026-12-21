@@ -77,6 +77,11 @@
 !/flip-pro/
 /flip-pro/*
 !/flip-pro/index.html
+!/scripts/flip-pro-data.json
+!/assets/flip-pro/
+/assets/flip-pro/*
+!/assets/flip-pro/*.webp
+!/assets/flip-pro/*.mp4
 !/mobile/
 /mobile/*
 !/mobile/index.html

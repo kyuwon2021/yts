@@ -1,0 +1,2066 @@
+{
+ "checked": "2026.12.21",
+ "default": "LH75WMFWLGCXKR",
+ "models": [
+  {
+   "model": "LH55WMFWBGCXKR",
+   "inch": 55,
+   "cm": "138.7 cm",
+   "group": "A",
+   "url": "https://www.samsung.com/sec/business/smart-signage/flip-pro-wmfx/LH55WMFWBGCXKR/",
+   "gallery": [
+    [
+     "g55-1.webp",
+     "Flip Pro 전자칠판 55인치 정면",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/10/15/5547a3f8-39a9-4bbe-9a93-7493d39f6312.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g55-2.webp",
+     "Flip Pro 전자칠판 55인치 정측면 45도",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/4bba0d2a-ca98-4507-8b7f-477bfcdde065.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g55-3.webp",
+     "Flip Pro 전자칠판 55인치 완전측면 가로",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/af5f8267-0a41-42da-89ac-c523456675ff.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g55-4.webp",
+     "Flip Pro 전자칠판 55인치 완전측면 세로",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/c58d12c6-8ddd-4af5-a3e0-d8c5fbedf5d2.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g55-5.webp",
+     "Flip Pro 전자칠판 55인치 후면",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/fb0f5e6d-0af3-430e-b0d5-716d2edbfa2e.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g55-6.webp",
+     "Flip Pro 전자칠판 55인치 정면 포트 커넥터 설치",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/130d7784-75f5-4908-aea4-7b10102cc75f.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g55-7.webp",
+     "Flip Pro 전자칠판 55인치 포트 커넥터",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/a4138d6d-7781-4d24-97b1-833e41037d25.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g55-8.webp",
+     "Flip Pro 전자칠판 55인치 스탠드 설치 가로형",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/ebd5cad8-37ad-43eb-9730-1136f3f4f6f8.png?$Q90_1920_1280_F_PNG$"
+    ]
+   ],
+   "specs": [
+    [
+     "디스플레이",
+     [
+      [
+       "대각선 사이즈 (cm)",
+       "138.7 cm"
+      ],
+      [
+       "제품 사용 시간",
+       "12/7"
+      ]
+     ]
+    ],
+    [
+     "음향",
+     [
+      [
+       "사운드출력 (RMS)",
+       "30W"
+      ],
+      [
+       "스피커 종류",
+       "2CH"
+      ]
+     ]
+    ],
+    [
+     "스마트",
+     [
+      [
+       "SmartThings",
+       "Thing"
+      ]
+     ]
+    ],
+    [
+     "연결성",
+     [
+      [
+       "USB",
+       "1 (Rear), 1 (with optional tray)"
+      ]
+     ]
+    ],
+    [
+     "전원",
+     [
+      [
+       "소비전력 (Typical)",
+       "98 W"
+      ],
+      [
+       "소비전력 (On Mode)",
+       "154 W"
+      ]
+     ]
+    ],
+    [
+     "크기",
+     [
+      [
+       "제품(가로x높이x깊이)",
+       "1297.4 x 768.2 x 59.9 mm"
+      ],
+      [
+       "포장(가로x높이x깊이)",
+       "1464 x 915 x 190 mm"
+      ]
+     ]
+    ],
+    [
+     "무게",
+     [
+      [
+       "제품 무게",
+       "28.6 kg"
+      ],
+      [
+       "무게 (박스 포장)",
+       "35.9 kg"
+      ]
+     ]
+    ],
+    [
+     "동작조건",
+     [
+      [
+       "온도",
+       "0 - 40 ℃"
+      ]
+     ]
+    ],
+    [
+     "기능",
+     [
+      [
+       "VXT Player Support",
+       "있음"
+      ]
+     ]
+    ],
+    [
+     "인증정보",
+     [
+      [
+       "안전 규격",
+       "CB (Europe) : IEC60950-1/EN60950-1CCC (China) : GB4943.1-2011PSB (Singapore ) : PSB+IEC60950-1NOM (Mexico ) : NOM-001-SCFI-1993IRAM (Argentina ) : IRAM+IEC60950-1SASO (Saudi Arabia ) : SASO+IEC60950-1BIS(India) : IEC60950-1 / IS13252NOM(Mexico) : Tuner : NOM-001-SCFI-1993 Tunerless : NOM-019-SCFI-1998KC(Korea) : K 60950-1EAC(Russia) : EAC+IEC60950-1INMETRO(Brazil) : INMETRO+IEC60950-1BSMI(Taiwan) : BSMI+IEC60950-1RCM(Australia) : IEC60950-1/AS/NZS 60950-1UL(USA) : cUL60950"
+      ],
+      [
+       "EMC",
+       "Class A FCC (USA)  Part 15, Subpart B KCC/EK (Korea)  Tuner : KN32 / KN35 　  Tunerless : KN32 / KN35 CE (Europe)  EN55032 : 2012 or 2015 　  EN55024:2010 or EN 55035:2017 VCCI (Japan)  VCCI CISPR32:2016 　 CCC(China)  GB/T9254-2008 　  GB17625.1-2012 BSMI (Taiwan)  CNS13438 ( ITE EMI )  CNS14336-1 ( ITE Safety ) CNS15663 (RoHS) 　 C-Tick (Australia)  AS/NZS  CISPR32:2015 　 GOST(Russia/CIS)  ROCT CISPR 24-2013 　  ROCT CISPR 22:2005"
+      ]
+     ]
+    ],
+    [
+     "상품 기본정보",
+     [
+      [
+       "제품명",
+       "Flip 전자칠판"
+      ],
+      [
+       "제조자/수입자",
+       "삼성전자㈜"
+      ],
+      [
+       "제조국가",
+       "베트남"
+      ],
+      [
+       "KC 인증 필 유무",
+       "XU100696-22095B"
+      ],
+      [
+       "동일모델의 출시년월",
+       "26년 3월"
+      ],
+      [
+       "A/S 책임자와 전화번호",
+       "삼성전자서비스센터 / 1588-3366"
+      ],
+      [
+       "품질보증기준",
+       "결함·하자 등에 따른 소비자피해에 대해서는 소비자분쟁해결기준(소비자기본법 제16조)에 따라 보상 가능"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "model": "LH65WMFWBGCXKR",
+   "inch": 65,
+   "cm": "163.9 cm",
+   "group": "A",
+   "url": "https://www.samsung.com/sec/business/smart-signage/flip-pro-wmfx/LH65WMFWBGCXKR/",
+   "gallery": [
+    [
+     "g65-1.webp",
+     "Flip Pro 전자칠판 65인치 정면",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/d15b3a88-f9fd-4fec-bfaa-4c612f48f7df.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g65-2.webp",
+     "Flip Pro 전자칠판 65인치 정측면 45도",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/870736a4-2c49-4425-91a0-fd6caea36b6d.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g65-3.webp",
+     "Flip Pro 전자칠판 65인치 정측면 45도",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/a6c491f9-586e-46e5-bffe-4af3c20039db.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g65-4.webp",
+     "Flip Pro 전자칠판 65인치 측면 가로",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/23843056-8b23-411e-91f6-66cf06d27b84.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g65-5.webp",
+     "Flip Pro 전자칠판 65인치 측면 세로",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/15a0a460-928c-4668-b2af-acf01273707e.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g65-6.webp",
+     "Flip Pro 전자칠판 65인치 후면",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/f605384d-3ef4-4cd5-8292-b2c7a5b1fb0d.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g65-7.webp",
+     "Flip Pro 전자칠판 65인치 포트 커넥터 설치 정면",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/535cbbd0-2847-46ed-994d-a54527bd9b82.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g55-7.webp",
+     "Flip Pro 전자칠판 65인치 포트 커넥터",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/a4138d6d-7781-4d24-97b1-833e41037d25.png?$Q90_1920_1280_F_PNG$"
+    ]
+   ],
+   "specs": [
+    [
+     "디스플레이",
+     [
+      [
+       "대각선 사이즈 (cm)",
+       "163.9 cm"
+      ],
+      [
+       "패널 타입",
+       "VA"
+      ],
+      [
+       "해상도",
+       "3,840 x 2,160"
+      ],
+      [
+       "픽셀 피치",
+       "0.372 x 0.372 mm"
+      ],
+      [
+       "밝기 (Typ)",
+       "450 (w/o glass), 300 (w/ glass) nit"
+      ],
+      [
+       "명암비",
+       "4,000:1 (without Glass)"
+      ],
+      [
+       "시야각(수평/수직)",
+       "178/178"
+      ],
+      [
+       "응답속도 (ms)",
+       "8"
+      ],
+      [
+       "색재현성(Color Gamut)",
+       "72 (NTSC) %"
+      ],
+      [
+       "헤이즈(Haze)",
+       "2 (without glass) %"
+      ],
+      [
+       "수평 주파수",
+       "30 - 81 kHz"
+      ],
+      [
+       "최대 픽셀 주파수",
+       "148.5 MHz"
+      ],
+      [
+       "수직 주파수",
+       "48 - 75 Hz"
+      ],
+      [
+       "제품 사용 시간",
+       "12/7"
+      ]
+     ]
+    ],
+    [
+     "연결성",
+     [
+      [
+       "HDMI 입력",
+       "2 (1 internal, 1 option tray)"
+      ],
+      [
+       "HDMI 버전",
+       "2.0"
+      ],
+      [
+       "HDCP 버전",
+       "2.2"
+      ],
+      [
+       "USB",
+       "1 (Rear), 1 (with optional tray)"
+      ],
+      [
+       "오디오출력",
+       "Stereo Mini Jack"
+      ],
+      [
+       "비디오출력",
+       "있음"
+      ],
+      [
+       "RS232 입력",
+       "있음"
+      ],
+      [
+       "RJ45 입력",
+       "있음"
+      ],
+      [
+       "WiFi",
+       "있음"
+      ],
+      [
+       "Bluetooth",
+       "있음"
+      ]
+     ]
+    ],
+    [
+     "전원",
+     [
+      [
+       "정격입력",
+       "AC 100-240 V 50/60 Hz"
+      ],
+      [
+       "소비전력 (On Mode)",
+       "192.5 W"
+      ]
+     ]
+    ],
+    [
+     "크기",
+     [
+      [
+       "제품(가로x높이x깊이)",
+       "1522.4 x 897.6 x 62.9 mm"
+      ],
+      [
+       "포장(가로x높이x깊이)",
+       "1691 x 1055 x 198 mm"
+      ]
+     ]
+    ],
+    [
+     "무게",
+     [
+      [
+       "제품 무게",
+       "39.7 kg"
+      ],
+      [
+       "무게 (박스 포장)",
+       "48.2 kg"
+      ]
+     ]
+    ],
+    [
+     "기구사양",
+     [
+      [
+       "VESA 마운트",
+       "400 x 400 mm"
+      ],
+      [
+       "베젤 두께",
+       "26.2 (Even) mm"
+      ],
+      [
+       "베젤 색상",
+       "Gray White"
+      ],
+      [
+       "프레임 재질",
+       "Non-Glossy (Plastic)"
+      ]
+     ]
+    ],
+    [
+     "동작조건",
+     [
+      [
+       "온도",
+       "0 - 40 ℃"
+      ],
+      [
+       "습도",
+       "10 - 80 (Non-Condensing) %"
+      ]
+     ]
+    ],
+    [
+     "SoC",
+     [
+      [
+       "운영체제 버전",
+       "Tizen 9.0"
+      ],
+      [
+       "플래시메모리 사이즈",
+       "64 GB"
+      ]
+     ]
+    ],
+    [
+     "인증정보",
+     [
+      [
+       "안전 규격",
+       "CB (Europe) : IEC60950-1/EN60950-1CCC (China) : GB4943.1-2011PSB (Singapore ) : PSB+IEC60950-1NOM (Mexico ) : NOM-001-SCFI-1993IRAM (Argentina ) : IRAM+IEC60950-1SASO (Saudi Arabia ) : SASO+IEC60950-1BIS(India) : IEC60950-1 / IS13252NOM(Mexico) : Tuner : NOM-001-SCFI-1993 Tunerless : NOM-019-SCFI-1998KC(Korea) : K 60950-1EAC(Russia) : EAC+IEC60950-1INMETRO(Brazil) : INMETRO+IEC60950-1BSMI(Taiwan) : BSMI+IEC60950-1RCM(Australia) : IEC60950-1/AS/NZS 60950-1UL(USA) : cUL60950"
+      ],
+      [
+       "EMC",
+       "Class A FCC (USA)  Part 15, Subpart B KCC/EK (Korea)  Tuner : KN32 / KN35 　  Tunerless : KN32 / KN35 CE (Europe)  EN55032 : 2012 or 2015 　  EN55024:2010 or EN 55035:2017 VCCI (Japan)  VCCI CISPR32:2016 　 CCC(China)  GB/T9254-2008 　  GB17625.1-2012 BSMI (Taiwan)  CNS13438 ( ITE EMI )  CNS14336-1 ( ITE Safety ) CNS15663 (RoHS) 　 C-Tick (Australia)  AS/NZS  CISPR32:2015 　 GOST(Russia/CIS)  ROCT CISPR 24-2013 　  ROCT CISPR 22:2005"
+      ]
+     ]
+    ],
+    [
+     "Touch",
+     [
+      [
+       "Touch Technology",
+       "IR"
+      ]
+     ]
+    ],
+    [
+     "추가 기능",
+     [
+      [
+       "터치",
+       "있음"
+      ],
+      [
+       "마운트",
+       "있음 (Model Name : WMN-WM65R)"
+      ]
+     ]
+    ],
+    [
+     "상품 기본정보",
+     [
+      [
+       "제품명",
+       "Flip 전자칠판"
+      ],
+      [
+       "제조자/수입자",
+       "삼성전자㈜"
+      ],
+      [
+       "제조국가",
+       "베트남"
+      ],
+      [
+       "KC 인증 필 유무",
+       "XU100696-22093B"
+      ],
+      [
+       "동일모델의 출시년월",
+       "26년 3월"
+      ],
+      [
+       "A/S 책임자와 전화번호",
+       "삼성전자서비스센터 / 1588-3366"
+      ],
+      [
+       "품질보증기준",
+       "결함·하자 등에 따른 소비자피해에 대해서는 소비자분쟁해결기준(소비자기본법 제16조)에 따라 보상 가능"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "model": "LH75WMFWLGCXKR",
+   "inch": 75,
+   "cm": "189.3 cm",
+   "group": "B",
+   "url": "https://www.samsung.com/sec/business/smart-signage/flip-pro-wmfx/LH75WMFWLGCXKR/",
+   "gallery": [
+    [
+     "g75-1.webp",
+     "Flip Pro 전자칠판 75인치 정면",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/ec3ecbb6-32ff-4c50-af3c-a200d8917a90.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-2.webp",
+     "Flip Pro 전자칠판 75인치 정측면45도",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/8c1fa4bc-1bc0-4ac0-b5c2-cbaa75e58094.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-3.webp",
+     "Flip Pro 전자칠판 75인치 정측면 45도",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/7b33778e-f65a-40a3-a215-b83afde66e3b.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-4.webp",
+     "Flip Pro 전자칠판 75인치 완전 측면",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/259a1c5f-5fba-4a4b-a4d4-dadc96a2c83c.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-5.webp",
+     "Flip Pro 전자칠판 75인치 후면",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/29cd353c-4e97-4007-9c7a-7ef3cd18124b.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-6.webp",
+     "Flip Pro 전자칠판 75인치 후면 확대",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/1026cf0b-4458-4bd2-8d27-b60c373508ca.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-7.webp",
+     "Flip Pro 전자칠판 75인치 후면 포트부 확대",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/b2dd2a5e-ec12-410b-8d4c-fc26584ac909.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-8.webp",
+     "Flip Pro 전자칠판 75인치 OPD 모듈 설치",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/e6cd0a4a-c237-4d4b-97e7-09da66843dc2.png?$Q90_1920_1280_F_PNG$"
+    ]
+   ],
+   "specs": [
+    [
+     "디스플레이",
+     [
+      [
+       "대각선 사이즈 (cm)",
+       "189.3 cm"
+      ],
+      [
+       "패널 타입",
+       "VA"
+      ],
+      [
+       "해상도",
+       "3,840 x 2,160"
+      ],
+      [
+       "픽셀 피치",
+       "0.430 x 0.430 mm"
+      ],
+      [
+       "밝기 (Typ)",
+       "450 (w/o glass) nit"
+      ],
+      [
+       "명암비",
+       "4,000:1 (without Glass)"
+      ],
+      [
+       "시야각(수평/수직)",
+       "178/178"
+      ],
+      [
+       "응답속도 (ms)",
+       "8"
+      ],
+      [
+       "색재현성(Color Gamut)",
+       "72 (NTSC) %"
+      ],
+      [
+       "헤이즈(Haze)",
+       "2 (without glass) %"
+      ],
+      [
+       "수평 주파수",
+       "30 - 81 kHz"
+      ],
+      [
+       "최대 픽셀 주파수",
+       "148.5 MHz"
+      ],
+      [
+       "수직 주파수",
+       "48 - 75 Hz"
+      ],
+      [
+       "제품 사용 시간",
+       "12/7"
+      ]
+     ]
+    ],
+    [
+     "연결성",
+     [
+      [
+       "HDMI 입력",
+       "2"
+      ],
+      [
+       "HDMI 버전",
+       "2.0"
+      ],
+      [
+       "HDCP 버전",
+       "2.2"
+      ],
+      [
+       "USB",
+       "2 (Front 1, Rear 1)"
+      ],
+      [
+       "오디오출력",
+       "Stereo Mini Jack"
+      ],
+      [
+       "비디오출력",
+       "있음"
+      ],
+      [
+       "RS232 입력",
+       "있음"
+      ],
+      [
+       "RJ45 입력",
+       "있음"
+      ],
+      [
+       "WiFi",
+       "있음"
+      ],
+      [
+       "Bluetooth",
+       "있음"
+      ]
+     ]
+    ],
+    [
+     "전원",
+     [
+      [
+       "정격입력",
+       "AC 100-240 V 50/60 Hz"
+      ],
+      [
+       "소비전력 (On Mode)",
+       "385 W"
+      ]
+     ]
+    ],
+    [
+     "크기",
+     [
+      [
+       "제품(가로x높이x깊이)",
+       "1735.4 x 1038.5 x 83.7 mm"
+      ],
+      [
+       "포장(가로x높이x깊이)",
+       "1885 x 1171 x 210 mm"
+      ]
+     ]
+    ],
+    [
+     "무게",
+     [
+      [
+       "제품 무게",
+       "53.6 kg"
+      ],
+      [
+       "무게 (박스 포장)",
+       "64.5 kg"
+      ]
+     ]
+    ],
+    [
+     "기구사양",
+     [
+      [
+       "VESA 마운트",
+       "400 x 400 mm"
+      ],
+      [
+       "베젤 두께",
+       "23.5"
+      ],
+      [
+       "베젤 색상",
+       "Gray White"
+      ],
+      [
+       "프레임 재질",
+       "Non-Glossy (Plastic)"
+      ]
+     ]
+    ],
+    [
+     "동작조건",
+     [
+      [
+       "온도",
+       "0 - 40 ℃"
+      ],
+      [
+       "습도",
+       "10 - 80 (Non-Condensing) %"
+      ]
+     ]
+    ],
+    [
+     "SoC",
+     [
+      [
+       "운영체제 버전",
+       "Tizen 9.0"
+      ],
+      [
+       "플래시메모리 사이즈",
+       "64 GB"
+      ]
+     ]
+    ],
+    [
+     "인증정보",
+     [
+      [
+       "안전 규격",
+       "CB (Europe) : IEC60950-1/EN60950-1CCC (China) : GB4943.1-2011PSB (Singapore ) : PSB+IEC60950-1NOM (Mexico ) : NOM-001-SCFI-1993IRAM (Argentina ) : IRAM+IEC60950-1SASO (Saudi Arabia ) : SASO+IEC60950-1BIS(India) : IEC60950-1 / IS13252NOM(Mexico) : Tuner : NOM-001-SCFI-1993 Tunerless : NOM-019-SCFI-1998KC(Korea) : K 60950-1EAC(Russia) : EAC+IEC60950-1INMETRO(Brazil) : INMETRO+IEC60950-1BSMI(Taiwan) : BSMI+IEC60950-1RCM(Australia) : IEC60950-1/AS/NZS 60950-1UL(USA) : cUL60950"
+      ],
+      [
+       "EMC",
+       "Class A FCC (USA)  Part 15, Subpart B 　 KCC/EK (Korea)  Tuner : KN32 / KN35 　  Tunerless : KN32 / KN35 CE (Europe)  EN55032 : 2012 or 2015 　  EN55024:2010 or EN 55035:2017 VCCI (Japan)  VCCI CISPR32:2016 　 CCC(China)  GB/T9254-2008 　  GB17625.1-2012 BSMI (Taiwan)  CNS13438 ( ITE EMI )  CNS14336-1 ( ITE Safety ) CNS15663 (RoHS) 　 C-Tick (Australia)  AS/NZS  CISPR32:2015 　 GOST(Russia/CIS)  ROCT CISPR 24-2013 　  ROCT CISPR 22:2005"
+      ]
+     ]
+    ],
+    [
+     "Touch",
+     [
+      [
+       "Touch Technology",
+       "IR"
+      ]
+     ]
+    ],
+    [
+     "추가 기능",
+     [
+      [
+       "터치",
+       "있음"
+      ],
+      [
+       "마운트",
+       "있음"
+      ]
+     ]
+    ],
+    [
+     "상품 기본정보",
+     [
+      [
+       "제품명",
+       "Flip 전자칠판"
+      ],
+      [
+       "제조자/수입자",
+       "삼성전자㈜"
+      ],
+      [
+       "제조국가",
+       "베트남"
+      ],
+      [
+       "KC 인증 필 유무",
+       "XU100696-26145"
+      ],
+      [
+       "동일모델의 출시년월",
+       "26년 3월"
+      ],
+      [
+       "A/S 책임자와 전화번호",
+       "삼성전자서비스센터 / 1588-3366"
+      ],
+      [
+       "품질보증기준",
+       "결함·하자 등에 따른 소비자피해에 대해서는 소비자분쟁해결기준(소비자기본법 제16조)에 따라 보상 가능"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "model": "LH85WMFWLGCXKR",
+   "inch": 85,
+   "cm": "214.7 cm",
+   "group": "B",
+   "url": "https://www.samsung.com/sec/business/smart-signage/flip-pro-wmfx/LH85WMFWLGCXKR/",
+   "gallery": [
+    [
+     "g75-1.webp",
+     "Flip Pro 전자칠판 85인치 정면",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/ec3ecbb6-32ff-4c50-af3c-a200d8917a90.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-2.webp",
+     "Flip Pro 전자칠판 85인치 정측면 45도",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/8c1fa4bc-1bc0-4ac0-b5c2-cbaa75e58094.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-3.webp",
+     "Flip Pro 전자칠판 85인치 정측면 45도",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/7b33778e-f65a-40a3-a215-b83afde66e3b.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-4.webp",
+     "Flip Pro 전자칠판 85인치 완전측면",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/259a1c5f-5fba-4a4b-a4d4-dadc96a2c83c.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-6.webp",
+     "Flip Pro 전자칠판 85인치 후면확대",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/1026cf0b-4458-4bd2-8d27-b60c373508ca.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-7.webp",
+     "Flip Pro 전자칠판 85인치 포트부 확대",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/b2dd2a5e-ec12-410b-8d4c-fc26584ac909.png?$Q90_1920_1280_F_PNG$"
+    ],
+    [
+     "g75-8.webp",
+     "Flip Pro 전자칠판 85인치 OPS 모듈 설치",
+     1200,
+     800,
+     "https://images.samsung.com/kdp/goods/2026/03/17/e6cd0a4a-c237-4d4b-97e7-09da66843dc2.png?$Q90_1920_1280_F_PNG$"
+    ]
+   ],
+   "specs": [
+    [
+     "디스플레이",
+     [
+      [
+       "대각선 사이즈 (cm)",
+       "214.7 cm"
+      ],
+      [
+       "패널 타입",
+       "VA"
+      ],
+      [
+       "해상도",
+       "3,840 x 2,160"
+      ],
+      [
+       "픽셀 피치",
+       "0.487 x 0.487 mm"
+      ],
+      [
+       "밝기 (Typ)",
+       "450 (w/o glass) nit"
+      ],
+      [
+       "명암비",
+       "4,000:1 (without Glass)"
+      ],
+      [
+       "시야각(수평/수직)",
+       "178/178"
+      ],
+      [
+       "응답속도 (ms)",
+       "8"
+      ],
+      [
+       "색재현성(Color Gamut)",
+       "72 (NTSC) %"
+      ],
+      [
+       "헤이즈(Haze)",
+       "2 (without glass) %"
+      ],
+      [
+       "수평 주파수",
+       "30 - 81 kHz"
+      ],
+      [
+       "최대 픽셀 주파수",
+       "148.5 MHz"
+      ],
+      [
+       "수직 주파수",
+       "48 - 75 Hz"
+      ],
+      [
+       "제품 사용 시간",
+       "12/7"
+      ]
+     ]
+    ],
+    [
+     "연결성",
+     [
+      [
+       "HDMI 입력",
+       "2"
+      ],
+      [
+       "HDMI 버전",
+       "2.0"
+      ],
+      [
+       "HDCP 버전",
+       "2.2"
+      ],
+      [
+       "USB",
+       "2 (Front 1, Rear 1)"
+      ],
+      [
+       "오디오출력",
+       "Stereo Mini Jack"
+      ],
+      [
+       "비디오출력",
+       "있음"
+      ],
+      [
+       "RS232 입력",
+       "있음"
+      ],
+      [
+       "RJ45 입력",
+       "있음"
+      ],
+      [
+       "WiFi",
+       "있음"
+      ],
+      [
+       "Bluetooth",
+       "있음"
+      ]
+     ]
+    ],
+    [
+     "전원",
+     [
+      [
+       "정격입력",
+       "AC 100-240 V 50/60 Hz"
+      ],
+      [
+       "소비전력 (On Mode)",
+       "429 W"
+      ]
+     ]
+    ],
+    [
+     "크기",
+     [
+      [
+       "제품(가로x높이x깊이)",
+       "1957.1 x 1163.2 x 83.7 mm"
+      ],
+      [
+       "포장(가로x높이x깊이)",
+       "2130 x 1295 x 220 mm"
+      ]
+     ]
+    ],
+    [
+     "무게",
+     [
+      [
+       "제품 무게",
+       "66.9 kg"
+      ],
+      [
+       "무게 (박스 포장)",
+       "78.6 kg"
+      ]
+     ]
+    ],
+    [
+     "기구사양",
+     [
+      [
+       "VESA 마운트",
+       "600 x 400 mm"
+      ],
+      [
+       "베젤 두께",
+       "23.5"
+      ],
+      [
+       "베젤 색상",
+       "Gray White"
+      ],
+      [
+       "프레임 재질",
+       "Non-Glossy (Plastic)"
+      ]
+     ]
+    ],
+    [
+     "동작조건",
+     [
+      [
+       "온도",
+       "0 - 40 ℃"
+      ],
+      [
+       "습도",
+       "10 - 80 (Non-Condensing) %"
+      ]
+     ]
+    ],
+    [
+     "SoC",
+     [
+      [
+       "운영체제 버전",
+       "Tizen 9.0"
+      ],
+      [
+       "플래시메모리 사이즈",
+       "64 GB"
+      ]
+     ]
+    ],
+    [
+     "인증정보",
+     [
+      [
+       "안전 규격",
+       "CB (Europe) : IEC60950-1/EN60950-1CCC (China) : GB4943.1-2011PSB (Singapore ) : PSB+IEC60950-1NOM (Mexico ) : NOM-001-SCFI-1993IRAM (Argentina ) : IRAM+IEC60950-1SASO (Saudi Arabia ) : SASO+IEC60950-1BIS(India) : IEC60950-1 / IS13252NOM(Mexico) : Tuner : NOM-001-SCFI-1993 Tunerless : NOM-019-SCFI-1998KC(Korea) : K 60950-1EAC(Russia) : EAC+IEC60950-1INMETRO(Brazil) : INMETRO+IEC60950-1BSMI(Taiwan) : BSMI+IEC60950-1RCM(Australia) : IEC60950-1/AS/NZS 60950-1UL(USA) : cUL60950"
+      ],
+      [
+       "EMC",
+       "Class A FCC (USA)  Part 15, Subpart B 　 KCC/EK (Korea)  Tuner : KN32 / KN35 　  Tunerless : KN32 / KN35 CE (Europe)  EN55032 : 2012 or 2015 　  EN55024:2010 or EN 55035:2017 VCCI (Japan)  VCCI CISPR32:2016 　 CCC(China)  GB/T9254-2008 　  GB17625.1-2012 BSMI (Taiwan)  CNS13438 ( ITE EMI )  CNS14336-1 ( ITE Safety ) CNS15663 (RoHS) 　 C-Tick (Australia)  AS/NZS  CISPR32:2015 　 GOST(Russia/CIS)  ROCT CISPR 24-2013 　  ROCT CISPR 22:2005"
+      ]
+     ]
+    ],
+    [
+     "Touch",
+     [
+      [
+       "Touch Technology",
+       "IR"
+      ]
+     ]
+    ],
+    [
+     "추가 기능",
+     [
+      [
+       "터치",
+       "있음"
+      ],
+      [
+       "마운트",
+       "있음"
+      ]
+     ]
+    ],
+    [
+     "상품 기본정보",
+     [
+      [
+       "제품명",
+       "Flip 전자칠판"
+      ],
+      [
+       "제조자/수입자",
+       "삼성전자㈜"
+      ],
+      [
+       "제조국가",
+       "베트남"
+      ],
+      [
+       "KC 인증 필 유무",
+       "XU100696-26147"
+      ],
+      [
+       "동일모델의 출시년월",
+       "26년 3월"
+      ],
+      [
+       "A/S 책임자와 전화번호",
+       "삼성전자서비스센터 / 1588-3366"
+      ],
+      [
+       "품질보증기준",
+       "결함·하자 등에 따른 소비자피해에 대해서는 소비자분쟁해결기준(소비자기본법 제16조)에 따라 보상 가능"
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "features": [
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "한계 없는 협업을 위한 선택",
+    "above": "",
+    "title": "한계 없는 협업을 위한 선택",
+    "titleMo": "한계 없는 <br>협업을 위한 선택",
+    "below": "",
+    "desc": "",
+    "disc": "* 이해를 돕기 위해 연출된 이미지입니다.",
+    "alt": "회의가 진행중인 회의실에서 스탠드로 세로모드로 세워진 Flip Pro 전자칠판에 표시하며 프리젠테이션을 진행중인 여성의 모습입니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-01.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109721/4643fc88-7256-4a0b-be1f-a2e2257c6d44.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f55-01-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109721/e966fc16-cea1-48ba-bfd2-b9f05cbf7690.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "한계 없는 협업을 위한 선택",
+    "above": "",
+    "title": "한계 없는 협업을 위한 선택",
+    "titleMo": "한계 없는 <br>협업을 위한 선택",
+    "below": "",
+    "desc": "",
+    "disc": "* 이해를 돕기 위해 연출된 이미지입니다.",
+    "alt": "회의가 진행중인 대형회의실 정면 벽에  Flip Pro 전자칠판이 설치되어 있으며, 칠판화면에 표시하며 프리젠테이션 중인 남성이 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-01.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/e1d779f2-f138-4197-bab1-8adb52e3245c.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-01-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109720/554e72ec-db06-4fb7-b2e1-4d7dd6838631.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "주요 기능 개요",
+    "above": "",
+    "title": "주요 기능 개요",
+    "titleMo": "주요 기능 개요",
+    "below": "",
+    "desc": "",
+    "disc": "",
+    "alt": "총 4개의 주요 특장점을 이미지와 함께 보여주고 있습니다. 왼쪽 상단부터 시계 방향으로 펜이미지와 압력센서 단계 2048, 반응속도 26ms를 표기하고 있고 상단에는 자연스럽고 정교한 필기 경험 이라는 타이틀이 있습니다. 두번째는 전자칠판의 화면을 확대해 보여주며 향상된 화이트보드 기능 이라는 타이틀이 있습니다. 세번째는 벽면에 설치된 전자칠판 위로 녹스 로고가 있으며, 믿을 수 있는 삼성 Knox 보안 이라는 타이틀이 있습니다. 마지막 이미지는 Flip Pro 전자칠판 화면에 필기 중인 손의 모습과함께 사용이 편리한 Flip Home 이라는 타이틀이 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-02.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109721/44d4331a-c80e-4fac-9118-1380012dd00c.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f55-02-m.webp",
+     720,
+     820,
+     "https://images.samsung.com/kdp/cms_contents/109721/60a87b07-2edf-435a-8233-dd0a933832c1.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "주요 기능 개요",
+    "above": "",
+    "title": "주요 기능 개요",
+    "titleMo": "주요 기능 개요",
+    "below": "",
+    "desc": "",
+    "disc": "",
+    "alt": "총 4개의 주요 특장점을 이미지와 함께 보여주고 있습니다. 왼쪽 상단부터 시계 방향으로 펜이미지와 압력센서 단계 2048, 반응속도 26ms를 표기하고 있고 상단에는 자연스럽고 정교한 필기 경험 이라는 타이틀이 있습니다. 두번째는 전자칠판의 화면을 확대해 보여주며 향상된 화이트보드 기능 이라는 타이틀이 있습니다. 세번째는 벽면에 설치된 전자칠판 위로 녹스 로고가 있으며, 믿을 수 있는 삼성 Knox 보안 이라는 타이틀이 있습니다. 마지막 이미지는 Flip Pro 전자칠판 화면에 필기 중인 손의 모습과함께 사용이 편리한 Flip Home 이라는 타이틀이 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-02.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/f150275a-df7e-4458-b14d-ebee3388fd3a.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-02-m.webp",
+     720,
+     820,
+     "https://images.samsung.com/kdp/cms_contents/109720/f6f0501d-f85e-40ed-b729-5337a0d203ae.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "향상된 펜 성능과 속도",
+    "above": "",
+    "title": "향상된 펜 성능과 속도",
+    "titleMo": "향상된 펜 <br>성능과 속도",
+    "below": "자연스럽고 정교한 필기 경험",
+    "desc": "향상된 펜 성능으로, 떠오르는 아이디어를 더욱 풍부하고 빠르게 표현해 보세요. <br>Flip Pro는 26ms 반응 속도와 2,048 단계의 압력 센서로 실제 잉크에 가까운 부드러운 필기 경험을 제공합니다. <br>수정이 필요할 땐 손가락과 손바닥으로 바로 지울 수 있어 원활한 회의 흐름을 유지할 수 있습니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "왼쪽에는 Fip Pro 전자칠판 화면에 의산 디자인 스케치 중인 여성의 모습이 있으며, 오른쪽에는 펜촉 부분을 확대하여 반응속도 26ms, 압력 센서 단계 2048 수치를 표기해 보여주고 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-03.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109721/af852a3c-0a12-4d91-b0e8-5a368650ab84.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f55-03-m.webp",
+     720,
+     365,
+     "https://images.samsung.com/kdp/cms_contents/109721/4271e8bb-1ec2-4f69-8b71-7512fcb044ee.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "향상된 펜 성능과 속도",
+    "above": "",
+    "title": "향상된 펜 성능과 속도",
+    "titleMo": "향상된 펜 <br>성능과 속도",
+    "below": "자연스럽고 정교한 필기 경험",
+    "desc": "향상된 펜 성능으로, 떠오르는 아이디어를 더욱 풍부하고 빠르게 표현해 보세요. <br>Flip Pro는 26ms 반응 속도와 2,048 단계의 압력 센서로 실제 잉크에 가까운 부드러운 필기 경험을 제공합니다. <br>수정이 필요할 땐 손가락과 손바닥으로 바로 지울 수 있어 원활한 회의 흐름을 유지할 수 있습니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "왼쪽에는 Fip Pro 전자칠판 화면에 의산 디자인 스케치 중인 여성의 모습이 있으며, 오른쪽에는 펜촉 부분을 확대하여 반응속도 26ms, 압력 센서 단계 2048 수치를 표기해 보여주고 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-03.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/a3ebcc9c-a8da-4251-8d34-9ef928d8df7b.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-03-m.webp",
+     720,
+     365,
+     "https://images.samsung.com/kdp/cms_contents/109720/0249d51d-ddc1-4285-be9e-30354133557f.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "정확하고 빠른 아이디어 표현",
+    "above": "",
+    "title": "정확하고 빠른 아이디어 표현",
+    "titleMo": "정확하고 빠른 <br>아이디어 표현",
+    "below": "향상된 성능의 화이트보드",
+    "desc": "한층 더 향상된 성능의 화이트보드 앱으로 필요한 노트와 스케치 작업을 이어나가 보세요. <br>선명도와 디테일은 그대로, 콘텐츠 이동이나 크기 조정이 가능합니다. <br>또한 AI 필기 도구를 사용하면 손으로 쓴 텍스트를 검색할 수 있으며 거칠게 그린 도형도 매끄럽고 전문적인 그래픽 도형으로 바꿔줍니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "왼쪽에는 Flip Pro 전자칠판 이미지가 있고, 오른쪽으로는 화면 하단의 빠른 접근이 가능한 아이콘과 함께 즉각적인 접근성이라는 타이틀, 선명하게 확대되는 텍스트 이미지와 함께 명확하고 정확한 의사소통이라는 타이틀, 스케치된 도형을 정확하게 변형해주는 이미지와 함께 AI 글쓰기 도구 라는 타이틀이 3분할로 배치되어 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-04.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109721/495d15a8-d895-43e0-bf94-9a7c4023a183.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f55-04-m.webp",
+     720,
+     450,
+     "https://images.samsung.com/kdp/cms_contents/109721/717f594b-2c1a-4699-83fc-43740bd5a368.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "정확하고 빠른 아이디어 표현",
+    "above": "",
+    "title": "정확하고 빠른 아이디어 표현",
+    "titleMo": "정확하고 빠른 <br>아이디어 표현",
+    "below": "향상된 성능의 화이트보드",
+    "desc": "한층 더 향상된 성능의 화이트보드 앱으로 필요한 노트와 스케치 작업을 이어나가 보세요. <br>선명도와 디테일은 그대로, 콘텐츠 이동이나 크기 조정이 가능합니다. <br>또한 AI 필기 도구를 사용하면 손으로 쓴 텍스트를 검색할 수 있으며 거칠게 그린 도형도 매끄럽고 전문적인 그래픽 도형으로 바꿔줍니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "왼쪽에는 Flip Pro 전자칠판 이미지가 있고, 오른쪽으로는 화면 하단의 빠른 접근이 가능한 아이콘과 함께 즉각적인 접근성이라는 타이틀, 선명하게 확대되는 텍스트 이미지와 함께 명확하고 정확한 의사소통이라는 타이틀, 스케치된 도형을 정확하게 변형해주는 이미지와 함께 AI 글쓰기 도구 라는 타이틀이 3분할로 배치되어 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-04.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/c13a3461-d582-4f02-b5d4-cc7323c70f81.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-04-m.webp",
+     720,
+     450,
+     "https://images.samsung.com/kdp/cms_contents/109720/572965da-e7d6-4f6c-b0bf-c39766da8a06.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "자주 쓰는 기능을 한 곳에",
+    "above": "",
+    "title": "자주 쓰는 기능을 한 곳에",
+    "titleMo": "자주 쓰는 기능을 <br>한 곳에",
+    "below": "Flip Home",
+    "desc": "화이트보드, Note On, 워크스페이스, 화면 공유 등 자주 사용하는 앱을 Flip Home의 원하는 위치에 배치하고 빠르게 실행할 수 있습니다. <br>한 번만 툴바를 설정해두면 매 회의마다 자주 쓰는 앱을 즉시 실행할 수 있어 더욱 효율적이고 원활한 협업이 가능합니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "Flip Pro 전자칠판 화면 위로 자주쓰는 기능의 아이콘을 화면 하단 Flip Home에 펜으로 드래그하여 배치중인 손의 모습입니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-05.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109721/dd7387dc-f1b3-4f6d-9075-ade824e420d9.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f55-05-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109721/05ed8bac-1303-4f8b-9071-752ab135e946.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "자주 쓰는 기능을 한 곳에",
+    "above": "",
+    "title": "자주 쓰는 기능을 한 곳에",
+    "titleMo": "자주 쓰는 기능을 <br>한 곳에",
+    "below": "Flip Home",
+    "desc": "화이트보드, Note On, 워크스페이스, 화면 공유 등 자주 사용하는 앱을 Flip Home의 원하는 위치에 배치하고 빠르게 실행할 수 있습니다. <br>한 번만 툴바를 설정해두면 매 회의마다 자주 쓰는 앱을 즉시 실행할 수 있어 더욱 효율적이고 원활한 협업이 가능합니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "Flip Pro 전자칠판 화면 위로 자주쓰는 기능의 아이콘을 화면 하단 Flip Home에 펜으로 드래그하여 배치중인 손의 모습입니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-05.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/0763ef3e-ebe3-4f29-ae11-e92e9a7d0f80.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-05-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109720/b14b28dd-1bec-4153-b169-a5e40b1ab6be.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "더욱 안전한 업무 아이디어 보호",
+    "above": "",
+    "title": "더욱 안전한 업무 아이디어 보호",
+    "titleMo": "더욱 안전한 <br>업무 아이디어 보호",
+    "below": "삼성 Knox 보안",
+    "desc": "회의에서 나온 모든 아이디어를 더욱 안전하게 보호하세요. <br>삼성 Knox 기반 다중 보안 체계를 통해 외부의 무단 접근과 데이터 유출을 효과적으로 차단합니다. <br>회의 시작을 위한 부팅 과정부터 종료까지 중요한 업무 정보를 안전하게 지켜주고 네트워크가 연결된 환경에서도 더욱 안심할 수 있습니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "대형 회의실 정면 벽에 Flip Pro 전자칠판이 설치되어 있는 모습입니다. Flip Pro 화면 위로 Knox 로고가 마치 제품을 보호하고 있는 것처럼 연출되어 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-06.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109721/65ed59ce-813f-45f4-939d-e6a9097bdffa.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f55-06-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109721/e450bdaf-fce7-47b6-8c29-48923f27a162.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "더욱 안전한 업무 아이디어 보호",
+    "above": "",
+    "title": "더욱 안전한 업무 아이디어 보호",
+    "titleMo": "더욱 안전한 <br>업무 아이디어 보호",
+    "below": "삼성 Knox 보안",
+    "desc": "회의에서 나온 모든 아이디어를 더욱 안전하게 보호하세요. <br>삼성 Knox 기반 다중 보안 체계를 통해 외부의 무단 접근과 데이터 유출을 효과적으로 차단합니다. <br>회의 시작을 위한 부팅 과정부터 종료까지 중요한 업무 정보를 안전하게 지켜주고 네트워크가 연결된 환경에서도 더욱 안심할 수 있습니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "대형 회의실 정면 벽에 Flip Pro 전자칠판이 설치되어 있는 모습입니다. Flip Pro 화면 위로 Knox 로고가 마치 제품을 보호하고 있는 것처럼 연출되어 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-06.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/951fea3a-7307-4bda-a5f0-2ed640242487.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-06-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109720/7ac00b72-96ba-4fb4-ae37-54362c6ddde4.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "설명이 필요할 땐 바로 메모",
+    "above": "",
+    "title": "설명이 필요할 땐 바로 메모",
+    "titleMo": "설명이 필요할 땐 <br>바로 메모",
+    "below": "주석 기능",
+    "desc": "영상 시청이나 인터넷 탐색 중 추가적인 설명이 필요할 때 언제든지 화면 위에 바로 메모를 남겨보세요. <br>별도의 화면 캡처나 일시 정지 없이 즉시 주석을 추가할 수 있어 자연스럽고 효율적인 실시간 협업이 가능합니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.<br>* VXT는 별도 구매가 필요하며, 기능 지원 여부는 지역에 따라 달라질 수 있습니다.",
+    "alt": "회의가 진행중인 회의실에서 한 남성이 정면 벽에 설치된 Flip Pro 전자칠판의 화면에 의견을 바로바로 스케치하며 프리젠테이션 중인 모습입니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-07.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109721/15c53bf1-039c-4840-ba40-06c77ee17413.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f55-07-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109721/3879a27e-a6d2-4257-8a86-dc030ac0692f.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "설명이 필요할 땐 바로 메모",
+    "above": "",
+    "title": "설명이 필요할 땐 바로 메모",
+    "titleMo": "설명이 필요할 땐 <br>바로 메모",
+    "below": "주석 기능",
+    "desc": "영상 시청이나 인터넷 탐색 중 추가적인 설명이 필요할 때 언제든지 화면 위에 바로 메모를 남겨보세요. <br>별도의 화면 캡처나 일시 정지 없이 즉시 주석을 추가할 수 있어 자연스럽고 효율적인 실시간 협업이 가능합니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.<br>* VXT는 별도 구매가 필요하며, 기능 지원 여부는 지역에 따라 달라질 수 있습니다.",
+    "alt": "회의가 진행중인 회의실에서 한 남성이 정면 벽에 설치된 Flip Pro 전자칠판의 화면에 의견을 바로바로 스케치하며 프리젠테이션 중인 모습입니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-07.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/53d73a8b-47e7-4056-b2ed-0f4e41d5c904.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-07-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109720/7ef246fd-2a5b-44fc-bf5f-2037c5861f71.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "회의 효율을 높이는 동시 화면",
+    "above": "",
+    "title": "회의 효율을 높이는 동시 화면",
+    "titleMo": "회의 효율을 <br>높이는 동시 화면",
+    "below": "쉬운 멀티태스킹",
+    "desc": "멀티 윈도우 모드를 통해 하나의 화면의 여러 창을 동시에 표시하고 회의 효율을 높여보세요. <br>문서 검토, 웹 탐색, 동시 메모 작성까지 별도의 화면 전환 없이 매끄럽게 한 번에 진행할 수 있습니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "Fip Pro 전자칠판 화면 하나에 Zoom 회의 화면, 폴더 검색 화면, 이미지 작업 화면이 동시에 디스플레이 되어 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-08.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109721/3c9f1b89-e33c-421c-8b4b-2ff8f42bd028.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f55-08-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109721/1700f8cf-4f86-421a-8812-4660d6a75c99.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "회의 효율을 높이는 동시 화면",
+    "above": "",
+    "title": "회의 효율을 높이는 동시 화면",
+    "titleMo": "회의 효율을 <br>높이는 동시 화면",
+    "below": "쉬운 멀티태스킹",
+    "desc": "멀티 윈도우 모드를 통해 하나의 화면의 여러 창을 동시에 표시하고 회의 효율을 높여보세요. <br>문서 검토, 웹 탐색, 동시 메모 작성까지 별도의 화면 전환 없이 매끄럽게 한 번에 진행할 수 있습니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "Fip Pro 전자칠판 화면 하나에 Zoom 회의 화면, 폴더 검색 화면, 이미지 작업 화면이 동시에 디스플레이 되어 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-08.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/2300b89a-da70-44a7-beef-44ad2318f8cb.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-08-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109720/7fc8ad88-3bfa-4fdb-9b0d-33e2f7fc4e81.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "무선 화면 공유로 더 빠른 협업",
+    "above": "",
+    "title": "무선 화면 공유로 더 빠른 협업",
+    "titleMo": "무선 화면 공유로 <br>더 빠른 협업",
+    "below": "스마트뷰+",
+    "desc": "최대 9대 기기까지 무선 화면 공유를 지원하는 스마트뷰+로 유연한 협업 환경을 완성할 수 있습니다. <br>케이블 연결 없이 클릭 한 번으로 화면을 손쉽게 전환하며 회의를 진행할 수 있습니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.<br>* Windows, Android, iOS를 지원합니다.<br>* 속도 및 안정성은 네트워크 환경, 설정, 연결된 기기 수 등 다양한 요인에 따라 달라질 수 있습니다",
+    "alt": "중앙에 Flip Pro 전자칠판이 있고 왼쪽에는 태블릿과 노트북, 오른쪽에는 스마트폰과 다른 태블릿 기기가 연결되어 있는 듯한 모습입니다. 전자칠판 화면에는 각 디바이스에 송출중인 화면이 총 4분할로 노출되고 있습니다. 제품 상단에는 2Screen, 4Screen, 6Screen, 9Screen 으로 분할가능한 화면의 유형을 아이콘으로 배치하여 보여줍니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-09.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109721/113a62fe-2eed-42ba-b383-c5ada601e297.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f55-09-m.webp",
+     720,
+     680,
+     "https://images.samsung.com/kdp/cms_contents/109721/6d99749d-8f4e-4549-aca9-052257a36d7f.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "무선 화면 공유로 더 빠른 협업",
+    "above": "",
+    "title": "무선 화면 공유로 더 빠른 협업",
+    "titleMo": "무선 화면 공유로 <br>더 빠른 협업",
+    "below": "스마트뷰+",
+    "desc": "최대 9대 기기까지 무선 화면 공유를 지원하는 스마트뷰+로 유연한 협업 환경을 완성할 수 있습니다. <br>케이블 연결 없이 클릭 한 번으로 화면을 손쉽게 전환하며 회의를 진행할 수 있습니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.<br>* Windows, Android, iOS를 지원합니다.<br>* 속도 및 안정성은 네트워크 환경, 설정, 연결된 기기 수 등 다양한 요인에 따라 달라질 수 있습니다",
+    "alt": "중앙에 Flip Pro 전자칠판이 있고 왼쪽에는 태블릿과 노트북, 오른쪽에는 스마트폰과 다른 태블릿 기기가 연결되어 있는 듯한 모습입니다. 전자칠판 화면에는 각 디바이스에 송출중인 화면이 총 4분할로 노출되고 있습니다. 제품 상단에는 2Screen, 4Screen, 6Screen, 9Screen 으로 분할가능한 화면의 유형을 아이콘으로 배치하여 보여줍니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-09.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/a79542a5-ef8a-4133-a36a-e0063446a50e.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-09-m.webp",
+     720,
+     680,
+     "https://images.samsung.com/kdp/cms_contents/109720/0020f1bf-0a5d-4e81-abc8-6cf1d382361a.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "split",
+   "A": {
+    "name": "케이블 없이 간편한  Apple 기기 연결",
+    "above": "",
+    "title": "케이블 없이 간편한 <br>Apple 기기 연결",
+    "titleMo": "케이블 없이 간편한 <br>Apple 기기 연결",
+    "below": "에어플레이 2",
+    "desc": "삼성 Flip Pro는 기본 탑재된 에어플레이 2를 통해 <br>iPhone, iPad, Mac의 콘텐츠를 몇 초 만에 공유할 수 있습니다. <br>별도의 어댑터나 복잡한 설정 없이 연결하고, <br>간단한 아이디어 스케치부터 고해상도 프레젠테이션까지 <br>자유롭게 공유하세요.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "회의실 벽면에 설치된 Flip Pro 전자칠판 화면으로 정면에 손으로 들고있는 스마트폰의 화면이 송출되어 보여지는 모습입니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-10.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109721/4430b71f-a3d8-4f7d-a19a-e579b3939406.jpg?$FB_TYPE_B_JPG$"
+    ],
+    "mo": [
+     "f55-10-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109721/e276090f-c93a-4eb0-9b11-e1bebe6423d8.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "케이블 없이 간편한  Apple 기기 연결",
+    "above": "",
+    "title": "케이블 없이 간편한 <br>Apple 기기 연결",
+    "titleMo": "케이블 없이 간편한 <br>Apple 기기 연결",
+    "below": "에어플레이 2",
+    "desc": "삼성 Flip Pro는 기본 탑재된 에어플레이 2를 통해 <br>iPhone, iPad, Mac의 콘텐츠를 몇 초 만에 공유할 수 있습니다. <br>별도의 어댑터나 복잡한 설정 없이 연결하고, <br>간단한 아이디어 스케치부터 고해상도 프레젠테이션까지 <br>자유롭게 공유하세요.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "회의실 벽면에 설치된 Flip Pro 전자칠판 화면으로 정면에 손으로 들고있는 스마트폰의 화면이 송출되어 보여지는 모습입니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-10.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109720/563b6424-be68-4622-9a8a-aaf8521a2c41.jpg?$FB_TYPE_B_JPG$"
+    ],
+    "mo": [
+     "f75-10-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109720/6d07c499-2dba-4670-abd2-4ff69ad62233.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "어디서든 뛰어난 생산성",
+    "above": "",
+    "title": "어디서든 뛰어난 생산성",
+    "titleMo": "어디서든 <br>뛰어난 생산성",
+    "below": "워크스페이스",
+    "desc": "사무실 외부에서도 끊김 없이 업무 흐름을 유지하고 원활한 협업과 지속적인 생산성을 확보하세요. <br>Knox로 보안이 강화된 워크스페이스로 원격 PC 및 네트워크 드라이브 원격 접속이 가능하며 <br>Office 365와 같은 클라우드 기반 응용 프로그램도 쉽게 실행할 수 있습니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.<br>* 사용 가능한 앱은 지역에 따라 다를 수 있으며 서비스 가입이 필요합니다.<br>* Windows에서 더 안정적인 원격 PC 환경을 위해 Windows 11 Pro 이상 버전을 사용하는 것을 권장합니다.",
+    "alt": "왼쪽에는 Fip Pro 전자칠판 이미지가 있고, 오른쪽으로 상단부터 전자칠판과 연동 가능한 Windows PC, MAC, Microsoft 365, Remote PC, Network Drive 가 아이콘과 함께 연결되어 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-11.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109721/44ec394b-3069-475c-92f3-db2760038e4b.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f55-11-m.webp",
+     720,
+     680,
+     "https://images.samsung.com/kdp/cms_contents/109721/cedfc5d8-c10a-4b0e-a92e-12a0ce5e26bf.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "어디서든 뛰어난 생산성",
+    "above": "",
+    "title": "어디서든 뛰어난 생산성",
+    "titleMo": "어디서든 <br>뛰어난 생산성",
+    "below": "워크스페이스",
+    "desc": "사무실 외부에서도 끊김 없이 업무 흐름을 유지하고 원활한 협업과 지속적인 생산성을 확보하세요. <br>Knox로 보안이 강화된 워크스페이스로 원격 PC 및 네트워크 드라이브 원격 접속이 가능하며 <br>Office 365와 같은 클라우드 기반 응용 프로그램도 쉽게 실행할 수 있습니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.<br>* 사용 가능한 앱은 지역에 따라 다를 수 있으며 서비스 가입이 필요합니다.<br>* Windows에서 더 안정적인 원격 PC 환경을 위해 Windows 11 Pro 이상 버전을 사용하는 것을 권장합니다.",
+    "alt": "왼쪽에는 Fip Pro 전자칠판 이미지가 있고, 오른쪽으로 상단부터 전자칠판과 연동 가능한 Windows PC, MAC, Microsoft 365, Remote PC, Network Drive 가 아이콘과 함께 연결되어 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-11.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/f4dd054f-abad-4280-b31e-cb9420fb9738.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-11-m.webp",
+     720,
+     680,
+     "https://images.samsung.com/kdp/cms_contents/109720/d43008b4-0eae-42c2-a952-ebaae759e66f.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "밝은 조명 아래에서도 선명한 화면",
+    "above": "",
+    "title": "밝은 조명 아래에서도 선명한 화면",
+    "titleMo": "밝은 조명 <br>아래에서도 <br>선명한 화면",
+    "below": "눈부심 방지",
+    "desc": "조명이 밝은 회의실이나 햇빛이 들어오는 창문 근처에서도 생생한 화면으로 회의 집중력을 유지하세요. <br>Flip Pro는 450nits 밝기와 눈부심 방지 코팅으로 반사를 최소화하여 방해 없는 협업이 가능합니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "우드톤의 대형 회의실 정면 벽에 설치된 Fip Pro 전자칠판의 모습입니다. 화면의 왼쪽은 눈부심 방지 처리가 되지 않은 화면으로 화면위로 창밖 풍경이 비쳐보이는 모습이며, 오른쪽은 눈부심 방지 처리가 된 화면으로 아무것도 비치지 않아 내용이 선명하게 보이는 모습입니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f55-12.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109721/3b299fa9-8acb-4793-8f56-bb5112f7a866.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f55-12-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109721/64edb8b1-f5df-4fba-8014-495e37904735.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   },
+   "B": {
+    "name": "밝은 조명 아래에서도 선명한 화면",
+    "above": "",
+    "title": "밝은 조명 아래에서도 선명한 화면",
+    "titleMo": "밝은 조명 <br>아래에서도 <br>선명한 화면",
+    "below": "눈부심 방지",
+    "desc": "조명이 밝은 회의실이나 햇빛이 들어오는 창문 근처에서도 생생한 화면으로 회의 집중력을 유지하세요. <br>Flip Pro는 450nits 밝기와 눈부심 방지 코팅으로 반사를 최소화하여 방해 없는 협업이 가능합니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.",
+    "alt": "우드톤의 대형 회의실 정면 벽에 설치된 Fip Pro 전자칠판의 모습입니다. 화면의 왼쪽은 눈부심 방지 처리가 되지 않은 화면으로 화면위로 창밖 풍경이 비쳐보이는 모습이며, 오른쪽은 눈부심 방지 처리가 된 화면으로 아무것도 비치지 않아 내용이 선명하게 보이는 모습입니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-12.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/135850e1-e364-4dec-805f-8f188e48cdec.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-12-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109720/4f2816db-6459-4e1b-8ba7-c40ab04586d9.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "fb",
+   "layout": "stack",
+   "A": {
+    "name": "하나의 디스플레이, 두 가지 활용 방식",
+    "above": "",
+    "title": "하나의 디스플레이, 두 가지 활용 방식",
+    "titleMo": "하나의 <br>디스플레이, <br>두 가지 <br>활용 방식",
+    "below": "회전형 디자인",
+    "desc": "아이디어의 형태에 맞춰 화면의 형태도 자유롭게 전환하세요. <br>Flip Pro의 회전형 디자인은 필기 및 마인드맵 구상이 필요할 때는 세로 모드를, 프레젠테이션과 그룹 토론이 필요할 때는 가로모드로 간편하게 전환할 수 있어 <br>협업의 모든 단계에서 유연하게 활용할 수 있습니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.<br>* LH55WMFWBGCXKR, LH65WMFWBGCXKR 모델에 한해 적용됩니다.",
+    "alt": "",
+    "video": "//images.samsung.com/kdp/cms_contents/109721/b693dc58-47e6-490b-b7e5-8fb85130cfe8.mp4",
+    "videoAlt": "스탠드에 설치된 Fip Pro 전자칠판이 가로형에서 회전하여 세로형이 변경되는 모습입니다.",
+    "video_file": "rotate.mp4",
+    "video_src": "https://images.samsung.com/kdp/cms_contents/109721/b693dc58-47e6-490b-b7e5-8fb85130cfe8.mp4",
+    "pc": [
+     "f55-13.webp",
+     1440,
+     660,
+     "https://images.samsung.com/kdp/cms_contents/109721/b693dc58-47e6-490b-b7e5-8fb85130cfe8.mp4 (첫 프레임)"
+    ],
+    "mo": [
+     "f55-13-m.webp",
+     720,
+     330,
+     "https://images.samsung.com/kdp/cms_contents/109721/b693dc58-47e6-490b-b7e5-8fb85130cfe8.mp4 (첫 프레임)"
+    ]
+   },
+   "B": {
+    "name": "더욱 또렷하고 세련된 감각",
+    "above": "",
+    "title": "더욱 또렷하고 세련된 감각",
+    "titleMo": "더욱 또렷하고 <br>세련된 감각",
+    "below": "슬림 디자인",
+    "desc": "43.5mm의 슬림한 두께로 프로들을 위한 공간 디자인 기준을 새롭게 정의합니다. <br>군더더기 없이 공간의 부피감을 줄인 미니멀 디자인이 어떠한 업무 환경에서도 자연스럽게 어우러지며 세련된 분위기는 한층 더 높여줍니다.",
+    "disc": "* 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다.<br>* LH75WMFWLGCXKR, LH85WMFWLGCXKR 모델에 한해 적용됩니다.",
+    "alt": "고급스러운 회의실 측면 벽에 설치된 Fip Pro 전자칠판의 모습입니다. 화면 두꼐가 43.5mm 인 것을 표기해 보여주고 있습니다.",
+    "video": "",
+    "videoAlt": "",
+    "pc": [
+     "f75-13.webp",
+     1440,
+     640,
+     "https://images.samsung.com/kdp/cms_contents/109720/d6419bca-11ae-4ad5-beb6-a796ec0d5394.jpg?$FB_TYPE_A_JPG$"
+    ],
+    "mo": [
+     "f75-13-m.webp",
+     720,
+     500,
+     "https://images.samsung.com/kdp/cms_contents/109720/c5c809ac-2a59-4767-9e2c-9ae094822296.jpg?$FB_TYPE_A_MO_JPG$"
+    ]
+   }
+  },
+  {
+   "kind": "carousel",
+   "head": "연결성",
+   "slides": [
+    {
+     "title": "다양한 기기를 하나로 연결",
+     "sub": "USB-C 허브",
+     "desc": "회의 환경을 더욱 간편하게 조성하고 아이디어에 집중해보세요. <br>USB-C 허브 하나에 연결하면 카메라나 문서 리더기 등 외부기기를 Flip Pro와 연결된 PC와 공유할 수 있어 <br>복잡한 케이블 교체나 설정 없이 즉각적인 협업이 가능합니다.",
+     "disc": "",
+     "alt": "Fip Pro 전자칠판 하단의 포트부분을 확대하여 보여줍니다. 기존 일반 전자칠판은 노트북과 연결 시  HDMI, USB, POWER, 디바이스 연결 usb 총 4개의 연결이 필요했음을 표시하고 있으며, WMFX 전자칠판의 경우 USB C Type 하나로 노트북과 연결이 가능함을 표현하고 있습니다.",
+     "groups": [
+      "A",
+      "B"
+     ],
+     "B": {
+      "pc": [
+       "f75-14.webp",
+       900,
+       675,
+       "https://images.samsung.com/kdp/cms_contents/109720/69787039-7493-4a49-88cd-87aee0eddc41.jpg?$ORIGIN_PNG$"
+      ],
+      "mo": [
+       "f75-14-m.webp",
+       550,
+       550,
+       "https://images.samsung.com/kdp/cms_contents/109720/b6379493-d0f1-40c7-9f57-c4b1d3a60764.jpg?$ORIGIN_PNG$"
+      ]
+     },
+     "A": {
+      "pc": [
+       "f55-14.webp",
+       900,
+       675,
+       "https://images.samsung.com/kdp/cms_contents/109721/35c0b249-8860-4026-8910-575e04ba5c54.jpg?$ORIGIN_PNG$"
+      ],
+      "mo": [
+       "f55-14-m.webp",
+       550,
+       550,
+       "https://images.samsung.com/kdp/cms_contents/109721/7b1847f8-db2c-400f-8fdd-95151085932b.jpg?$ORIGIN_PNG$"
+      ]
+     }
+    },
+    {
+     "title": "더욱 크고 선명한 화면 공유",
+     "sub": "HDMI 출력",
+     "desc": "Flip Pro에서 작업 중인 화면을 더욱 큰 디스플레이나 프로젝터에 간편하게 미러링하세요. <br>넓은 회의 공간이나 온라인 및 오프라인 회의가 동시에 이루어질 때도 모든 참석자가 <br>동일한 화면을 확인할 수 있어 집중력과 참여도를 높일 수 있습니다.",
+     "disc": "* 이해를 돕기 위해 연출된 이미지입니다.",
+     "alt": "강연장에서 장연중인 남성의 왼쪽으로 Fip Pro 전자칠판이 있고 전자칠판의 화면이 남성의 뒤에 있는 대형 스크린에 동시 송출되는 모습입니다. 전자칠판 HDMI 포트로 동시 화면 연결이 가능한 것을 나타내고 있습니다.",
+     "groups": [
+      "A",
+      "B"
+     ],
+     "B": {
+      "pc": [
+       "f75-15.webp",
+       900,
+       675,
+       "https://images.samsung.com/kdp/cms_contents/109720/a993d9ad-48aa-4c6c-9078-78c5b57c5196.jpg?$ORIGIN_PNG$"
+      ],
+      "mo": [
+       "f75-15-m.webp",
+       550,
+       550,
+       "https://images.samsung.com/kdp/cms_contents/109720/6bd3f68d-1431-49c6-8a2f-f8f801396d34.jpg?$ORIGIN_PNG$"
+      ]
+     },
+     "A": {
+      "pc": [
+       "f55-15.webp",
+       900,
+       675,
+       "https://images.samsung.com/kdp/cms_contents/109721/8b60eca2-7a2f-4504-b188-a333f67539a9.jpg?$ORIGIN_PNG$"
+      ],
+      "mo": [
+       "f55-15-m.webp",
+       550,
+       550,
+       "https://images.samsung.com/kdp/cms_contents/109721/f5c8ddf9-5540-4b34-85d0-b726c588c53d.jpg?$ORIGIN_PNG$"
+      ]
+     }
+    },
+    {
+     "title": "익숙한 PC 환경 그대로",
+     "sub": "OPS (Open Pluggable Specification)",
+     "desc": "별도의 PC 연결 없이 내장된 OPS 슬롯에 모듈을 연결하면 Windows 기반 환경을 바로 사용할 수 있습니다. <br>사용이 익숙한 비즈니스 애플리케이션과 파일 접근 방식으로 개인 업무 및 <br>그룹 협업의 전환이 더욱 자연스럽게 이루어집니다.",
+     "disc": "* LH75WMFWLGCXKR, LH85WMFWLGCXKR 모델에 한해 적용됩니다.<br>* OPS 모듈은 별도 구매가 필요합니다.",
+     "alt": "전자칠판 후면의 OPS 슬롯을 확대하여 보여주는 이미지입니다.",
+     "groups": [
+      "B"
+     ],
+     "B": {
+      "pc": [
+       "f75-16.webp",
+       900,
+       675,
+       "https://images.samsung.com/kdp/cms_contents/109720/832db911-3360-4687-84f1-152eadbae1f2.jpg?$ORIGIN_PNG$"
+      ],
+      "mo": [
+       "f75-16-m.webp",
+       550,
+       550,
+       "https://images.samsung.com/kdp/cms_contents/109720/d51c281f-0fb6-4f45-9e55-ca0c4b548b27.jpg?$ORIGIN_PNG$"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "kind": "carousel",
+   "head": "관리 솔루션",
+   "slides": [
+    {
+     "title": "디스플레이 관리의 새로운 방식",
+     "sub": "Samsung VXT",
+     "desc": "콘텐츠 관리와 원격 디바이스 관리를 클라우드 기반 Samsung VXT로 한번에 해결하세요. <br>원격 하드웨어 설정 및 문제 진단이 가능하고 별도의 사전 교육 없이도 <br>손쉬운 콘텐츠 제작과 배포가 가능해 운영 효율을 높여줍니다.",
+     "disc": "* VXT는 별도 판매되며, 기능 지원 여부는 지역에 따라 달라질 수 있습니다.<br>* 실제 UI는 달라질 수 있으며, 사전 예고 없이 변경될 수 있습니다.",
+     "alt": "상단에는 VXT 메인 화면이 있고 아래로 다양한 회의화면이 연결되어 있습니다.",
+     "groups": [
+      "A",
+      "B"
+     ],
+     "B": {
+      "pc": [
+       "f55-16.webp",
+       900,
+       675,
+       "https://images.samsung.com/kdp/cms_contents/109721/c999cdd8-21d9-43a9-b05b-5af77d335a5e.jpg?$ORIGIN_PNG$"
+      ],
+      "mo": [
+       "f55-16-m.webp",
+       550,
+       550,
+       "https://images.samsung.com/kdp/cms_contents/109721/29398776-5005-4939-802c-5e656b61d437.jpg?$ORIGIN_PNG$"
+      ]
+     },
+     "A": {
+      "pc": [
+       "f55-16.webp",
+       900,
+       675,
+       "https://images.samsung.com/kdp/cms_contents/109721/c999cdd8-21d9-43a9-b05b-5af77d335a5e.jpg?$ORIGIN_PNG$"
+      ],
+      "mo": [
+       "f55-16-m.webp",
+       550,
+       550,
+       "https://images.samsung.com/kdp/cms_contents/109721/29398776-5005-4939-802c-5e656b61d437.jpg?$ORIGIN_PNG$"
+      ]
+     }
+    },
+    {
+     "title": "스마트한 제어로 비즈니스 역량 강화",
+     "sub": "SmartThings Pro",
+     "desc": "삼성 Flip Pro에 IoT 연결성을 더해 다양한 비즈니스 환경에 필요한 기기와 매끄럽게 연동할 수 있습니다. <br>조명부터 빌딩 시스템까지 SmartThings Pro로 모두 제어하고 모니터링 및 자동화도 가능해 <br>사이니지 하나로 모든 IoT 생태계를 연결할 수 있습니다.",
+     "disc": "* SmartThings Pro는 별도 판매되며, 기능 지원 여부는 지역에 따라 달라질 수 있습니다.<br>* 실제 UI는 달라질 수 있으며, 사전 예고 없이 변경될 수 있습니다.",
+     "alt": "스마트폰 화면으로 전자칠판을 제어하는 모습입니다.",
+     "groups": [
+      "A",
+      "B"
+     ],
+     "B": {
+      "pc": [
+       "f75-18.webp",
+       900,
+       675,
+       "https://images.samsung.com/kdp/cms_contents/109720/3890da77-6a3b-438f-9f10-e64df45b82c9.jpg?$ORIGIN_PNG$"
+      ],
+      "mo": [
+       "f75-18-m.webp",
+       550,
+       550,
+       "https://images.samsung.com/kdp/cms_contents/109720/dc42f277-82b1-4517-a152-5b2305268485.jpg?$ORIGIN_PNG$"
+      ]
+     },
+     "A": {
+      "pc": [
+       "f55-17.webp",
+       900,
+       675,
+       "https://images.samsung.com/kdp/cms_contents/109721/4e371470-023f-4c2d-a9ce-284deccdcf06.jpg?$ORIGIN_PNG$"
+      ],
+      "mo": [
+       "f55-17-m.webp",
+       550,
+       550,
+       "https://images.samsung.com/kdp/cms_contents/109721/7b83e149-a7cd-45e3-8607-8ddbf4934c74.jpg?$ORIGIN_PNG$"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

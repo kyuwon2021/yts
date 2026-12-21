@@ -276,66 +276,36 @@ CATS = {
             ("서비스 지역은 어디까지인가요?", COMMON_AREA, ""),
         ],
     },
-    # Flip Pro 전자칠판: 문구·수치·이미지는 삼성전자 공식 제품 페이지에 적힌 사실만 사용 (가격 없음)
+    # Flip Pro 전자칠판: 전용 상세 페이지(build_flip_pro). 기능 문구·사양·이미지는 scripts/flip-pro-data.json
+    # (삼성전자 공식 제품 페이지 4개 모델에서 수집한 원문). 가격·지역 한정 표현 없음.
     "flip-pro": {
-        "title": "삼성 Flip Pro 전자칠판(WMFX) 도입 상담 | 유승토탈솔루션",
-        "h1": "삼성 Flip Pro 전자칠판",
-        "eyebrow": "SAMSUNG FLIP PRO · WMFX",
+        "title": "삼성 Flip Pro 전자칠판(WMFX) 55·65·75·85형 전 모델 사양 | 유승토탈솔루션",
+        "h1": "Flip Pro 전자칠판",
         "service": "삼성 Flip Pro 전자칠판 도입 상담·설치",
         "serviceType": "회의실·교육 공간용 삼성 전자칠판 공급·설치",
-        "desc": "삼성 Flip Pro 전자칠판(WMFX). 138.7~214.7cm 4가지 크기, 26ms 펜 반응, 최대 9대 무선 화면 공유, 삼성 녹스 보안. 구미·경북 도입 상담은 (주)유승토탈솔루션 054-472-6678.",
-        "lead": [
-            "한계 없는 협업을 위한 선택, 삼성 Flip Pro 전자칠판을 안내합니다.",
-            "판서, 화면 공유, 원격 PC 접속을 한 화면에서 쓰는 회의실·교육 공간용 디스플레이입니다.",
-            "경북 구미시를 중심으로 경상북도 기업·기관·학교에 도입 상담을 진행합니다.",
-        ],
-        "image": "assets/hero/flip-pro.webp",
-        "cover": ("assets/hero/flip-pro-front.webp", "삼성 Flip Pro 전자칠판 정면 제품 이미지"),
-        "products_title": "주요 기능",
-        "products_intro": "아래 내용은 삼성전자 공식 제품 페이지(LH75WMFWLGCXKR)에 소개된 기능입니다. 크기와 구성은 설치 공간에 맞춰 상담 후 정합니다.",
-        "products": [
-            ("4가지 크기", "138.7cm, 163.9cm, 189.3cm, 214.7cm 중에서 고를 수 있습니다."),
-            ("빠른 펜 반응", "26ms 펜 반응 속도와 2,048단계 압력 감지. 손가락이나 손바닥으로 바로 지울 수 있습니다."),
-            ("화이트보드 앱·AI 필기 도구", "콘텐츠를 옮기거나 크기를 바꿀 수 있고, 손글씨를 검색 가능한 글자로, 대충 그린 도형을 반듯한 도형으로 바꿉니다."),
-            ("영상·웹 위에 바로 판서", "캡처하거나 멈추지 않고 영상이나 웹 화면 위에 바로 메모합니다. 멀티 윈도우 모드를 지원합니다."),
-            ("무선 화면 공유", "스마트뷰+로 최대 9대 기기 화면을 무선으로 공유합니다(Windows·Android·iOS, 속도는 네트워크 환경에 따라 다름). AirPlay 2도 기본 지원합니다."),
-            ("Flip 홈·워크스페이스", "화이트보드·노트 온·워크스페이스·화면 공유 앱을 홈에 모아 씁니다. 워크스페이스로 원격 PC·네트워크 드라이브·Office 365에 접속합니다(지역별 지원, 구독 필요)."),
-            ("삼성 녹스 보안", "부팅부터 종료까지 여러 단계로 기기를 보호합니다."),
-            ("눈부심 방지·슬림 디자인", "450nit 밝기와 눈부심 방지 코팅. LH75WMFWLGCXKR·LH85WMFWLGCXKR 모델은 두께 43.5mm입니다."),
-            ("연결 단자", "USB-C 허브로 카메라·실물화상기를 연결 PC와 함께 쓰고, HDMI 출력으로 더 큰 화면이나 프로젝터에 미러링합니다. 75·85 모델은 OPS 슬롯 지원(OPS 모듈 별도)."),
-            ("운영 관리 솔루션", "삼성 VXT로 콘텐츠와 기기를 원격 관리하고, SmartThings Pro로 IoT 기기를 제어합니다(각각 별도 구매)."),
-        ],
-        "gallery": [
-            ("assets/hero/flip-pro-pen.webp", "Flip Pro 화면에 펜으로 판서하는 모습"),
-            ("assets/hero/flip-pro-share.webp", "여러 기기 화면을 Flip Pro로 무선 공유하는 모습"),
-            ("assets/hero/flip-pro-glare.webp", "밝은 회의실에서 눈부심 방지 화면을 보는 모습"),
-        ],
-        "spec_title": "주요 사양 (LH75WMFWLGCXKR 기준)",
-        "spec": [
-            ("해상도", "3,840 x 2,160"), ("밝기(Typ)", "450nit (유리 미포함)"), ("명암비", "4,000:1 (유리 미포함)"),
-            ("응답 속도", "8ms"), ("HDMI 입력", "2개 (HDMI 2.0)"), ("USB", "2개 (전면 1, 후면 1)"), ("터치", "지원"),
-            ("운영체제", "Tizen 9.0"), ("플래시 메모리", "64GB"), ("정격 입력", "AC 100~240V 50/60Hz"),
-            ("소비전력(On Mode)", "385W"), ("제품 크기", "1735.4 x 1038.5 x 83.7 mm"), ("포장 크기", "1885 x 1171 x 210 mm"),
-            ("무게", "53.6kg (포장 64.5kg)"), ("VESA", "400 x 400"), ("베젤 색상", "Gray White"),
-        ],
-        "source": ("https://www.samsung.com/sec/business/smart-signage/flip-pro-wmfx/LH75WMFWLGCXKR/",
-                   "제품 설명·사양·제품 이미지 출처: 삼성전자 공식 제품 페이지. 사진은 이해를 돕기 위해 연출된 이미지이며, 사양은 모델별로 다를 수 있습니다."),
+        "desc": "삼성 Flip Pro 전자칠판(WMFX) 55·65·75·85형(138.7~214.7cm) 전 모델의 기능과 사양. 26ms 펜 반응, 최대 9대 무선 화면 공유, 삼성 Knox 보안. 도입 상담 (주)유승토탈솔루션 054-472-6678.",
+        "image": "assets/flip-pro/f75-01.webp",
         "process": [
-            ("도입 상담", "사용할 공간과 인원, 회의·수업 방식, 필요한 크기를 확인합니다."),
-            ("현장 확인·견적", "설치 위치의 벽면·전원·네트워크를 확인하고 견적을 드립니다."),
-            ("납품·설치", "설치 방식에 맞춰 납품하고 화면·터치·연결을 확인합니다."),
-            ("사용 안내", "판서와 화면 공유 등 기본 사용법을 안내합니다."),
+            ("도입 상담", "사용할 공간과 인원, 회의·수업 방식,\n필요한 크기를 확인합니다."),
+            ("현장 확인·견적", "설치 위치의 벽면·전원·네트워크를 확인하고\n견적을 드립니다."),
+            ("납품·설치", "설치 방식에 맞춰 납품하고\n화면·터치·연결을 확인합니다."),
+            ("사용 안내", "판서와 화면 공유 등\n기본 사용법을 안내합니다."),
         ],
         "faq": [
             ("Flip Pro 전자칠판 가격은 얼마인가요?",
              "크기와 수량, 설치 방식, 함께 쓰는 구성에 따라 달라서 이 페이지에는 가격을 적지 않습니다. 상담 후 견적을 드립니다.", COST_FAQ_NOTE),
-            ("어떤 크기가 있나요?",
-             "138.7cm, 163.9cm, 189.3cm, 214.7cm 네 가지입니다. 공간 크기와 보는 거리에 맞춰 상담해 드립니다.", ""),
+            ("어떤 크기와 모델이 있나요?",
+             "138.7cm(55형) LH55WMFWBGCXKR, 163.9cm(65형) LH65WMFWBGCXKR, 189.3cm(75형) LH75WMFWLGCXKR, 214.7cm(85형) LH85WMFWLGCXKR 네 가지입니다. 페이지 위쪽에서 사이즈나 모델을 고르면 이미지와 전체 사양이 해당 모델로 바뀝니다.", ""),
+            ("화면을 세로로 돌려 쓸 수 있나요?",
+             "회전형 디자인은 LH55WMFWBGCXKR, LH65WMFWBGCXKR 모델에 한해 적용됩니다. 필기·마인드맵은 세로 모드, 프레젠테이션·그룹 토론은 가로 모드로 전환해 쓸 수 있습니다.", ""),
+            ("OPS 슬롯은 모든 모델에 있나요?",
+             "OPS 슬롯은 LH75WMFWLGCXKR, LH85WMFWLGCXKR 모델에 한해 적용되며, OPS 모듈은 별도 구매가 필요합니다.", ""),
             ("노트북이나 스마트폰 화면을 띄울 수 있나요?",
-             "스마트뷰+로 Windows·Android·iOS 기기 최대 9대의 화면을 무선으로 공유할 수 있고, AirPlay 2로 iPhone·iPad·Mac 화면도 띄울 수 있습니다. 속도는 네트워크 환경에 따라 다릅니다.", ""),
+             "스마트뷰+로 Windows·Android·iOS 기기 최대 9대의 화면을 무선으로 공유할 수 있고, 에어플레이 2로 iPhone·iPad·Mac 화면도 띄울 수 있습니다. 속도와 안정성은 네트워크 환경, 설정, 연결된 기기 수 등에 따라 달라질 수 있습니다.", ""),
             ("VXT나 SmartThings Pro가 기본으로 들어 있나요?",
-             "아니요. 삼성 VXT와 SmartThings Pro는 별도로 구매해야 합니다. VXT 운영은 사이니지 솔루션 페이지를 참고하세요.", ""),
-            ("서비스 지역은 어디까지인가요?", COMMON_AREA, ""),
+             "아니요. 삼성 VXT와 SmartThings Pro는 별도로 판매되며, 기능 지원 여부는 지역에 따라 달라질 수 있습니다. VXT 운영은 사이니지 솔루션 페이지를 참고하세요.", ""),
+            ("서비스 지역은 어디까지인가요?",
+             "전국 어디서나 상담할 수 있습니다. 설치 일정은 현장 위치와 설치 조건을 확인한 뒤 상담 시 안내해 드립니다.", ""),
         ],
     },
     "mobile": {
@@ -454,6 +424,430 @@ def breadcrumb_html(items):
     for i, (n, u) in enumerate(items):
         parts.append(esc(n) if i == len(items) - 1 else f'<a href="{u}">{esc(n)}</a>')
     return '<p class="breadcrumb">' + " / ".join(parts) + "</p>"
+
+
+# ---------------------------------------------------------------- Flip Pro 전용 상세 페이지
+# EHS 상세(ehs.html)와 같은 구성: 제품 갤러리 + 사이즈·모델 선택 + 기능 섹션 전체 + 모델별 전체 사양표.
+# 기능 문구는 삼성 원문 그대로(<br>만 허용), 사양은 모델별 원문 값 그대로. 기본(스크립트 꺼짐) 상태는 75형.
+FLIP_DIR = "assets/flip-pro"
+FLIP_CSS = """
+.flip-page{--fp-ink:#121820;--fp-muted:#59636f;--fp-blue:#143f78;--fp-line:#e0e5ea;--fp-soft:#f4f6f8}
+.flip-page [hidden]{display:none!important}
+html:has(.flip-page){scroll-padding-top:150px}
+.fp-main{color:var(--fp-ink);letter-spacing:-.025em}
+.fp-main h1,.fp-main h2,.fp-main h3,.fp-main p{margin:0}
+.fp-main img{width:100%;height:auto}
+.fp-main picture{display:block}
+.fp-wrap{width:calc(100% - 112px);max-width:1320px;margin-inline:auto}
+.fp-crumb{display:flex;gap:12px;max-width:1536px;margin:auto;padding:18px 24px;color:#6b737b;font-size:12px;line-height:1.3}
+.fp-crumb span:last-child{color:#222}
+.fp-pdp{max-width:1536px;width:calc(100% - 48px);margin:0 auto 40px;display:grid;grid-template-columns:1.35fr 1fr;min-height:640px;background:#f7f7f7;border-radius:24px;overflow:hidden}
+.fp-gallery{position:relative;display:flex;align-items:center;min-width:0;min-height:640px;padding:38px 22px 90px 116px}
+.fp-thumbs{position:absolute;left:22px;top:34px;display:flex;flex-direction:column;gap:8px;max-height:calc(100% - 60px);overflow:auto;padding:2px}
+.fp-thumbs button{border:1px solid #dedfe2;background:#fff;width:78px;border-radius:12px;padding:5px;line-height:1.2;color:#636a73;flex-shrink:0}
+.fp-thumbs button[aria-pressed=true]{border:2px solid #172b4d;color:#172b4d;padding:4px}
+.fp-thumbs img{height:46px;object-fit:contain}
+.fp-thumbs span{font-size:10px;display:block;margin-top:3px;word-break:keep-all}
+.fp-gallery-main{border:0;background:transparent;padding:0;width:100%;min-width:0;cursor:zoom-in}
+.fp-gallery-main img{height:490px;object-fit:contain}
+.fp-zoom-open{position:absolute;left:calc(50% + 47px);bottom:35px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;border:1px solid #d4d8dd;border-radius:100px;background:#fff;font-size:12px;font-weight:600;min-height:42px;padding:9px 20px;white-space:nowrap}
+.fp-position{position:absolute;right:24px;bottom:44px;font-size:11px;color:#7c8791;letter-spacing:.08em}
+.fp-summary{background:#fff;border:1px solid #f0f0f0;border-radius:24px;padding:48px 44px 36px;display:flex;flex-direction:column}
+.fp-category{font-size:12px;color:#69737e;margin-bottom:14px}
+.fp-pdp h1{font-size:35px;font-weight:750;letter-spacing:-.055em;line-height:1.25}
+.fp-model{font-size:13px;color:#737d87;letter-spacing:.04em;margin-top:12px;min-height:22px}
+.fp-options{background:#f6f7f8;border-radius:16px;margin-top:28px;padding:24px}
+.fp-options fieldset{border:0;padding:0;margin:0 0 22px;min-width:0}
+.fp-options fieldset:last-of-type{margin-bottom:0}
+.fp-options legend{font-size:15px;font-weight:700;margin-bottom:12px;padding:0}
+.fp-grid{display:grid;gap:8px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fp-grid.models{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fp-grid button{min-width:0;min-height:54px;background:#fff;border:1px solid #d3d7dc;border-radius:7px;font-size:14px;color:#65717c;line-height:1.3;padding:6px 4px}
+.fp-grid button b{display:block;font-size:14px}
+.fp-grid button small{display:block;font-size:11px;margin-top:2px}
+.fp-grid.models button{font-size:12px;letter-spacing:.02em;min-height:46px}
+.fp-grid button[aria-pressed=true]{border:1.5px solid #143f78;color:#132c4e;font-weight:700;box-shadow:0 0 0 1px #143f7810}
+.fp-facts{margin:18px 0 0;font-size:13px}
+.fp-facts div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--fp-line);padding:10px 0}
+.fp-facts dt{color:#69727d}
+.fp-facts dd{margin:0;font-weight:600;text-align:right}
+.fp-recap{display:flex;justify-content:space-between;gap:20px;font-size:12px;padding:16px 0 15px;color:#717d89}
+.fp-recap b{font-size:13px;color:#253546}
+.fp-quote{align-self:center;min-width:208px;min-height:51px;background:#121820;color:#fff;border-radius:100px;font-size:15px;font-weight:650;display:inline-flex;align-items:center;justify-content:center;padding:12px 28px}
+.fp-quote:hover{background:#234771}
+.fp-quote-caption{font-size:11px;text-align:center;color:#6d7882;line-height:1.8;margin-top:14px}
+.fp-nav{position:sticky;top:80px;z-index:20;background:#fffffff5;backdrop-filter:blur(16px);border-block:1px solid var(--fp-line)}
+.fp-nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;width:calc(100% - 112px);max-width:1440px;margin:auto;min-height:66px}
+.fp-nav-name{font-size:17px;font-weight:750;letter-spacing:-.04em}
+.fp-nav nav{display:flex;align-self:stretch;gap:32px}
+.fp-nav nav a{position:relative;display:flex;align-items:center;font-size:14px;font-weight:600;color:#59636c;white-space:nowrap}
+.fp-nav nav a.active{color:var(--fp-ink)}
+.fp-nav nav a.active:after{content:'';position:absolute;bottom:0;height:3px;background:var(--fp-ink);width:100%}
+.fp-nav-consult{font-size:14px;font-weight:700}
+.fp-feature{padding:96px 0 72px}
+.fp-feature.soft{background:var(--fp-soft)}
+.fp-heading{text-align:center;max-width:1000px;margin:0 auto 44px}
+.fp-eyebrow{font-size:11px;letter-spacing:.14em;font-weight:700;color:#68747f;margin-bottom:18px}
+.fp-main h2{font-size:clamp(34px,3.4vw,52px);font-weight:750;line-height:1.2;letter-spacing:-.055em}
+.fp-sub{font-size:19px;font-weight:650;color:var(--fp-blue);margin-top:18px}
+.fp-lead{color:#59636c;line-height:1.8;font-size:17px;margin-top:20px}
+.fp-feature picture,.fp-feature video{border-radius:4px;overflow:hidden}
+.fp-feature video{display:block;width:100%;height:auto;background:#fff}
+.fp-footnote{font-size:12px;color:#69727c;line-height:1.8;margin-top:16px}
+.fp-split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.fp-split .fp-heading{text-align:left;margin:0}
+.fp-slides{display:grid;gap:56px}
+.fp-slide{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;border-top:1px solid var(--fp-line);padding-top:48px}
+.fp-slide:first-child{border-top:0;padding-top:0}
+.fp-slide h3{font-size:30px;font-weight:720;line-height:1.3;letter-spacing:-.05em}
+.fp-slide .fp-sub{font-size:16px;margin-top:12px}
+.fp-slide .fp-lead{font-size:15px;margin-top:16px}
+.fp-model-note{display:inline-block;font-size:12px;font-weight:600;color:#143f78;background:#e8eef6;border-radius:100px;padding:4px 12px;margin-top:16px}
+.fp-specs{background:#f5f6f8;padding:84px 0 88px}
+.fp-spec-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}
+.fp-spec-select{display:flex;align-items:center;gap:10px;font-size:12px;flex-wrap:wrap}
+.fp-spec-select select{width:auto;min-width:180px;font:inherit;font-size:14px;padding:10px 30px 10px 14px;border:1px solid #ccd4dc;background:#fff;border-radius:6px;min-height:44px}
+.fp-spec-bar{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;border-block:1px solid #b8c2cc;font-size:13px;margin-bottom:6px}
+.fp-spec-bar strong{font-size:19px;font-weight:650;letter-spacing:.01em}
+.fp-spec-bar span{color:#6b7680}
+.fp-spec-group{display:grid;grid-template-columns:220px 1fr;padding-block:26px;border-bottom:1px solid #d8dfe5;gap:30px}
+.fp-spec-group h3{font-size:18px;line-height:1.5}
+.fp-spec-rows{margin:0;min-width:0}
+.fp-spec-row{display:grid;grid-template-columns:minmax(180px,.9fr) 1fr;gap:25px;padding:10px 0;font-size:14px;line-height:1.7}
+.fp-spec-row:first-child{padding-top:0}
+.fp-spec-row:last-child{padding-bottom:0}
+.fp-spec-row dt{color:#6b7782}
+.fp-spec-row dd{margin:0;color:#253341;font-weight:550;overflow-wrap:anywhere}
+.fp-spec-source{margin-top:24px}
+.fp-spec-source a,.fp-source a{text-decoration:underline}
+.fp-guide{padding:96px 0}
+.fp-guide .fp-heading,.fp-faq .fp-heading{text-align:left;max-width:none}
+.fp-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:8px}
+.fp-steps article{border-top:1px solid #a9b4c0;padding-top:20px}
+.fp-steps article>span{font-size:12px;font-weight:700;letter-spacing:.1em;color:#617082}
+.fp-steps h3{font-size:22px;margin-top:24px;font-weight:700}
+.fp-steps p{font-size:15px;line-height:1.85;color:#5b6773;margin-top:14px}
+.fp-faq{padding:0 0 96px}
+.fp-faq-list{border-top:1px solid #1a2632}
+.fp-faq details{border-bottom:1px solid var(--fp-line)}
+.fp-faq summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0;font-weight:600;font-size:18px;line-height:1.6}
+.fp-faq summary::-webkit-details-marker{display:none}
+.fp-faq summary>span{font-size:25px;font-weight:400;line-height:1;width:25px;text-align:center;flex-shrink:0;transition:transform .2s}
+.fp-faq details[open]>summary>span{transform:rotate(45deg)}
+.fp-faq details p{font-size:15px;color:#59636c;line-height:1.9;max-width:1050px;padding:0 40px 26px 0}
+.fp-consult{background:#122d4b;color:#fff;padding-block:84px}
+.fp-consult-inner{display:flex;justify-content:space-between;gap:64px;align-items:center}
+.fp-consult .fp-eyebrow{color:#aabed4}
+.fp-consult p.fp-consult-text{margin-top:24px;color:#c3cfdc;font-size:16px;line-height:1.9}
+.fp-consult-actions{display:flex;flex-direction:column;align-items:center;min-width:270px}
+.fp-consult-actions .fp-light{background:#fff;color:#122d4b;min-width:260px;min-height:52px;border-radius:100px;display:inline-flex;align-items:center;justify-content:center;font-weight:650;font-size:15px}
+.fp-phone{font-size:29px;font-weight:650;margin-top:24px;line-height:1.4}
+.fp-consult-actions>span{color:#afbed0;font-size:12px;margin-top:6px}
+.fp-source{padding-block:28px;color:#7a838d;font-size:11px;line-height:1.9}
+.fp-source p+p{margin-top:6px}
+#fp-dialog{width:calc(100% - 48px);max-width:1280px;max-height:93vh;padding:0;border:0;border-radius:16px;background:#f7f7f7;box-shadow:0 25px 80px #0005}
+#fp-dialog::backdrop{background:#101820a8}
+.fp-zoom-top{padding:16px 24px;display:flex;justify-content:space-between;align-items:center;background:#fff;gap:20px}
+.fp-zoom-top p{font-size:14px;font-weight:600}
+.fp-zoom-top button,.fp-zoom-bottom button{border:1px solid #ccd3da;background:#fff;border-radius:100px;font-size:12px;padding:10px 18px;min-height:44px}
+.fp-zoom-canvas{height:min(68vh,760px);padding:12px 30px}
+.fp-zoom-canvas img{width:100%;height:100%;object-fit:contain}
+.fp-zoom-bottom{display:flex;align-items:center;justify-content:center;gap:40px;padding:12px 20px 22px;font-size:12px}
+@media(max-width:1100px){.fp-wrap,.fp-nav-inner{width:calc(100% - 64px)}.fp-pdp{grid-template-columns:1.2fr 1fr;width:calc(100% - 32px);min-height:590px}.fp-gallery{padding-left:91px;min-height:590px}.fp-thumbs{left:12px}.fp-thumbs button{width:66px}.fp-thumbs img{height:40px}.fp-gallery-main img{height:400px}.fp-summary{padding:36px 26px 28px}.fp-pdp h1{font-size:29px}.fp-options{padding:18px}.fp-nav nav{gap:22px}.fp-spec-group{grid-template-columns:160px 1fr;gap:20px}.fp-split,.fp-slide{gap:36px}.fp-steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.fp-pdp{grid-template-columns:1fr}.fp-gallery{padding:24px 16px 150px;min-height:520px}.fp-gallery-main img{height:340px}.fp-thumbs{left:16px;right:16px;top:auto;bottom:62px;flex-direction:row;justify-content:flex-start;max-height:none;overflow-x:auto}.fp-thumbs button{width:62px}.fp-zoom-open{bottom:12px;left:50%;min-height:38px;font-size:11px}.fp-position{display:none}}
+@media(max-width:800px){.fp-nav{top:72px}.fp-nav-name{display:none}.fp-spec-group{grid-template-columns:1fr;gap:16px}.fp-spec-row{grid-template-columns:1fr 1.1fr}.fp-split,.fp-slide{grid-template-columns:1fr}.fp-split .fp-heading{text-align:center}}
+@media(max-width:700px){html:has(.flip-page){scroll-padding-top:130px}.fp-wrap,.fp-nav-inner{width:calc(100% - 40px)}.fp-crumb{padding:12px 20px;font-size:11px}.fp-pdp{width:100%;border-radius:0;margin-bottom:0}.fp-gallery{padding:16px 16px 140px;min-height:400px}.fp-gallery-main img{height:260px}.fp-summary{border-radius:0;padding:30px 20px 32px;border:0;border-top:1px solid #e7ebee}.fp-pdp h1{font-size:28px}.fp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.fp-quote{width:100%}.fp-nav-inner{min-height:56px;gap:12px}.fp-nav nav{gap:0;flex:1;justify-content:space-between}.fp-nav nav a{font-size:12px;padding:14px 0}.fp-nav-consult{display:none}.fp-feature{padding:60px 0 40px}.fp-heading{margin-bottom:26px}.fp-main h2{font-size:clamp(26px,7.4vw,36px)}.fp-sub{font-size:16px;margin-top:14px}.fp-lead{font-size:14px;line-height:1.85;margin-top:14px}.fp-lead br{display:none}.fp-footnote{font-size:10px}.fp-slides{gap:40px}.fp-slide{gap:22px;padding-top:36px}.fp-slide h3{font-size:23px}.fp-specs{padding:56px 0}.fp-spec-heading{display:block}.fp-spec-select{margin-top:20px;display:grid;grid-template-columns:auto 1fr;align-items:center}.fp-spec-select select{width:100%;min-width:0}.fp-spec-bar{align-items:flex-start;padding:18px 0}.fp-spec-bar strong{font-size:15px}.fp-spec-bar span{font-size:11px;text-align:right}.fp-spec-group{padding-block:22px}.fp-spec-group h3{font-size:17px}.fp-spec-row{font-size:12px;gap:14px}.fp-guide{padding:60px 0}.fp-steps{grid-template-columns:1fr;gap:24px}.fp-steps h3{margin-top:12px;font-size:20px}.fp-steps p br{display:none}.fp-faq{padding-bottom:60px}.fp-faq summary{font-size:15px;padding:20px 0}.fp-faq details p{font-size:13px;padding-right:8px}.fp-consult{padding-block:56px}.fp-consult-inner{flex-direction:column;align-items:flex-start;gap:32px}.fp-consult-actions{align-items:flex-start;width:100%}.fp-consult-actions .fp-light{width:100%;min-width:0}.fp-source{font-size:10px}#fp-dialog{width:calc(100% - 20px)}.fp-zoom-canvas{height:53vh;padding:0 5px}.fp-zoom-bottom{gap:16px}}
+@media(max-width:560px){.fp-nav{top:66px}}
+@media(prefers-reduced-motion:reduce){.fp-faq summary>span{transition:none}}
+"""
+
+FLIP_JS = r"""
+(function(){'use strict';
+var D=JSON.parse(document.getElementById('fp-data').textContent),M=D.models,base='/assets/flip-pro/';
+var cur=null,view=0;
+var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var esc=function(v){return String(v).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+function label(m,i){return m.gallery[i][1].replace(/^Flip Pro 전자칠판\s*\d+인치\s*/,'')||('이미지 '+(i+1))}
+function pad(n){return String(n).padStart(2,'0')}
+function drawGallery(){var g=cur.gallery,it=g[view],img=$('#fp-gallery-image');img.src=base+it[0];img.alt=it[1];img.width=it[2];img.height=it[3];
+ $$('#fp-thumbs button').forEach(function(b,i){b.setAttribute('aria-pressed',String(i===view))});
+ var pos=pad(view+1)+' / '+pad(g.length);$('#fp-position').textContent=pos;$('#fp-zoom-count').textContent=pos;
+ var z=$('#fp-zoom-image');z.src=img.src;z.alt=it[1];$('#fp-zoom-title').textContent=cur.model+' · '+label(cur,view)}
+function buildThumbs(){$('#fp-thumbs').innerHTML=cur.gallery.map(function(it,i){return '<button type="button" aria-pressed="false" aria-label="'+esc(label(cur,i))+' 보기"><img src="'+base+it[0]+'" alt="" width="'+it[2]+'" height="'+it[3]+'"><span>'+esc(label(cur,i))+'</span></button>'}).join('');
+ $$('#fp-thumbs button').forEach(function(b,i){b.onclick=function(){view=i;drawGallery()};b.onkeydown=function(e){var n=cur.gallery.length;if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].indexOf(e.key)>-1){e.preventDefault();view=(view+(e.key==='ArrowRight'||e.key==='ArrowDown'?1:n-1))%n;drawGallery();$$('#fp-thumbs button')[view].focus()}}})}
+function specHTML(m){return m.specs.map(function(g){return '<section class="fp-spec-group"><h3>'+esc(g[0])+'</h3><dl class="fp-spec-rows">'+g[1].map(function(r){return '<div class="fp-spec-row"><dt>'+esc(r[0])+'</dt><dd>'+esc(r[1]).replace(/\n/g,'<br>')+'</dd></div>'}).join('')+'</dl></section>'}).join('')}
+function count(m){return m.specs.reduce(function(a,g){return a+g[1].length},0)}
+function find(m,k){for(var i=0;i<m.specs.length;i++)for(var j=0;j<m.specs[i][1].length;j++)if(m.specs[i][1][j][0]===k)return m.specs[i][1][j][1];return '—'}
+function swapGroup(g){
+ $$('[data-groups]').forEach(function(el){var on=el.getAttribute('data-groups').split(' ').indexOf(g)>-1;el.hidden=!on;var v=el.querySelector('video');if(v){if(on){v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()}});
+ $$('picture[data-a]').forEach(function(p){var d=p.getAttribute(g==='A'?'data-a':'data-b').split('|'),img=p.querySelector('img');p.querySelector('source').srcset=base+d[1];img.src=base+d[0];img.width=+d[2];img.height=+d[3];var alt=p.getAttribute(g==='A'?'data-alt-a':'data-alt-b');if(alt!==null)img.alt=alt})}
+function select(code,push){var m=M.filter(function(x){return x.model===code})[0];if(!m)return;var changed=!cur||cur.model!==m.model;cur=m;if(changed){view=0;buildThumbs()}
+ var size=m.cm+' ('+m.inch+'인치)';
+ $('#fp-selected-model').textContent=m.model;$('#fp-recap').textContent=size+' · '+m.model;
+ $$('[data-size]').forEach(function(b){b.setAttribute('aria-pressed',String(+b.getAttribute('data-size')===m.inch))});
+ $$('[data-model]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-model')===m.model))});
+ $('#fp-spec-size').value=String(m.inch);$('#fp-spec-model').value=m.model;
+ $$('[data-fact]').forEach(function(dd){dd.textContent=find(m,dd.getAttribute('data-fact'))});
+ $('#fp-spec-name').textContent=m.model;$('#fp-spec-label').textContent=size+' · 사양 '+count(m)+'개 항목';
+ $('#fp-spec-content').innerHTML=specHTML(m);$('#fp-spec-link').href=m.url;$('#fp-nav-model').textContent='Flip Pro 전자칠판 · '+m.model;
+ swapGroup(m.group);drawGallery();
+ if(push){var u=new URL(location.href);u.searchParams.set('model',m.model);history.replaceState(null,'',u.pathname+u.search+u.hash)}}
+function bySize(s){var m=M.filter(function(x){return x.inch===+s})[0];if(m)select(m.model,true)}
+$$('[data-size]').forEach(function(b){b.onclick=function(){bySize(b.getAttribute('data-size'))}});
+$$('[data-model]').forEach(function(b){b.onclick=function(){select(b.getAttribute('data-model'),true)}});
+$('#fp-spec-size').onchange=function(e){bySize(e.target.value)};$('#fp-spec-model').onchange=function(e){select(e.target.value,true)};
+var dlg=$('#fp-dialog'),trig=null;function openZoom(e){trig=e.currentTarget;drawGallery();if(dlg.showModal)dlg.showModal()}
+$('#fp-gallery-main').onclick=openZoom;$('#fp-zoom-open').onclick=openZoom;$('#fp-zoom-close').onclick=function(){dlg.close()};
+dlg.addEventListener('close',function(){if(trig)trig.focus({preventScroll:true})});
+function step(d){var n=cur.gallery.length;view=(view+d+n)%n;drawGallery()}
+$('#fp-zoom-prev').onclick=function(){step(-1)};$('#fp-zoom-next').onclick=function(){step(1)};
+dlg.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+var q=new URLSearchParams(location.search).get('model')||(location.hash.match(/model=([A-Z0-9]+)/)||[])[1];
+var start=M.filter(function(x){return x.model===q})[0]?q:D.default;cur=null;select(start,false);
+var links=$$('.fp-nav nav a'),secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))}),tick=false;
+function nav(){var act=0;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<170)act=i});links.forEach(function(a,i){a.classList.toggle('active',i===act);if(i===act)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});tick=false}
+window.addEventListener('scroll',function(){if(!tick){requestAnimationFrame(nav);tick=true}},{passive:true});nav();
+})();
+"""
+
+
+def br_html(s):
+    """삼성 원문 문구: 줄바꿈 <br> 만 살리고 나머지는 모두 이스케이프"""
+    out = esc(s).replace("&lt;br&gt;", "<br>").replace("&lt;br/&gt;", "<br>").replace("&lt;br /&gt;", "<br>")
+    assert "&lt;" not in out, s
+    return out.replace("  ", " ").strip()
+
+
+def flip_spec_html(m):
+    return "".join(
+        f'<section class="fp-spec-group"><h3>{esc(g)}</h3><dl class="fp-spec-rows">'
+        + "".join(f'<div class="fp-spec-row"><dt>{esc(k)}</dt><dd>{esc(v).replace(chr(10), "<br>")}</dd></div>' for k, v in rows)
+        + "</dl></section>"
+        for g, rows in m["specs"]
+    )
+
+
+def flip_picture(var_b, var_a, alt_b, alt_a):
+    """기본은 75·85(B) 이미지. 55·65(A) 이미지가 다르면 data-a 로 바꿔 끼운다."""
+    pc, mo = var_b["pc"], var_b["mo"]
+    attrs = ""
+    if var_a and (var_a["pc"][0] != pc[0] or var_a["mo"][0] != mo[0] or alt_a != alt_b):
+        a_pc, a_mo = var_a["pc"], var_a["mo"]
+        attrs = (f' data-a="{a_pc[0]}|{a_mo[0]}|{a_pc[1]}|{a_pc[2]}" data-b="{pc[0]}|{mo[0]}|{pc[1]}|{pc[2]}"')
+        if alt_a != alt_b:
+            attrs += f' data-alt-a="{esc(alt_a, quote=True)}" data-alt-b="{esc(alt_b, quote=True)}"'
+    return (
+        f'<picture{attrs}><source media="(max-width:700px)" srcset="/{FLIP_DIR}/{mo[0]}">'
+        f'<img src="/{FLIP_DIR}/{pc[0]}" alt="{esc(alt_b, quote=True)}" width="{pc[1]}" height="{pc[2]}" loading="lazy" decoding="async"></picture>'
+    )
+
+
+def build_flip_pro():
+    c = CATS["flip-pro"]
+    data = load("scripts/flip-pro-data.json")
+    models = data["models"]
+    by = {m["model"]: m for m in models}
+    dm = by[data["default"]]
+    url = f"{SITE}/flip-pro/"
+    for m in models:
+        for it in m["gallery"]:
+            assert os.path.exists(f"{FLIP_DIR}/{it[0]}"), it[0]
+
+    # ---- 구조화 데이터 (지역 한정 표현 없음: 회사 주소 블록 대신 이름·연락처만)
+    org = {k: v for k, v in BUSINESS.items() if k not in ("address",)}
+    ld = [
+        org,
+        {
+            "@context": "https://schema.org", "@type": "ProductGroup", "@id": url + "#product", "name": "삼성 Flip Pro 전자칠판 (WMFX)",
+            "brand": {"@type": "Brand", "name": "Samsung"}, "productGroupID": "WMFX", "variesBy": "https://schema.org/size",
+            "description": c["desc"], "url": url, "image": SITE + "/" + c["image"],
+            "hasVariant": [
+                {"@type": "Product", "name": f'Flip Pro 전자칠판 {m["model"]}', "sku": m["model"], "model": m["model"], "size": m["cm"],
+                 "image": f'{SITE}/{FLIP_DIR}/{m["gallery"][0][0]}', "url": f'{url}?model={m["model"]}'}
+                for m in models
+            ],
+        },
+        {
+            "@context": "https://schema.org", "@type": "Service", "@id": url + "#service", "name": c["service"], "serviceType": c["serviceType"],
+            "description": c["desc"], "url": url, "provider": {"@id": BUSINESS["@id"]},
+            "areaServed": {"@type": "Country", "name": "대한민국"}, "image": SITE + "/" + c["image"],
+        },
+        {
+            "@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a, _ in c["faq"]
+            ],
+        },
+        breadcrumb_ld([("홈", "/"), (PRODUCT_LABEL["flip-pro"], "/flip-pro/")]),
+    ]
+
+    # ---- 제품 갤러리 + 선택 영역 (서버 렌더 = 75형)
+    def glabel(it):
+        return re.sub(r"^Flip Pro 전자칠판\s*\d+인치\s*", "", it[1]) or "이미지"
+    g0 = dm["gallery"]
+    thumbs = "".join(
+        f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}" aria-label="{esc(glabel(it), quote=True)} 보기">'
+        f'<img src="/{FLIP_DIR}/{it[0]}" alt="" width="{it[2]}" height="{it[3]}"><span>{esc(glabel(it))}</span></button>'
+        for i, it in enumerate(g0)
+    )
+    size_btns = "".join(
+        f'<button type="button" data-size="{m["inch"]}" aria-pressed="{"true" if m is dm else "false"}"><b>{esc(m["cm"])}</b><small>{m["inch"]}인치</small></button>'
+        for m in models
+    )
+    model_btns = "".join(
+        f'<button type="button" data-model="{m["model"]}" aria-pressed="{"true" if m is dm else "false"}">{m["model"]}</button>' for m in models
+    )
+
+    def fact(m, k):
+        for _, rows in m["specs"]:
+            for kk, v in rows:
+                if kk == k:
+                    return v
+        return "—"
+    FACTS = [("화면 크기", "대각선 사이즈 (cm)"), ("제품 크기 (가로x높이x깊이)", "제품(가로x높이x깊이)"), ("제품 무게", "제품 무게"), ("소비전력 (On Mode)", "소비전력 (On Mode)")]
+    for _, k in FACTS:
+        assert all(fact(m, k) != "—" for m in models), k
+    facts = "".join(f'<div><dt>{esc(t)}</dt><dd data-fact="{esc(k, quote=True)}">{esc(fact(dm, k))}</dd></div>' for t, k in FACTS)
+    size_label = f'{dm["cm"]} ({dm["inch"]}인치)'
+    pdp = (
+        '<section class="fp-pdp" aria-labelledby="fp-title"><div class="fp-gallery">'
+        f'<div class="fp-thumbs" id="fp-thumbs" role="group" aria-label="제품 이미지 선택">{thumbs}</div>'
+        f'<button class="fp-gallery-main" id="fp-gallery-main" type="button" aria-label="선택한 제품 이미지 크게 보기"><img id="fp-gallery-image" src="/{FLIP_DIR}/{g0[0][0]}" alt="{esc(g0[0][1], quote=True)}" width="{g0[0][2]}" height="{g0[0][3]}" fetchpriority="high"></button>'
+        '<button class="fp-zoom-open" id="fp-zoom-open" type="button">크게 보기 ⤢</button>'
+        f'<span class="fp-position" id="fp-position" aria-live="polite">01 / {len(g0):02d}</span></div>'
+        '<div class="fp-summary"><p class="fp-category">삼성 스마트 사이니지 · Flip Pro (WMFX)</p>'
+        f'<h1 id="fp-title">{esc(c["h1"])}</h1><p class="fp-model" id="fp-selected-model" aria-live="polite">{dm["model"]}</p>'
+        '<div class="fp-options">'
+        f'<fieldset><legend>사이즈</legend><div class="fp-grid sizes">{size_btns}</div></fieldset>'
+        f'<fieldset><legend>모델</legend><div class="fp-grid models">{model_btns}</div></fieldset></div>'
+        f'<dl class="fp-facts">{facts}</dl>'
+        f'<div class="fp-recap" aria-live="polite"><span>선택 제품</span><b id="fp-recap">{esc(size_label)} · {dm["model"]}</b></div>'
+        '<a class="fp-quote" href="/#contact">견적문의</a>'
+        '<p class="fp-quote-caption">유승토탈솔루션의 기존 도입 상담 폼으로 연결됩니다.<br>설치 공간에 맞는 사이즈와 설치 방식을 안내해 드립니다.</p></div></section>'
+    )
+    pnav = (
+        '<div class="fp-nav"><div class="fp-nav-inner"><a class="fp-nav-name" id="fp-nav-model" href="#main">Flip Pro 전자칠판 · ' + dm["model"] + '</a>'
+        '<nav aria-label="제품 상세 메뉴"><a class="active" href="#features">특장점</a><a href="#specs">스펙</a><a href="#guide">설치 안내</a><a href="#faq">FAQ</a></nav>'
+        '<a href="#consult" class="fp-nav-consult">견적문의</a></div></div>'
+    )
+
+    # ---- 기능 섹션: 삼성 원문 순서·문구 그대로
+    feats = data["features"]
+    total = len(feats)
+    secs = []
+    for n, f in enumerate(feats, 1):
+        soft = " soft" if n % 2 == 0 else ""
+        sid = ' id="features"' if n == 1 else ""
+        eyebrow = f'<p class="fp-eyebrow">FEATURE {n:02d} / {total:02d}</p>'
+        if f["kind"] == "fb":
+            A, B = f["A"], f["B"]
+            same = all(A[k] == B[k] for k in ("title", "below", "desc", "disc", "video"))
+
+            def heading(v):
+                return (
+                    '<div class="fp-heading">' + eyebrow + f'<h2>{br_html(v["title"])}</h2>'
+                    + (f'<p class="fp-sub">{br_html(v["below"])}</p>' if v["below"] else "")
+                    + (f'<p class="fp-lead">{br_html(v["desc"])}</p>' if v["desc"] else "") + "</div>"
+                )
+
+            def foot(v):
+                return f'<p class="fp-footnote">{br_html(v["disc"])}</p>' if v["disc"] else ""
+
+            def body(v, media):
+                if f["layout"] == "split":
+                    return f'<div class="fp-split">{heading(v)}<div>{media}</div></div>{foot(v)}'
+                return heading(v) + media + foot(v)
+            if same:
+                media = flip_picture(B, A, B["alt"], A["alt"])
+                secs.append(f'<section class="fp-feature{soft}"{sid}><div class="fp-wrap">{body(B, media)}</div></section>')
+            else:
+                for v, g in ((B, "B"), (A, "A")):
+                    if v.get("video_file"):
+                        media = (
+                            f'<video src="/{FLIP_DIR}/{v["video_file"]}" poster="/{FLIP_DIR}/{v["pc"][0]}" width="{v["pc"][1]}" height="{v["pc"][2]}" '
+                            f'muted loop playsinline preload="none" aria-label="{esc(v["videoAlt"], quote=True)}"></video>'
+                        )
+                    else:
+                        media = flip_picture(v, None, v["alt"], None)
+                    groups = "B" if g == "B" else "A"
+                    hid = " hidden" if g != dm["group"] else ""
+                    secs.append(f'<section class="fp-feature{soft}" data-groups="{groups}"{hid}><div class="fp-wrap">{body(v, media)}</div></section>')
+        else:
+            slides = []
+            for s in f["slides"]:
+                groups = " ".join(s["groups"])
+                hid = "" if dm["group"] in s["groups"] else " hidden"
+                attr = f' data-groups="{groups}"{hid}' if s["groups"] != ["A", "B"] else ""
+                note = ""
+                if s["groups"] != ["A", "B"]:
+                    note = '<span class="fp-model-note">' + ("75·85형 모델" if s["groups"] == ["B"] else "55·65형 모델") + "</span>"
+                media = flip_picture(s["B"], s.get("A"), s["alt"], s["alt"])
+                slides.append(
+                    f'<article class="fp-slide"{attr}><div>{media}</div><div><h3>{br_html(s["title"])}</h3>'
+                    + (f'<p class="fp-sub">{br_html(s["sub"])}</p>' if s["sub"] else "")
+                    + (f'<p class="fp-lead">{br_html(s["desc"])}</p>' if s["desc"] else "")
+                    + note + (f'<p class="fp-footnote">{br_html(s["disc"])}</p>' if s["disc"] else "") + "</div></article>"
+                )
+            secs.append(
+                f'<section class="fp-feature{soft}"><div class="fp-wrap"><div class="fp-heading">{eyebrow}<h2>{esc(f["head"])}</h2></div>'
+                f'<div class="fp-slides">{"".join(slides)}</div></div></section>'
+            )
+
+    # ---- 사양표 (서버 렌더 = 75형, 스크립트가 선택 모델로 교체)
+    size_opts = "".join(f'<option value="{m["inch"]}"{" selected" if m is dm else ""}>{esc(m["cm"])} ({m["inch"]}인치)</option>' for m in models)
+    model_opts = "".join(f'<option value="{m["model"]}"{" selected" if m is dm else ""}>{m["model"]}</option>' for m in models)
+    nspec = sum(len(r) for _, r in dm["specs"])
+    specs = (
+        '<section class="fp-specs" id="specs"><div class="fp-wrap"><div class="fp-spec-heading"><div><p class="fp-eyebrow">SPECIFICATIONS</p><h2>스펙</h2></div>'
+        f'<div class="fp-spec-select"><label for="fp-spec-size">사이즈</label><select id="fp-spec-size">{size_opts}</select>'
+        f'<label for="fp-spec-model">모델</label><select id="fp-spec-model">{model_opts}</select></div></div>'
+        f'<div class="fp-spec-bar"><strong id="fp-spec-name">{dm["model"]}</strong><span id="fp-spec-label" aria-live="polite">{esc(size_label)} · 사양 {nspec}개 항목</span></div>'
+        f'<div id="fp-spec-content" aria-live="polite">{flip_spec_html(dm)}</div>'
+        '<p class="fp-footnote fp-spec-source">* 삼성전자 공식 제품 페이지에 공개된 선택 모델의 사양을 그대로 옮겼습니다. 모델마다 공개된 항목 수가 다릅니다. '
+        f'제품 사양은 변경될 수 있습니다. <a id="fp-spec-link" href="{dm["url"]}" target="_blank" rel="noopener">선택 모델 공식 정보 확인 ↗</a></p></div></section>'
+    )
+    steps = "".join(
+        f'<article><span>{i + 1:02d}</span><h3>{esc(n)}</h3><p>{esc(d).replace(chr(10), "<br>")}</p></article>' for i, (n, d) in enumerate(c["process"])
+    )
+    guide = (
+        '<section class="fp-guide" id="guide"><div class="fp-wrap"><div class="fp-heading"><p class="fp-eyebrow">INSTALLATION WITH YUSEUNG</p>'
+        '<h2>공간에 맞는 사이즈부터,<br>설치와 사용 안내까지.</h2><p class="fp-lead">회의실·강의실 크기와 사용 방식을 확인하고<br>알맞은 모델과 설치 방식을 함께 정합니다.</p></div>'
+        f'<div class="fp-steps">{steps}</div></div></section>'
+    )
+    faq = (
+        '<section class="fp-faq" id="faq"><div class="fp-wrap"><div class="fp-heading"><p class="fp-eyebrow">QUESTIONS &amp; ANSWERS</p><h2>자주 묻는 질문</h2></div><div class="fp-faq-list">'
+        + "".join(f'<details><summary>{esc(q)}<span aria-hidden="true">+</span></summary>{note}<p>{esc(a)}</p></details>' for q, a, note in c["faq"])
+        + "</div></div></section>"
+    )
+    consult = (
+        '<section class="fp-consult" id="consult"><div class="fp-wrap fp-consult-inner"><div><p class="fp-eyebrow">YUSEUNG TOTAL SOLUTION</p>'
+        '<h2>협업 공간의 변화,<br>Flip Pro로 시작하세요.</h2><p class="fp-consult-text">설치할 공간과 사용 인원, 필요한 사이즈를 알려주세요.<br>공간에 맞는 Flip Pro 도입을 함께 검토하겠습니다.</p></div>'
+        f'<div class="fp-consult-actions"><a href="/#contact" class="fp-light">도입 상담 신청 ↗</a><a class="fp-phone" href="{PHONE_TEL}">{PHONE}</a><span>유승토탈솔루션 대표전화</span></div></div></section>'
+    )
+    src_links = " · ".join(f'<a href="{m["url"]}" target="_blank" rel="noopener">{m["model"]} ↗</a>' for m in models)
+    source = (
+        f'<div class="fp-source fp-wrap"><p>제품 설명·사양·제품 이미지·영상 출처: 삼성전자 공식 Flip Pro 전자칠판(WMFX) 제품 페이지 4개 모델. 확인일: {data["checked"]}.</p>'
+        '<p>이미지는 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다. 공식 이미지는 제품 이해를 위한 자료로 자사 시공실적이 아닙니다. 제품 외관·사양과 지원 기능은 변경될 수 있습니다. 매뉴얼은 각 모델의 삼성전자 제품 페이지에서 확인할 수 있습니다.</p>'
+        f'<p>{src_links}</p></div>'
+    )
+    dialog = (
+        '<dialog id="fp-dialog" aria-label="제품 이미지 크게 보기"><div class="fp-zoom-top"><p id="fp-zoom-title"></p><button id="fp-zoom-close" type="button" aria-label="크게 보기 닫기">닫기 ×</button></div>'
+        f'<div class="fp-zoom-canvas"><img id="fp-zoom-image" src="/{FLIP_DIR}/{g0[0][0]}" alt="{esc(g0[0][1], quote=True)}"></div>'
+        f'<div class="fp-zoom-bottom"><button type="button" id="fp-zoom-prev">이전 이미지</button><span id="fp-zoom-count" aria-live="polite">01 / {len(g0):02d}</span><button type="button" id="fp-zoom-next">다음 이미지</button></div></dialog>'
+    )
+    jdata = {"default": data["default"], "models": [
+        {"model": m["model"], "inch": m["inch"], "cm": m["cm"], "group": m["group"], "url": m["url"],
+         "gallery": [it[:4] for it in m["gallery"]], "specs": m["specs"]} for m in models]}
+    jtxt = json.dumps(jdata, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    body = (
+        f'<body class="cat-page flip-page">{HEADER}<main id="main" class="fp-main">'
+        '<div class="fp-crumb"><a href="/">홈</a><span>/</span><a href="/#biz">제품</a><span>/</span><span>Flip Pro 전자칠판</span></div>'
+        + pdp + pnav + "".join(secs) + specs + guide + faq + consult + source + "</main>" + FOOTER
+        + '<a class="floating-contact" href="#consult"><span>↗</span><b>상담문의</b></a>' + dialog
+        + f'<script type="application/json" id="fp-data">{jtxt}</script><script>{FLIP_JS.strip()}</script></body></html>'
+    )
+    page = head(c["title"], c["desc"], url, c["image"], "website", ld).replace("</head>", f"<style>{FLIP_CSS.strip()}</style></head>", 1) + body
+    write("flip-pro/index.html", page)
 
 
 # ---------------------------------------------------------------- 사례 데이터
@@ -721,7 +1115,10 @@ def build_llms():
 
 if __name__ == "__main__":
     for slug in CAT_ORDER:
-        build_category(slug)
+        if slug == "flip-pro":
+            build_flip_pro()  # 전용 상세 페이지(사이즈·모델 선택)
+        else:
+            build_category(slug)
     for r in case_rows:
         build_case(r)
     build_case_index()
