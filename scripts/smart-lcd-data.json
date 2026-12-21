@@ -1,0 +1,1761 @@
+{
+ "checked": "2026-12-21",
+ "source": "https://www.samsung.com/sec/business/smart-signage/all-smart-signage/",
+ "samsungCount": 20,
+ "samsungModels": 60,
+ "filters": {
+  "type": [
+   [
+    "standalone",
+    "단독형"
+   ],
+   [
+    "business-tv",
+    "비즈니스TV"
+   ],
+   [
+    "videowall",
+    "비디오월"
+   ],
+   [
+    "outdoor",
+    "실외용"
+   ],
+   [
+    "outdoor-dual",
+    "실외용(창문형)"
+   ],
+   [
+    "electronic-board",
+    "전자칠판"
+   ],
+   [
+    "a-paper",
+    "E Paper"
+   ],
+   [
+    "spatial-signage",
+    "스페이셜 사이니지"
+   ]
+  ],
+  "size": [
+   [
+    "100-cm-under",
+    "100cm 이하"
+   ],
+   [
+    "100-137-cm",
+    "100cm ~ 137cm"
+   ],
+   [
+    "138 - 207-cm",
+    "138cm ~ 207cm"
+   ],
+   [
+    "208-cm-over",
+    "208cm 이상"
+   ]
+  ],
+  "resolution": [
+   [
+    "3840-x-2160",
+    "3840 x 2160"
+   ],
+   [
+    "1920-x-1080",
+    "1920 x 1080"
+   ],
+   [
+    "2560-x-1440",
+    "2560 x 1440"
+   ]
+  ],
+  "brightness": [
+   [
+    "450nits-under",
+    "450nits 미만"
+   ],
+   [
+    "500nits ~ 1000nits",
+    "500nits ~ 1000nits"
+   ],
+   [
+    "1001nits ~ 3000nits",
+    "1001nits ~ 3000nits"
+   ],
+   [
+    "3000nits-over",
+    "3000nits 이상"
+   ]
+  ]
+ },
+ "products": [
+  {
+   "id": "G000184171",
+   "name": "비즈니스TV",
+   "type": "business-tv",
+   "series": "behx-h-series",
+   "usp": [
+    "비즈니스를 위한 맞춤형 TV",
+    "손끝으로 간편하게 콘텐츠 제어",
+    "강력한 4K가 선사하는 현실감 넘치는 화질"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "100-137-cm",
+    "138 - 207-cm",
+    "208-cm-over",
+    "business-tv"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH43BEHHLBFXKR",
+     "cm": "107.9",
+     "inch": 43,
+     "url": "https://www.samsung.com/sec/business/smart-signage/behx-h-series/LH43BEHHLBFXKR/",
+     "res": "4K (3,840 x 2,160)",
+     "bri": "",
+     "hours": "8/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [],
+     "img": [
+      "lh43behhlbfxkr.webp",
+      720,
+      455,
+      "비즈니스TV 정면"
+     ],
+     "specCount": 61
+    },
+    {
+     "model": "LH50BEHHLBFXKR",
+     "cm": "125.7",
+     "inch": 50,
+     "url": "https://www.samsung.com/sec/business/smart-signage/behx-h-series/LH50BEHHLBFXKR/",
+     "res": "4K (3,840 x 2,160)",
+     "bri": "",
+     "hours": "8/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [],
+     "img": [
+      "lh50behhlbfxkr.webp",
+      720,
+      455,
+      "비즈니스TV 정면"
+     ],
+     "specCount": 61
+    },
+    {
+     "model": "LH55BEHHLBFXKR",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/behx-h-series/LH55BEHHLBFXKR/",
+     "res": "4K (3,840 x 2,160)",
+     "bri": "",
+     "hours": "8/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [],
+     "img": [
+      "lh55behhlbfxkr.webp",
+      720,
+      455,
+      "비즈니스TV 정면"
+     ],
+     "specCount": 61
+    },
+    {
+     "model": "LH65BEHHLBFXKR",
+     "cm": "163.9",
+     "inch": 65,
+     "url": "https://www.samsung.com/sec/business/smart-signage/behx-h-series/LH65BEHHLBFXKR/",
+     "res": "4K (3,840 x 2,160)",
+     "bri": "",
+     "hours": "8/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [],
+     "img": [
+      "lh65behhlbfxkr.webp",
+      677,
+      720,
+      "비즈니스TV 우측면 45도"
+     ],
+     "specCount": 61
+    },
+    {
+     "model": "LH75BEHHLBFXKR",
+     "cm": "189.3",
+     "inch": 75,
+     "url": "https://www.samsung.com/sec/business/smart-signage/behx-h-series/LH75BEHHLBFXKR/",
+     "res": "4K (3,840 x 2,160)",
+     "bri": "",
+     "hours": "8/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [],
+     "img": [
+      "lh75behhlbfxkr.webp",
+      720,
+      440,
+      "비즈니스TV 정면"
+     ],
+     "specCount": 61
+    },
+    {
+     "model": "LH85BEHHLBFXKR",
+     "cm": "214.7",
+     "inch": 85,
+     "url": "https://www.samsung.com/sec/business/smart-signage/behx-h-series/LH85BEHHLBFXKR/",
+     "res": "4K (3,840 x 2,160)",
+     "bri": "",
+     "hours": "8/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [],
+     "img": [
+      "lh85behhlbfxkr.webp",
+      720,
+      440,
+      "비즈니스TV 정면"
+     ],
+     "specCount": 61
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000184147",
+   "name": "스페이셜 사이니지",
+   "type": "spatial-signage",
+   "series": "spatial-signage-sm32hx-p",
+   "usp": [
+    "입체적인 브랜드 경험 3D 쇼케이스",
+    "혁신적인 디스플레이 기술이 만드는 현실감",
+    "강렬한 비주얼, 손쉬운 설치 울트라 슬림 디자인"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "100-cm-under",
+    "spatial-signage"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH32SMHPBGCXKR",
+     "cm": "80.1",
+     "inch": 32,
+     "url": "https://www.samsung.com/sec/business/smart-signage/spatial-signage-sm32hx-p/LH32SMHPBGCXKR/",
+     "res": "FHD (1920 x 1080)",
+     "bri": "500 nit",
+     "hours": "24/7",
+     "size": "100-cm-under",
+     "resolution": "1920-x-1080",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh32smhpbgcxkr.webp",
+      425,
+      720,
+      "Spatial signage 세로 정면"
+     ],
+     "specCount": 53
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000184098",
+   "name": "Flip Pro 전자칠판",
+   "type": "electronic-board",
+   "series": "flip-pro-wmfx",
+   "usp": [
+    "자연스럽고 정교한 필기 경험",
+    "향상된 화이트보드 기능",
+    "사용이 편리한 Flip Home"
+   ],
+   "flip": true,
+   "samsungTags": [
+    "138 - 207-cm",
+    "208-cm-over",
+    "electronic-board"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH55WMFWBGCXKR",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/flip-pro-wmfx/LH55WMFWBGCXKR/",
+     "res": "",
+     "bri": "",
+     "hours": "12/7",
+     "size": "138 - 207-cm",
+     "resolution": null,
+     "brightness": [],
+     "img": [
+      "lh55wmfwbgcxkr.webp",
+      720,
+      425,
+      "Flip Pro 전자칠판 55인치 정면"
+     ],
+     "specCount": 23
+    },
+    {
+     "model": "LH65WMFWBGCXKR",
+     "cm": "163.9",
+     "inch": 65,
+     "url": "https://www.samsung.com/sec/business/smart-signage/flip-pro-wmfx/LH65WMFWBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "450 (w/o glass), 300 (w/ glass) nit",
+     "hours": "12/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [],
+     "img": [
+      "lh65wmfwbgcxkr.webp",
+      720,
+      426,
+      "Flip Pro 전자칠판 65인치 정면"
+     ],
+     "specCount": 50
+    },
+    {
+     "model": "LH75WMFWLGCXKR",
+     "cm": "189.3",
+     "inch": 75,
+     "url": "https://www.samsung.com/sec/business/smart-signage/flip-pro-wmfx/LH75WMFWLGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "450 (w/o glass) nit",
+     "hours": "12/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [],
+     "img": [
+      "lh75wmfwlgcxkr.webp",
+      720,
+      427,
+      "Flip Pro 전자칠판 75인치 정면"
+     ],
+     "specCount": 50
+    },
+    {
+     "model": "LH85WMFWLGCXKR",
+     "cm": "214.7",
+     "inch": 85,
+     "url": "https://www.samsung.com/sec/business/smart-signage/flip-pro-wmfx/LH85WMFWLGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "450 (w/o glass) nit",
+     "hours": "12/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [],
+     "img": [
+      "lh85wmfwlgcxkr.webp",
+      720,
+      427,
+      "Flip Pro 전자칠판 85인치 정면"
+     ],
+     "specCount": 50
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000184074",
+   "name": "스페이셜 사이니지",
+   "type": "spatial-signage",
+   "series": "spatial-signage-sm85hx-p",
+   "usp": [
+    "입체적인 브랜드 경험 3D 쇼케이스",
+    "혁신적인 디스플레이 기술이 만드는 현실감",
+    "강렬한 비주얼, 손쉬운 설치 울트라 슬림 디자인"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "208-cm-over",
+    "3840-x-2160",
+    "500nits ~ 1000nits",
+    "spatial-signage"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH85SMHPBGCXKR",
+     "cm": "214.7",
+     "inch": 85,
+     "url": "https://www.samsung.com/sec/business/smart-signage/spatial-signage-sm85hx-p/LH85SMHPBGCXKR/",
+     "res": "4K (3840 x 2160)",
+     "bri": "500 nit",
+     "hours": "24/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh85smhpbgcxkr.webp",
+      412,
+      720,
+      "Spatial signage 정면"
+     ],
+     "specCount": 53
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000184025",
+   "name": "E Paper",
+   "type": "a-paper",
+   "series": "e-paper-lh13emdibgbxkr",
+   "usp": [
+    "컬러 이페이퍼, 유연한 사용성과 효율성을 동시에",
+    "간결한 디자인이 찾은 최상의 미니멀리즘",
+    "비즈니스를 위한 자유로운 이동과 배치"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "a-paper"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH13EMDIBGBXKR",
+     "cm": "33.8",
+     "inch": 13,
+     "url": "https://www.samsung.com/sec/business/smart-signage/e-paper-lh13emdibgbxkr/LH13EMDIBGBXKR/",
+     "res": "1200 x 1600",
+     "bri": "",
+     "hours": "24/7",
+     "size": "100-cm-under",
+     "resolution": null,
+     "brightness": [],
+     "img": [
+      "lh13emdibgbxkr.webp",
+      720,
+      562,
+      "E Paper 정면"
+     ],
+     "specCount": 28
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183989",
+   "name": "E Paper",
+   "type": "a-paper",
+   "series": "e-paper-lh32emdiagbxkr",
+   "usp": [
+    "컬러 이페이퍼, 유연한 사용성과 효율성을 동시에",
+    "간결한 디자인이 찾은 최상의 미니멀리즘",
+    "비즈니스를 위한 자유로운 이동과 배치"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "a-paper"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH32EMDIAGBXKR",
+     "cm": "79.9",
+     "inch": 32,
+     "url": "https://www.samsung.com/sec/business/smart-signage/e-paper-lh32emdiagbxkr/LH32EMDIAGBXKR/",
+     "res": "QHD (2560 x 1440)",
+     "bri": "",
+     "hours": "24/7",
+     "size": "100-cm-under",
+     "resolution": "2560-x-1440",
+     "brightness": [],
+     "img": [
+      "lh32emdiagbxkr.webp",
+      720,
+      418,
+      "E Paper 정면"
+     ],
+     "specCount": 26
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183964",
+   "name": "안드로이드 전자칠판 WAF + 안드로이드 전자칠판 이동식 스탠드",
+   "type": "electronic-board",
+   "series": "package-iwb-waf-lh65wafwlgc-h",
+   "usp": [
+    "편리한 사용을 위한 직관적인 UX",
+    "간편하게 누리는 다양한 Google 서비스",
+    "화면 어디든 자유로운 메모"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "138 - 207-cm",
+    "electronic-board"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH65WAFWLGC-H",
+     "cm": "163.9",
+     "inch": 65,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-iwb-waf-lh65wafwlgc-h/LH65WAFWLGC-H/",
+     "res": "4K (3840 x 2160)",
+     "bri": "400 nit",
+     "hours": "12/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh65wafwlgc-h.webp",
+      720,
+      347,
+      "안드로이드 전자칠판 WAF + 안드로이드 전자칠판 이동식 스탠드 페어이미지"
+     ],
+     "specCount": 51
+    },
+    {
+     "model": "LH75WAFWLGC-H",
+     "cm": "189.3",
+     "inch": 75,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-iwb-waf-lh65wafwlgc-h/LH75WAFWLGC-H/",
+     "res": "4K (3840 x 2160)",
+     "bri": "400 nit",
+     "hours": "12/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh75wafwlgc-h.webp",
+      720,
+      347,
+      "안드로이드 전자칠판 WAF + 안드로이드 전자칠판 이동식 스탠드 페어이미지"
+     ],
+     "specCount": 51
+    },
+    {
+     "model": "LH86WAFWLGC-H",
+     "cm": "217.4",
+     "inch": 86,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-iwb-waf-lh65wafwlgc-h/LH86WAFWLGC-H/",
+     "res": "4K (3840 x 2160)",
+     "bri": "400 nit",
+     "hours": "12/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh86wafwlgc-h.webp",
+      720,
+      347,
+      "안드로이드 전자칠판 WAF + 안드로이드 전자칠판 이동식 스탠드 페어이미지"
+     ],
+     "specCount": 52
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183903",
+   "name": "단독형 UHD B 시리즈 + 단독형 스탠드 (중형)",
+   "type": "standalone",
+   "series": "package-uhd-b-lh43qbcebgc-s",
+   "usp": [
+    "슬림한 디자인과 놀라운 성능",
+    "좋은 공간도 넓게 누리는 세련된 디자인",
+    "세로 모드에서도 완벽한 시청 경험"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "100-137-cm",
+    "138 - 207-cm",
+    "208-cm-over",
+    "standalone"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH43QBCEBGC-S",
+     "cm": "107.9",
+     "inch": 43,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-s/LH43QBCEBGC-S/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh43qbcebgc-s.webp",
+      720,
+      416,
+      "단독형 UHD B 시리즈 + 단독형 스탠드 (중형)"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH50QBCEBGC-S",
+     "cm": "125.7",
+     "inch": 50,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-s/LH50QBCEBGC-S/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh50qbcebgc-s.webp",
+      720,
+      416,
+      "단독형 UHD B 시리즈 + 단독형 스탠드 (중형)"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH55QBCEBGC-S",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-s/LH55QBCEBGC-S/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh55qbcebgc-s.webp",
+      720,
+      416,
+      "단독형 UHD B 시리즈 + 단독형 스탠드 (중형)"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH65QBCEBGC-S",
+     "cm": "163.9",
+     "inch": 65,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-s/LH65QBCEBGC-S/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh65qbcebgc-s.webp",
+      720,
+      417,
+      "단독형 UHD B 시리즈 + 단독형 스탠드 (대형)"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH75QBCEBGC-S",
+     "cm": "189.3",
+     "inch": 75,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-s/LH75QBCEBGC-S/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh75qbcebgc-s.webp",
+      720,
+      417,
+      "단독형 UHD B 시리즈 + 단독형 스탠드 (대형)"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH85QBCEBGC-S",
+     "cm": "214.7",
+     "inch": 85,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-s/LH85QBCEBGC-S/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh85qbcebgc-s.webp",
+      720,
+      417,
+      "단독형 UHD B 시리즈 + 단독형 스탠드 (대형)"
+     ],
+     "specCount": 55
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183904",
+   "name": "단독형 UHD B 시리즈 + 단독형 벽걸이 브라켓",
+   "type": "standalone",
+   "series": "package-uhd-b-lh43qbcebgc-w",
+   "usp": [
+    "슬림한 디자인과 놀라운 성능",
+    "좋은 공간도 넓게 누리는 세련된 디자인",
+    "세로 모드에서도 완벽한 시청 경험"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "100-137-cm",
+    "138 - 207-cm",
+    "208-cm-over",
+    "standalone"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH43QBCEBGC-W",
+     "cm": "107.9",
+     "inch": 43,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-w/LH43QBCEBGC-W/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh43qbcebgc-w.webp",
+      720,
+      416,
+      "단독형 UHD B 시리즈 + 단독형 벽걸이 브라켓"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH50QBCEBGC-W",
+     "cm": "125.7",
+     "inch": 50,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-w/LH50QBCEBGC-W/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh50qbcebgc-w.webp",
+      720,
+      416,
+      "단독형 UHD B 시리즈 + 단독형 벽걸이 브라켓"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH55QBCEBGC-W",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-w/LH55QBCEBGC-W/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh55qbcebgc-w.webp",
+      720,
+      416,
+      "단독형 UHD B 시리즈 + 단독형 벽걸이 브라켓"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH65QBCEBGC-W",
+     "cm": "163.9",
+     "inch": 65,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-w/LH65QBCEBGC-W/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh65qbcebgc-w.webp",
+      720,
+      416,
+      "단독형 UHD B 시리즈 + 단독형 벽걸이 브라켓"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH75QBCEBGC-W",
+     "cm": "189.3",
+     "inch": 75,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-w/LH75QBCEBGC-W/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh75qbcebgc-w.webp",
+      720,
+      416,
+      "단독형 UHD B 시리즈 + 단독형 벽걸이 브라켓"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH85QBCEBGC-W",
+     "cm": "214.7",
+     "inch": 85,
+     "url": "https://www.samsung.com/sec/business/smart-signage/package-uhd-b-lh43qbcebgc-w/LH85QBCEBGC-W/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh85qbcebgc-w.webp",
+      720,
+      416,
+      "단독형 UHD B 시리즈 + 단독형 벽걸이 브라켓"
+     ],
+     "specCount": 55
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183693",
+   "name": "비즈니스TV",
+   "type": "business-tv",
+   "series": "bed-series-98",
+   "usp": [
+    "비즈니스를 위한 맞춤형 TV",
+    "손끝으로 간편하게 콘텐츠 제어",
+    "강력한 4K가 선사하는 현실감 넘치는 화질"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "3840-x-2160",
+    "business-tv"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH98BEDHLBFXKR",
+     "cm": "247.7",
+     "inch": 98,
+     "url": "https://www.samsung.com/sec/business/smart-signage/bed-series-98/LH98BEDHLBFXKR/",
+     "res": "4 K (3,840 x 2,160)",
+     "bri": "",
+     "hours": "16/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [],
+     "img": [
+      "lh98bedhlbfxkr.webp",
+      720,
+      437,
+      "비즈니스 TV BED 시리즈 첫번째 이미지"
+     ],
+     "specCount": 62
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183619",
+   "name": "안드로이드 전자칠판 WAF",
+   "type": "electronic-board",
+   "series": "iwb-waf-series",
+   "usp": [
+    "편리한 사용을 위한 직관적인 UX",
+    "간편하게 누리는 다양한 Google 서비스",
+    "화면 어디든 자유로운 메모"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "138 - 207-cm",
+    "3840-x-2160",
+    "450nits-under",
+    "electronic-board"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH65WAFWLGCXKR",
+     "cm": "163.9",
+     "inch": 65,
+     "url": "https://www.samsung.com/sec/business/smart-signage/iwb-waf-series/LH65WAFWLGCXKR/",
+     "res": "4K (3840 x 2160)",
+     "bri": "400 nit",
+     "hours": "12/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh65wafwlgcxkr.webp",
+      720,
+      435,
+      "안드로이드 전자칠판 WAF 정면"
+     ],
+     "specCount": 51
+    },
+    {
+     "model": "LH75WAFWLGCXKR",
+     "cm": "189.3",
+     "inch": 75,
+     "url": "https://www.samsung.com/sec/business/smart-signage/iwb-waf-series/LH75WAFWLGCXKR/",
+     "res": "4K (3840 x 2160)",
+     "bri": "400 nit",
+     "hours": "12/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh75wafwlgcxkr.webp",
+      720,
+      435,
+      "안드로이드 전자칠판 WAF 정면"
+     ],
+     "specCount": 51
+    },
+    {
+     "model": "LH86WAFWLGCXKR",
+     "cm": "217.4",
+     "inch": 86,
+     "url": "https://www.samsung.com/sec/business/smart-signage/iwb-waf-series/LH86WAFWLGCXKR/",
+     "res": "4K (3840 x 2160)",
+     "bri": "400 nit",
+     "hours": "12/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh86wafwlgcxkr.webp",
+      720,
+      435,
+      "안드로이드 전자칠판 WAF 정면"
+     ],
+     "specCount": 52
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183400",
+   "name": "비디오월 Razor 베젤 0.88mm 시리즈",
+   "type": "videowall",
+   "series": "videowall-vhc-r-series",
+   "usp": [
+    "0.88mm 초슬림 베젤",
+    "178도 광시야각 디스플레이",
+    "눈부심 방지 패널 장착"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "138 - 207-cm",
+    "1920-x-1080",
+    "500nits ~ 1000nits",
+    "videowall"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH55VHCRBGBXKR",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/videowall-vhc-r-series/LH55VHCRBGBXKR/",
+     "res": "1,920 x 1,080",
+     "bri": "MAX 700 nit",
+     "hours": "24/7",
+     "size": "138 - 207-cm",
+     "resolution": "1920-x-1080",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh55vhcrbgbxkr.webp",
+      720,
+      400,
+      "비디오월 Razor 베젤 0.88 mm 시리즈 첫번째 이미지"
+     ],
+     "specCount": 56
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183402",
+   "name": "비디오월 Razor 베젤 0.88mm 시리즈",
+   "type": "videowall",
+   "series": "videowall-vmc-r-series",
+   "usp": [
+    "0.88mm 초슬림 베젤",
+    "직관적인 모바일 캘리브레이션",
+    "다양한 각도에서 정확한 정보 전달"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "138 - 207-cm",
+    "1920-x-1080",
+    "500nits ~ 1000nits",
+    "videowall"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH55VMCRBGBXKR",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/videowall-vmc-r-series/LH55VMCRBGBXKR/",
+     "res": "1,920 x 1,080",
+     "bri": "MAX 500 nit",
+     "hours": "24/7",
+     "size": "138 - 207-cm",
+     "resolution": "1920-x-1080",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh55vmcrbgbxkr.webp",
+      720,
+      400,
+      "비디오월 Razor 베젤 0.88mm 시리즈 첫번째 이미지"
+     ],
+     "specCount": 56
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000183398",
+   "name": "단독형 UHD M 시리즈",
+   "type": "standalone",
+   "series": "qmc-series-98",
+   "usp": [
+    "미세 크리스탈에서 탄생한 순도 높은 컬러",
+    "클립 한번으로 편리한 연결",
+    "전문적인 비즈니스 환경을 위한 도구"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "3840-x-2160",
+    "500nits ~ 1000nits",
+    "standalone"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH98QMCEBGCXKR",
+     "cm": "247.7",
+     "inch": 98,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qmc-series-98/LH98QMCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "500 nit",
+     "hours": "24/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh98qmcebgcxkr.webp",
+      720,
+      410,
+      "단독형 UHD M 시리즈 첫번째 이미지"
+     ],
+     "specCount": 54
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182644",
+   "name": "창문형(단면형) 스마트 사이니지",
+   "type": "outdoor-dual",
+   "series": "LH55OMBEBGBXKR",
+   "usp": [
+    "쇼윈도로 전달되는 생생한 메시지",
+    "다양한 환경에서도 또렷한 화질",
+    "공간을 절약하는 슬림한 디자인"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "138 - 207-cm",
+    "1920-x-1080",
+    "3000nits-over",
+    "outdoor-dual"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH55OMBEBGBXKR",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/LH55OMBEBGBXKR/LH55OMBEBGBXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "3,000 nit",
+     "hours": "24/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "3000nits-over"
+     ],
+     "img": [
+      "lh55ombebgbxkr.webp",
+      720,
+      418,
+      "창문형(단면형) 정면"
+     ],
+     "specCount": 54
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182632",
+   "name": "단독형 UHD B 시리즈",
+   "type": "standalone",
+   "series": "qbc-series",
+   "usp": [
+    "슬림한 디자인과 놀라운 성능",
+    "좋은 공간도 넓게 누리는 세련된 디자인",
+    "세로 모드에서도 완벽한 시청 경험"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "100-137-cm",
+    "138 - 207-cm",
+    "208-cm-over",
+    "3840-x-2160",
+    "450nits-under",
+    "standalone"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH43QBCEBGCXKR",
+     "cm": "107.9",
+     "inch": 43,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qbc-series/LH43QBCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh43qbcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD B 시리즈 정면"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH50QBCEBGCXKR",
+     "cm": "125.7",
+     "inch": 50,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qbc-series/LH50QBCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh50qbcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD B 시리즈 정면"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH55QBCEBGCXKR",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qbc-series/LH55QBCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh55qbcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD B 시리즈 정면"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH65QBCEBGCXKR",
+     "cm": "163.9",
+     "inch": 65,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qbc-series/LH65QBCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh65qbcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD B 시리즈 정면"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH75QBCEBGCXKR",
+     "cm": "189.3",
+     "inch": 75,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qbc-series/LH75QBCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh75qbcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD B 시리즈 정면"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH85QBCEBGCXKR",
+     "cm": "214.7",
+     "inch": 85,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qbc-series/LH85QBCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh85qbcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD B 시리즈 정면"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH98QBCEBGCXKR",
+     "cm": "247.7",
+     "inch": 98,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qbc-series/LH98QBCEBGCXKR/",
+     "res": "4K (3840 x 2160)",
+     "bri": "350 nit",
+     "hours": "16/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh98qbcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD B 시리즈 정면"
+     ],
+     "specCount": 54
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182638",
+   "name": "단독형 UHD H 시리즈",
+   "type": "standalone",
+   "series": "qhc-series",
+   "usp": [
+    "슬림한 디자인과 놀라운 성능",
+    "좋은 공간도 넓게 누리는 세련된 디자인",
+    "어떤 조명 아래에서도 선명한 화질"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "100-137-cm",
+    "138 - 207-cm",
+    "3840-x-2160",
+    "500nits ~ 1000nits",
+    "standalone"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH43QHCEBGCXKR",
+     "cm": "107.9",
+     "inch": 43,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qhc-series/LH43QHCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "700 nit",
+     "hours": "24/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh43qhcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD H 시리즈 정면"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH50QHCEBGCXKR",
+     "cm": "125.7",
+     "inch": 50,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qhc-series/LH50QHCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "700 nit",
+     "hours": "24/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh50qhcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD H 시리즈 정면"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH55QHCEBGCXKR",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qhc-series/LH55QHCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "700 nit",
+     "hours": "24/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh55qhcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD H 시리즈 정면"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH65QHCEBGCXKR",
+     "cm": "163.9",
+     "inch": 65,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qhc-series/LH65QHCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "700 nit",
+     "hours": "24/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh65qhcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD H 시리즈 정면"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH75QHCEBGCXKR",
+     "cm": "189.3",
+     "inch": 75,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qhc-series/LH75QHCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "700 nit",
+     "hours": "24/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh75qhcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD H 시리즈 정면"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH115QHFEBGXKR",
+     "cm": "290.7",
+     "inch": 115,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qhc-series/LH115QHFEBGXKR/",
+     "res": "",
+     "bri": "",
+     "hours": "24/7",
+     "size": "208-cm-over",
+     "resolution": null,
+     "brightness": [],
+     "img": [
+      "lh115qhfebgxkr.webp",
+      413,
+      720,
+      "단독형 UHD H 시리즈 290.7cm 세로형 정면"
+     ],
+     "specCount": 23
+    }
+   ],
+   "default": 0
+  },
+  {
+   "id": "G000182628",
+   "name": "단독형 UHD M 시리즈",
+   "type": "standalone",
+   "series": "qmc-series",
+   "usp": [
+    "미세 크리스탈에서 탄생한 순도 높은 컬러",
+    "클립 한번으로 편리한 연결",
+    "전문적인 비즈니스 환경을 위한 도구"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "100-137-cm",
+    "100-cm-under",
+    "138 - 207-cm",
+    "208-cm-over",
+    "3840-x-2160",
+    "500nits ~ 1000nits",
+    "standalone"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH32QMCEBGCXKR",
+     "cm": "80.1",
+     "inch": 32,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qmc-series/LH32QMCEBGCXKR/",
+     "res": "1,920 x 1,080",
+     "bri": "400 nit",
+     "hours": "24/7",
+     "size": "100-cm-under",
+     "resolution": "1920-x-1080",
+     "brightness": [
+      "450nits-under"
+     ],
+     "img": [
+      "lh32qmcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD M 시리즈 80.1 cm 정면"
+     ],
+     "specCount": 54
+    },
+    {
+     "model": "LH43QMCEBGCXKR",
+     "cm": "107.9",
+     "inch": 43,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qmc-series/LH43QMCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "500 nit",
+     "hours": "24/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh43qmcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD M 시리즈 정면"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH50QMCEBGCXKR",
+     "cm": "125.7",
+     "inch": 50,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qmc-series/LH50QMCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "500 nit",
+     "hours": "24/7",
+     "size": "100-137-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh50qmcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD M 시리즈 정면"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH55QMCEBGCXKR",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qmc-series/LH55QMCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "500 nit",
+     "hours": "24/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh55qmcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD M 시리즈 정면"
+     ],
+     "specCount": 56
+    },
+    {
+     "model": "LH65QMCEBGCXKR",
+     "cm": "163.9",
+     "inch": 65,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qmc-series/LH65QMCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "500 nit",
+     "hours": "24/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh65qmcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD M 시리즈 정면"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH75QMCEBGCXKR",
+     "cm": "189.3",
+     "inch": 75,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qmc-series/LH75QMCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "500 nit",
+     "hours": "24/7",
+     "size": "138 - 207-cm",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh75qmcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD M 시리즈 정면"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH85QMCEBGCXKR",
+     "cm": "214.7",
+     "inch": 85,
+     "url": "https://www.samsung.com/sec/business/smart-signage/qmc-series/LH85QMCEBGCXKR/",
+     "res": "3,840 x 2,160",
+     "bri": "500 nit",
+     "hours": "24/7",
+     "size": "208-cm-over",
+     "resolution": "3840-x-2160",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh85qmcebgcxkr.webp",
+      720,
+      412,
+      "단독형 UHD M 시리즈 정면"
+     ],
+     "specCount": 55
+    }
+   ],
+   "default": 3
+  },
+  {
+   "id": "G000181579",
+   "name": "비디오월 Ultra 베젤 3.5 mm 시리즈",
+   "type": "videowall",
+   "series": "videowall-vmb-u-series",
+   "usp": [
+    "3.5 mm 베젤 적용",
+    "69.9 mm 두께의 슬림 디자인",
+    "IP5X 등급 방진 기능"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "100-137-cm",
+    "138 - 207-cm",
+    "1920-x-1080",
+    "500nits ~ 1000nits",
+    "videowall"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH55VMBUBGBXKR",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/videowall-vmb-u-series/LH55VMBUBGBXKR/",
+     "res": "1,920 x 1,080",
+     "bri": "MAX 500 nit",
+     "hours": "24/7",
+     "size": "138 - 207-cm",
+     "resolution": "1920-x-1080",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh55vmbubgbxkr.webp",
+      720,
+      407,
+      "제품 정면"
+     ],
+     "specCount": 55
+    },
+    {
+     "model": "LH46VMBUBGBXKR",
+     "cm": "116.8",
+     "inch": 46,
+     "url": "https://www.samsung.com/sec/business/smart-signage/videowall-vmb-u-series/LH46VMBUBGBXKR/",
+     "res": "FHD (1920 x 1080)",
+     "bri": "MAX 500 nit",
+     "hours": "24/7",
+     "size": "100-137-cm",
+     "resolution": "1920-x-1080",
+     "brightness": [
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh46vmbubgbxkr.webp",
+      720,
+      407,
+      "비디오월 Ultra 베젤 3.5 mm 시리즈 정면"
+     ],
+     "specCount": 55
+    }
+   ],
+   "default": 1
+  },
+  {
+   "id": "G000181134",
+   "name": "창문형(양면형) 스마트 사이니지",
+   "type": "outdoor-dual",
+   "series": "om-d-series",
+   "usp": [
+    "생동감 넘치는 듀얼 스크린",
+    "슬림하고 유연한 디자인",
+    "먼지와 햇빛에 뛰어난 내구성"
+   ],
+   "flip": false,
+   "samsungTags": [
+    "138 - 207-cm",
+    "1920-x-1080",
+    "3000nits-over",
+    "500nits ~ 1000nits",
+    "outdoor-dual"
+   ],
+   "saleStatCd": "17",
+   "models": [
+    {
+     "model": "LH55OMNDSGBXKR",
+     "cm": "138.7",
+     "inch": 55,
+     "url": "https://www.samsung.com/sec/business/smart-signage/om-d-series/LH55OMNDSGBXKR/",
+     "res": "1,920 x 1,080",
+     "bri": "Outdoor 3,000 / Indoor 1,000 nit",
+     "hours": "",
+     "size": "138 - 207-cm",
+     "resolution": "1920-x-1080",
+     "brightness": [
+      "3000nits-over",
+      "500nits ~ 1000nits"
+     ],
+     "img": [
+      "lh55omndsgbxkr.webp",
+      400,
+      720,
+      "창문형(양면형) 정면"
+     ],
+     "specCount": 48
+    }
+   ],
+   "default": 0
+  }
+ ]
+}

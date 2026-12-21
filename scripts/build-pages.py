@@ -44,7 +44,7 @@ BUSINESS = json.loads(m.group(1))  # 메인 페이지의 회사 정보와 같은
 PRODUCT_LABEL = {
     "system-aircon": "시스템에어컨",
     "led-display": "LED 전광판",
-    "signage": "LCD 사이니지·비디오월",
+    "signage": "스마트 LCD 사이니지",
     "signage-solution": "사이니지 솔루션(VXT)",
     "appliances": "기업용 가전·TV",
     "flip-pro": "Flip Pro 전자칠판",
@@ -54,7 +54,7 @@ PRODUCT_LABEL = {
 PRODUCT_URL = {
     "system-aircon": "/system-aircon/",
     "led-display": "/led-display/",
-    "signage": "/signage/",
+    "signage": "/smart-lcd-signage/",  # 메뉴·사례 링크는 전 제품 목록으로. 설계·시공 안내는 /signage/
     "signage-solution": "/signage-solution/",
     "appliances": "/appliances/",
     "flip-pro": "/flip-pro/",
@@ -154,12 +154,12 @@ CATS = {
         ],
     },
     "signage": {
-        "title": "구미 디지털 사이니지·비디오월 설계·시공 | 유승토탈솔루션",
-        "h1": "구미 디지털 사이니지·비디오월 설계·시공",
-        "eyebrow": "LCD SIGNAGE & VIDEO WALL",
-        "service": "디지털 사이니지·비디오월 설계·시공",
-        "serviceType": "LCD 사이니지 및 비디오월 설계 설치",
-        "desc": "구미시청·보건소·대학·병원 등 구미·경북 현장의 삼성 LCD 사이니지·비디오월·DID 설계·설치. 안내용 화면부터 상황실 비디오월까지 (주)유승토탈솔루션이 시공합니다.",
+        "title": "구미 스마트 LCD 사이니지 설계·시공 | 유승토탈솔루션",
+        "h1": "구미 스마트 LCD 사이니지 설계·시공",
+        "eyebrow": "SMART LCD SIGNAGE",
+        "service": "스마트 LCD 사이니지 설계·시공",
+        "serviceType": "스마트 LCD 사이니지 및 비디오월 설계 설치",
+        "desc": "구미시청·보건소·대학·병원 등 구미·경북 현장의 삼성 스마트 LCD 사이니지·비디오월·DID 설계·설치. 안내용 화면부터 상황실 비디오월까지 (주)유승토탈솔루션이 시공합니다.",
         "lead": [
             "안내·홍보용 LCD 사이니지(DID)와 여러 화면을 이은 비디오월을 설계하고 설치합니다.",
             "경북 구미시를 중심으로 경상북도와 전국 현장까지 시공합니다.",
@@ -850,6 +850,278 @@ def build_flip_pro():
     write("flip-pro/index.html", page)
 
 
+# ---------------------------------------------------------------- 스마트 LCD 사이니지 전 제품 목록
+# 삼성 스마트 사이니지 전체 목록(all-smart-signage)의 제품·모델을 하나도 빼지 않고 싣는다.
+# 필터 항목 이름은 삼성 화면 그대로, cm 옆에는 항상 삼성 모델명의 인치를 함께 적는다. 가격 없음.
+SMART = load("scripts/smart-lcd-data.json")
+SMART_COUNT = len(SMART["products"])
+SMART_DIR = "assets/smart-lcd"
+SMART_CSS = """
+.sl-page [hidden]{display:none!important}
+.sl-main{color:#121820;letter-spacing:-.025em;background:#fff}
+.sl-main h1,.sl-main h2,.sl-main h3,.sl-main p{margin:0}
+.sl-wrap{width:calc(100% - 112px);max-width:1440px;margin-inline:auto}
+.sl-crumb{display:flex;gap:10px;font-size:12px;color:#c9d4e3;margin-bottom:26px}
+.sl-crumb a{color:#fff;display:inline-block;min-width:50px;text-align:center;padding:15px 8px;margin:-15px -8px}
+.sl-hero{position:relative;overflow:hidden;background:#13284b;color:#fff}
+.sl-hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#13284b 0,#13284bf2 38%,#13284b66 70%,#13284b33),var(--sl-hero) center/cover no-repeat;z-index:0}
+.sl-hero .sl-wrap{position:relative;z-index:1;padding:40px 0 56px;min-height:300px;display:flex;flex-direction:column;justify-content:center}
+.sl-eyebrow{font-size:12px;letter-spacing:.16em;font-weight:700;color:#a9bfdc}
+.sl-hero h1{font-size:clamp(30px,3.4vw,46px);font-weight:760;letter-spacing:-.05em;line-height:1.2;margin-top:12px}
+.sl-hero p.sl-lead{max-width:620px;margin-top:16px;font-size:16px;line-height:1.75;color:#dbe4f0}
+.sl-hero-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.sl-hero-links a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1px solid #ffffff73;border-radius:100px;font-size:14px;font-weight:650;color:#fff}
+.sl-hero-links a:first-child{background:#fff;color:#13284b;border-color:#fff}
+.sl-body{display:grid;grid-template-columns:264px minmax(0,1fr);gap:40px;padding:40px 0 72px}
+.sl-filter{position:sticky;top:100px;align-self:start;max-height:calc(100vh - 120px);overflow:auto;padding-right:6px}
+.sl-filter-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:2px solid #121820}
+.sl-filter-head h2{font-size:18px;font-weight:750}
+.sl-reset{border:0;background:none;font:inherit;font-size:13px;color:#4d5864;text-decoration:underline;min-height:48px;min-width:48px;padding:0 4px;cursor:pointer}
+.sl-group{border:0;margin:0;padding:16px 0 12px;border-bottom:1px solid #e3e7ec;min-width:0}
+.sl-group legend{font-size:15px;font-weight:720;padding:0;margin-bottom:6px;float:left;width:100%}
+.sl-group legend+*{clear:both}
+.sl-opt{display:flex;align-items:center;gap:10px;min-height:48px;font-size:14px;line-height:1.35;color:#2c3640;cursor:pointer}
+.sl-opt input{width:20px;height:20px;margin:0;flex-shrink:0;accent-color:#143f78;cursor:pointer}
+.sl-opt span{flex:1}
+.sl-opt small{color:#8a939c;font-size:12px}
+.sl-opt.is-off{color:#a7afb7;cursor:default}
+.sl-opt.is-off input{cursor:default}
+.sl-filter-foot{display:none}
+.sl-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid #d9dfe5;min-height:50px}
+.sl-count{font-size:15px;color:#4b5560}
+.sl-count b{color:#121820;font-size:17px}
+.sl-open{display:none;align-items:center;gap:8px;min-height:48px;padding:0 20px;border:1px solid #c8d0d8;border-radius:100px;background:#fff;font:inherit;font-size:14px;font-weight:650;color:#121820;cursor:pointer}
+.sl-open b{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:11px;background:#143f78;color:#fff;font-size:12px}
+.sl-active{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.sl-active button{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 16px;border:1px solid #cdd6e0;border-radius:100px;background:#f3f6fa;font:inherit;font-size:13px;color:#1d2d44;cursor:pointer}
+.sl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:22px;margin-top:22px}
+.sl-card{display:flex;flex-direction:column;border:1px solid #e4e8ed;border-radius:18px;padding:18px 18px 20px;background:#fff;min-width:0}
+.sl-photo{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:#f5f6f8;border-radius:12px;padding:22px}
+.sl-photo img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.sl-type{margin-top:16px!important;font-size:12px;font-weight:650;color:#53708f}
+.sl-card h3{font-size:18px;font-weight:720;line-height:1.4;margin-top:4px;letter-spacing:-.04em}
+.sl-model{font-size:13px;color:#6b7580;letter-spacing:.03em;margin-top:4px!important;overflow-wrap:anywhere}
+.sl-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.sl-chips button{min-width:76px;min-height:48px;padding:5px 8px;border:1px solid #d3d9df;border-radius:8px;background:#fff;font:inherit;color:#4f5a65;line-height:1.25;cursor:pointer}
+.sl-chips button b{display:block;font-size:13px;font-weight:650}
+.sl-chips button small{display:block;font-size:11px}
+.sl-chips button[aria-pressed=true]{border:1.5px solid #143f78;color:#132c4e;box-shadow:0 0 0 1px #143f7814}
+.sl-chips button[aria-pressed=true] b{font-weight:760}
+.sl-chips button.is-out{border-style:dashed;color:#a3abb3}
+.sl-facts{margin:14px 0 0;font-size:13px}
+.sl-facts div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-top:1px solid #edf0f3}
+.sl-facts dt{color:#6c7681;flex-shrink:0}
+.sl-facts dd{margin:0;text-align:right;font-weight:600;color:#25313d;overflow-wrap:anywhere}
+.sl-usp{margin:10px 0 0;padding:0;list-style:none;font-size:13px;color:#4f5a65;line-height:1.6}
+.sl-usp li{position:relative;padding-left:12px}
+.sl-usp li:before{content:'';position:absolute;left:0;top:.7em;width:4px;height:4px;border-radius:2px;background:#8fa3ba}
+.sl-actions{display:flex;gap:8px;margin-top:auto;padding-top:18px}
+.sl-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 14px;border-radius:100px;border:1px solid #121820;font-size:14px;font-weight:680;color:#121820;background:#fff;white-space:nowrap}
+.sl-btn.dark{background:#121820;color:#fff}
+.sl-btn:hover{background:#234771;border-color:#234771;color:#fff}
+.sl-empty{padding:60px 20px;text-align:center;color:#55606b;border:1px dashed #cfd6dd;border-radius:16px;margin-top:22px}
+.sl-empty button{margin-top:14px;min-height:48px;padding:0 22px;border-radius:100px;border:1px solid #121820;background:#fff;font:inherit;font-weight:650;cursor:pointer}
+.sl-note{margin-top:30px;font-size:13px;line-height:1.85;color:#5c6670}
+.sl-guide{background:#f4f6f8;padding:56px 0}
+.sl-guide-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
+.sl-guide h2{font-size:clamp(24px,2.4vw,32px);font-weight:750;letter-spacing:-.05em;line-height:1.3}
+.sl-guide p{margin-top:12px!important;color:#56616c;line-height:1.8}
+.sl-guide-actions{display:flex;flex-wrap:wrap;gap:10px;flex-shrink:0}
+.sl-guide-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:100px;font-weight:680;font-size:15px;border:1px solid #121820}
+.sl-guide-actions a.dark{background:#121820;color:#fff}
+.sl-source{padding:26px 0 30px;font-size:11px;line-height:1.9;color:#7a838d}
+.sl-source a{text-decoration:underline;display:inline-block;padding:15px 0;margin:-15px 0}
+.sl-backdrop{display:none}
+@media(max-width:1100px){.sl-wrap{width:calc(100% - 64px)}.sl-body{grid-template-columns:230px minmax(0,1fr);gap:28px}}
+@media(max-width:1024px){
+.sl-body{display:block;padding-top:24px}
+.sl-open{display:inline-flex}
+.sl-filter{position:fixed;top:0;bottom:auto;left:0;height:100vh;height:100dvh;z-index:120;width:min(88vw,380px);max-height:none;background:#fff;padding:0;display:flex;flex-direction:column;transform:translateX(-102%);transition:transform .25s ease;box-shadow:0 0 40px #0003;visibility:hidden}
+.sl-filter.is-open{transform:none;visibility:visible}
+.sl-filter-head{padding:8px 8px 8px 20px;border-bottom:1px solid #e1e6eb}
+.sl-close{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:0;background:none;font-size:26px;line-height:1;cursor:pointer;color:#121820}
+.sl-groups{flex:1;overflow:auto;padding:0 20px}
+.sl-filter-foot{display:flex;gap:8px;padding:12px 20px calc(12px + env(safe-area-inset-bottom));border-top:1px solid #e1e6eb}
+.sl-filter-foot button{flex:1;min-height:50px;border-radius:100px;font:inherit;font-weight:680;font-size:15px;cursor:pointer;border:1px solid #121820;background:#fff}
+.sl-filter-foot .sl-apply{background:#121820;color:#fff;flex:2}
+.sl-backdrop{position:fixed;inset:0;z-index:110;background:#0d1622a6}
+.sl-backdrop.is-open{display:block}
+html.sl-lock{overflow:hidden}
+}
+@media(min-width:1025px){.sl-close{display:none}}
+@media(max-width:700px){.sl-wrap{width:calc(100% - 32px)}.sl-hero .sl-wrap{padding:24px 0 34px;min-height:0}.sl-hero:before{background:linear-gradient(180deg,#13284bf5 0,#13284be6 60%,#13284bb3),var(--sl-hero) 70% center/cover no-repeat}.sl-crumb{margin-bottom:16px}.sl-hero p.sl-lead{font-size:14px}.sl-hero-links a{flex:1;justify-content:center;padding:0 14px}.sl-grid{gap:14px}.sl-card{padding:14px 14px 16px}.sl-guide{padding:44px 0}.sl-guide-inner{flex-direction:column;align-items:flex-start;gap:22px}.sl-guide-actions{width:100%}.sl-guide-actions a{flex:1}}
+@media(prefers-reduced-motion:reduce){.sl-filter{transition:none}}
+"""
+
+SMART_JS = r"""
+(function(){'use strict';
+var D=JSON.parse(document.getElementById('sl-data').textContent),P=D.products,G=['type','size','resolution','brightness'];
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var state={type:[],size:[],resolution:[],brightness:[]},sel={};
+function okModel(p,m,st){st=st||state;
+ if(st.type.length&&st.type.indexOf(p.type)<0)return false;
+ if(st.size.length&&st.size.indexOf(m.size)<0)return false;
+ if(st.resolution.length&&st.resolution.indexOf(m.resolution)<0)return false;
+ if(st.brightness.length&&!m.brightness.some(function(b){return st.brightness.indexOf(b)>-1}))return false;return true}
+function okProduct(p,st){return p.models.some(function(m){return okModel(p,m,st)})}
+function setModel(card,p,i){var m=p.models[i];sel[p.id]=i;
+ var img=$('.sl-photo img',card);img.src='/assets/smart-lcd/'+m.img[0];img.width=m.img[1];img.height=m.img[2];img.alt=p.name+' '+m.model+' '+m.img[3].replace(p.name,'').trim();
+ $('.sl-model',card).textContent=m.model;
+ $$('[data-f]',card).forEach(function(dd){var k=dd.getAttribute('data-f'),v=k==='size'?m.cm+'cm ('+m.inch+'인치)':m[k];dd.textContent=v||'—';dd.parentNode.hidden=!v});
+ $$('.sl-chips button',card).forEach(function(b,j){b.setAttribute('aria-pressed',String(j===i))});
+ var f=$('.sl-flip',card);if(f)f.href='/flip-pro/?model='+m.model}
+function render(){var n=0,act=0;
+ P.forEach(function(p){var card=document.getElementById('p-'+p.id),on=okProduct(p);card.hidden=!on;if(!on)return;n++;
+  var cur=sel[p.id];if(!okModel(p,p.models[cur])){for(var i=0;i<p.models.length;i++)if(okModel(p,p.models[i])){setModel(card,p,i);break}}
+  $$('.sl-chips button',card).forEach(function(b,j){b.classList.toggle('is-out',!okModel(p,p.models[j]))})});
+ $('#sl-count').textContent=n;$('#sl-apply-count').textContent=n;$('#sl-empty').hidden=n>0;
+ G.forEach(function(g){act+=state[g].length;$$('input[name="'+g+'"]').forEach(function(inp){var st={};G.forEach(function(k){st[k]=k===g?[inp.value]:state[k]});
+  var c=P.filter(function(p){return okProduct(p,st)}).length,lab=inp.closest('label');$('small',lab).textContent='('+c+')';
+  var off=c===0&&!inp.checked;inp.disabled=off;lab.classList.toggle('is-off',off)})});
+ var badge=$('#sl-open-count');badge.textContent=act;badge.hidden=!act;
+ $('#sl-active').innerHTML=G.map(function(g){return state[g].map(function(v){var l=$('input[name="'+g+'"][value="'+CSS.escape(v)+'"]').closest('label').querySelector('span').textContent;return '<button type="button" data-g="'+g+'" data-v="'+v.replace(/"/g,'&quot;')+'" aria-label="'+l.replace(/"/g,'&quot;')+' 필터 해제">'+l.replace(/</g,'&lt;')+' <span aria-hidden="true">×</span></button>'}).join('')}).join('')}
+$$('.sl-groups input').forEach(function(inp){inp.addEventListener('change',function(){var a=state[inp.name],i=a.indexOf(inp.value);if(inp.checked&&i<0)a.push(inp.value);if(!inp.checked&&i>-1)a.splice(i,1);render()})});
+function reset(){G.forEach(function(g){state[g]=[]});$$('.sl-groups input').forEach(function(i){i.checked=false});render()}
+$$('[data-reset]').forEach(function(b){b.addEventListener('click',reset)});
+$('#sl-active').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var inp=$('input[name="'+b.getAttribute('data-g')+'"][value="'+CSS.escape(b.getAttribute('data-v'))+'"]');inp.checked=false;inp.dispatchEvent(new Event('change'))});
+P.forEach(function(p){var card=document.getElementById('p-'+p.id);sel[p.id]=p['default'];$$('.sl-chips button',card).forEach(function(b,j){b.addEventListener('click',function(){setModel(card,p,j)})})});
+var panel=$('#sl-filter'),bd=$('#sl-backdrop'),opener=$('#sl-open'),mq=window.matchMedia('(max-width:1024px)');
+function openF(){panel.classList.add('is-open');bd.classList.add('is-open');document.documentElement.classList.add('sl-lock');panel.setAttribute('role','dialog');panel.setAttribute('aria-modal','true');opener.setAttribute('aria-expanded','true');setTimeout(function(){$('.sl-close',panel).focus()},50)}
+function closeF(){if(!panel.classList.contains('is-open'))return;panel.classList.remove('is-open');bd.classList.remove('is-open');document.documentElement.classList.remove('sl-lock');panel.removeAttribute('role');panel.removeAttribute('aria-modal');opener.setAttribute('aria-expanded','false');opener.focus({preventScroll:true})}
+opener.addEventListener('click',openF);bd.addEventListener('click',closeF);$$('[data-close]').forEach(function(b){b.addEventListener('click',closeF)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeF();if(e.key==='Tab'&&panel.classList.contains('is-open')){var f=$$('button,input:not([disabled])',panel).filter(function(x){return x.offsetParent!==null});if(!f.length)return;var a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+(mq.addEventListener?mq.addEventListener('change',function(){if(!mq.matches)closeF()}):0);
+render();
+})();
+"""
+
+
+def smart_cm(m):
+    return f'{m["cm"]}cm ({m["inch"]}인치)'
+
+
+def build_smart_lcd():
+    d = SMART
+    prods = d["products"]
+    url = f"{SITE}/smart-lcd-signage/"
+    nmodel = sum(len(p["models"]) for p in prods)
+    assert nmodel == d["samsungModels"] and len(prods) == d["samsungCount"]
+    for p in prods:
+        for m in p["models"]:
+            assert os.path.exists(f'{SMART_DIR}/{m["img"][0]}'), m["img"][0]
+    F = d["filters"]
+    type_label = dict(F["type"])
+    # 사이즈 필터: 삼성 구간 이름 + 그 구간에 든 삼성 모델의 인치(모델명 기준, 계산·반올림 없음)
+    inches = {v: sorted({m["inch"] for p in prods for m in p["models"] if m["size"] == v}) for v, _ in F["size"]}
+
+    def opt_label(g, v, lab):
+        if g == "size" and inches.get(v):
+            return f'{lab} ({"·".join(str(i) for i in inches[v])}인치)'
+        return lab
+
+    def count(g, v):
+        if g == "type":
+            return sum(1 for p in prods if p["type"] == v)
+        key = {"size": "size", "resolution": "resolution", "brightness": "brightness"}[g]
+        return sum(1 for p in prods if any((v in m[key]) if g == "brightness" else m[key] == v for m in p["models"]))
+
+    titles = {"type": "유형", "size": "사이즈", "resolution": "해상도", "brightness": "밝기"}
+    groups = "".join(
+        f'<fieldset class="sl-group"><legend>{titles[g]}</legend>'
+        + "".join(
+            f'<label class="sl-opt{" is-off" if count(g, v) == 0 else ""}"><input type="checkbox" name="{g}" value="{esc(v, quote=True)}"{" disabled" if count(g, v) == 0 else ""}>'
+            f'<span>{esc(opt_label(g, v, lab))}</span><small>({count(g, v)})</small></label>'
+            for v, lab in F[g]
+        ) + "</fieldset>"
+        for g in ("type", "size", "resolution", "brightness")
+    )
+    filt = (
+        '<aside class="sl-filter" id="sl-filter" aria-label="제품 필터"><div class="sl-filter-head"><h2>필터</h2>'
+        '<button type="button" class="sl-reset" data-reset>초기화</button><button type="button" class="sl-close" data-close aria-label="필터 닫기">×</button></div>'
+        f'<div class="sl-groups">{groups}</div>'
+        '<div class="sl-filter-foot"><button type="button" data-reset>초기화</button><button type="button" class="sl-apply" data-close><span id="sl-apply-count">'
+        f'{len(prods)}</span>개 제품 보기</button></div></aside>'
+    )
+
+    def card(p):
+        m = p["models"][p["default"]]
+        chips = "".join(
+            f'<button type="button" aria-pressed="{"true" if i == p["default"] else "false"}" aria-label="{esc(smart_cm(x), quote=True)} · {x["model"]}">'
+            f'<b>{x["cm"]}cm</b><small>({x["inch"]}인치)</small></button>'
+            for i, x in enumerate(p["models"])
+        )
+        facts = [("화면 크기", "size", smart_cm(m)), ("해상도", "res", m["res"]), ("밝기", "bri", m["bri"]), ("사용 시간", "hours", m["hours"])]
+        fl = "".join(f'<div{"" if v else " hidden"}><dt>{t}</dt><dd data-f="{k}">{esc(v or "—")}</dd></div>' for t, k, v in facts)
+        usp = "".join(f"<li>{esc(u)}</li>" for u in p["usp"])
+        acts = (f'<a class="sl-btn dark sl-flip" href="/flip-pro/?model={m["model"]}">자세히 보기</a>' if p["flip"] else "") + '<a class="sl-btn" href="/#contact">상담하기</a>'
+        alt = f'{p["name"]} {m["model"]} ' + m["img"][3].replace(p["name"], "").strip()
+        return (
+            f'<article class="sl-card" id="p-{p["id"]}"><div class="sl-photo"><img src="/{SMART_DIR}/{m["img"][0]}" alt="{esc(alt.strip(), quote=True)}" width="{m["img"][1]}" height="{m["img"][2]}" loading="lazy" decoding="async"></div>'
+            f'<p class="sl-type">{esc(type_label[p["type"]])}</p><h3>{esc(p["name"])}</h3><p class="sl-model">{m["model"]}</p>'
+            f'<div class="sl-chips" role="group" aria-label="{esc(p["name"], quote=True)} 사이즈 선택">{chips}</div>'
+            f'<dl class="sl-facts">{fl}</dl>' + (f'<ul class="sl-usp">{usp}</ul>' if usp else "")
+            + f'<div class="sl-actions">{acts}</div></article>'
+        )
+
+    cards = "".join(card(p) for p in prods)
+    hero_img = "/assets/hero/lcd.webp"
+    hero = (
+        f'<section class="sl-hero" style="--sl-hero:url({hero_img})"><div class="sl-wrap">'
+        '<p class="sl-crumb"><a href="/">홈</a><span>/</span><a href="/#biz">제품</a><span>/</span><span>스마트 LCD 사이니지</span></p>'
+        '<p class="sl-eyebrow">SMART LCD SIGNAGE</p><h1>스마트 LCD 사이니지</h1>'
+        f'<p class="sl-lead">삼성 스마트 사이니지 전 제품 {len(prods)}종, 사이즈별 {nmodel}개 모델을 한곳에 모았습니다. 유형·사이즈·해상도·밝기로 골라 보고, 설치 공간에 맞는 모델은 상담으로 함께 정하세요.</p>'
+        '<div class="sl-hero-links"><a href="#sl-list">전체 제품 보기</a><a href="/signage/">설계·시공 안내</a><a href="/cases/#signage">시공사례</a></div></div></section>'
+    )
+    listing = (
+        f'<div class="sl-wrap sl-body" id="sl-list">{filt}<div class="sl-backdrop" id="sl-backdrop"></div><div class="sl-results">'
+        f'<div class="sl-bar"><p class="sl-count" aria-live="polite">총 <b id="sl-count">{len(prods)}</b>개 제품</p>'
+        '<button type="button" class="sl-open" id="sl-open" aria-controls="sl-filter" aria-expanded="false">필터 <b id="sl-open-count" hidden>0</b></button></div>'
+        '<div class="sl-active" id="sl-active"></div>'
+        f'<div class="sl-grid">{cards}</div>'
+        '<div class="sl-empty" id="sl-empty" hidden><p>선택한 조건에 맞는 제품이 없습니다.</p><button type="button" data-reset>필터 초기화</button></div>'
+        '<p class="sl-note">사이즈 버튼을 누르면 카드의 모델명·이미지·사양이 그 사이즈로 바뀝니다. cm 옆의 인치는 삼성 모델명 기준입니다. '
+        '상담하기를 누르면 도입 상담 폼으로 이동합니다. 문의 내용에 카드의 모델명을 적어 주시면 더 빠르게 안내해 드립니다.</p></div></div>'
+    )
+    guide = (
+        '<section class="sl-guide"><div class="sl-wrap sl-guide-inner"><div><p class="sl-eyebrow" style="color:#5f7897">INSTALLATION</p>'
+        '<h2>제품 선택부터 설치까지 함께합니다</h2><p>설치 공간의 크기와 밝기, 보는 거리를 확인한 뒤 알맞은 유형과 사이즈를 안내합니다.</p></div>'
+        '<div class="sl-guide-actions"><a class="dark" href="/#contact">도입 상담</a><a href="/signage/">설계·시공 안내 보기</a></div></div></section>'
+    )
+    source = (
+        f'<div class="sl-wrap sl-source"><p>제품 목록·이름·모델명·사양·이미지 출처: <a href="{d["source"]}" target="_blank" rel="noopener">삼성전자 스마트 사이니지 전체 제품</a> 및 각 모델 제품 페이지. 확인일: {d["checked"]}. '
+        '삼성전자 목록에 있는 품절 제품도 모두 포함했습니다. 공식 이미지는 제품 이해를 위한 자료이며 자사 시공실적이 아닙니다. 제품 외관·사양은 변경될 수 있습니다.</p></div>'
+    )
+    jdata = {"products": [
+        {"id": p["id"], "name": p["name"], "type": p["type"], "default": p["default"], "models": [
+            {k: m[k] for k in ("model", "cm", "inch", "res", "bri", "hours", "size", "resolution", "brightness", "img")} for m in p["models"]]}
+        for p in prods]}
+    jtxt = json.dumps(jdata, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    title = f"삼성 스마트 LCD 사이니지 전 제품 {len(prods)}종 | 유승토탈솔루션"
+    desc = (f"삼성 스마트 LCD 사이니지 전 제품 {len(prods)}종·{nmodel}개 모델. 단독형, 비즈니스TV, 비디오월, 실외용(창문형), 전자칠판, E Paper, "
+            f"스페이셜 사이니지를 유형·사이즈(cm·인치)·해상도·밝기로 찾아보세요. 도입 상담 (주)유승토탈솔루션 {PHONE}.")
+    org = {k: v for k, v in BUSINESS.items() if k not in ("address",)}
+    ld = [
+        org,
+        {"@context": "https://schema.org", "@type": "CollectionPage", "@id": url + "#page", "url": url, "name": title, "description": desc,
+         "publisher": {"@id": BUSINESS["@id"]},
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(prods), "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "item": {
+                 "@type": "ProductGroup", "name": p["name"], "brand": {"@type": "Brand", "name": "Samsung"}, "variesBy": "https://schema.org/size",
+                 "image": f'{SITE}/{SMART_DIR}/{p["models"][p["default"]]["img"][0]}',
+                 "hasVariant": [{"@type": "Product", "name": f'{p["name"]} {m["model"]}', "sku": m["model"], "model": m["model"], "size": smart_cm(m)} for m in p["models"]]}}
+             for i, p in enumerate(prods)]}},
+        breadcrumb_ld([("홈", "/"), (PRODUCT_LABEL["signage"], "/smart-lcd-signage/")]),
+    ]
+    body = (
+        f'<body class="cat-page sl-page">{HEADER}<main id="main" class="sl-main">' + hero + listing + guide + source + "</main>" + FOOTER
+        + '<a class="floating-contact" href="/#contact"><span>↗</span><b>상담문의</b></a>'
+        + f'<script type="application/json" id="sl-data">{jtxt}</script><script>{SMART_JS.strip()}</script></body></html>'
+    )
+    page = head(title, desc, url, f'{SMART_DIR}/{prods[0]["models"][prods[0]["default"]]["img"][0]}', "website", ld).replace(
+        "</head>", f"<style>{SMART_CSS.strip()}</style></head>", 1) + body
+    write("smart-lcd-signage/index.html", page)
+
+
 # ---------------------------------------------------------------- 사례 데이터
 img_dims = {}
 try:
@@ -992,6 +1264,8 @@ def build_category(slug):
             u, note = c["source"]
             src_note = f'<p class="cat-intro cat-more">{esc(note)} <a class="text-link" href="{u}" target="_blank" rel="noopener">삼성전자 제품 페이지 ↗</a></p>'
         spec_block = f'<section class="cat-section" id="spec"><h2>{esc(c["spec_title"])}</h2><dl class="case-facts">{rows}</dl>{src_note}</section>'
+    if slug == "signage":  # 전 제품 목록 페이지로 이어지는 링크
+        gallery += f'<p class="cat-more"><a class="text-link" href="/smart-lcd-signage/">스마트 LCD 사이니지 전체 제품 {SMART_COUNT}종 보기 →</a></p>'
     steps = "".join(f"<article><span>{i + 1:02d}</span><h3>{esc(n)}</h3><p>{esc(d)}</p></article>" for i, (n, d) in enumerate(c["process"]))
     body = (
         f'<body class="cat-page">{HEADER}<main id="main" class="detail-main"><div class="wrap">'
@@ -1094,7 +1368,7 @@ def build_case_index():
 
 # ---------------------------------------------------------------- sitemap / llms.txt
 def build_sitemap():
-    urls = [("/", "1.0"), ("/ehs.html", "0.7")] + [(f"/{s}/", "0.8") for s in CAT_ORDER] + [("/cases/", "0.7")] + [(f'/cases/{r["id"]}/', "0.6") for r in case_rows]
+    urls = [("/", "1.0"), ("/ehs.html", "0.7")] + [(f"/{s}/", "0.8") for s in CAT_ORDER] + [("/smart-lcd-signage/", "0.8"), ("/cases/", "0.7")] + [(f'/cases/{r["id"]}/', "0.6") for r in case_rows]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{LASTMOD}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
     xml += "</urlset>\n"
@@ -1119,6 +1393,7 @@ if __name__ == "__main__":
             build_flip_pro()  # 전용 상세 페이지(사이즈·모델 선택)
         else:
             build_category(slug)
+    build_smart_lcd()  # 스마트 LCD 사이니지 전 제품 목록(유형·사이즈·해상도·밝기 필터)
     for r in case_rows:
         build_case(r)
     build_case_index()

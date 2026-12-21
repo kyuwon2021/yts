@@ -91,3 +91,10 @@
 !/cases/*/
 /cases/*/*
 !/cases/*/index.html
+!/smart-lcd-signage/
+/smart-lcd-signage/*
+!/smart-lcd-signage/index.html
+!/scripts/smart-lcd-data.json
+!/assets/smart-lcd/
+/assets/smart-lcd/*
+!/assets/smart-lcd/*.webp

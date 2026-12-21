@@ -66,14 +66,14 @@
     },
     {
       "key": "lcd",
-      "eyebrow": "LCD 사이니지·비디오월",
-      "title": "안내 화면부터 상황실까지\nLCD 사이니지·비디오월",
+      "eyebrow": "스마트 LCD 사이니지",
+      "title": "안내 화면부터 상황실까지\n스마트 LCD 사이니지",
       "desc": "로비 안내 화면부터 여러 화면을 이은 비디오월까지.\n공간과 운영 목적에 맞춰 설계하고 설치합니다.",
       "image": "assets/hero/lcd.webp",
       "alt": "대리석 벽면에 설치된 세로형 LCD 사이니지 3대",
-      "label": "LCD 사이니지·비디오월",
-      "link": "signage/",
-      "cta": "자세히 보기",
+      "label": "스마트 LCD 사이니지",
+      "link": "smart-lcd-signage/",
+      "cta": "제품 보기",
       "position": "center",
       "mobilePosition": "58% center",
       "concept": false
@@ -122,8 +122,8 @@
   "products": [
     {
       "key": "lcd",
-      "title": "LCD 사이니지·비디오월",
-      "desc": "안내와 홍보를 위한 디지털 디스플레이",
+      "title": "스마트 LCD 사이니지",
+      "desc": "단독형·비즈니스TV·비디오월·전자칠판 등 전 제품",
       "image": "assets/hero-poster.jpg"
     },
     {
