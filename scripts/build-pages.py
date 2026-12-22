@@ -1402,9 +1402,10 @@ DETAIL_FAMILY = {
     },
     "led": {
         "list": "led-signage", "list_label": "LED 사이니지", "category": "삼성 LED 사이니지",
-        "facts": [("픽셀 피치", "픽셀 피치 (mm)|픽셀 피치"), ("모듈 해상도", "모듈 해상도 (W x H)|모듈 해상도"),
-                  ("캐비닛 해상도", "캐비닛 해상도 (W x H)|캐비닛 해상도"), ("밝기", "최대 밝기 (nit)|밝기 (최대)|밝기"),
-                  ("리프레시 속도", "리프레시 속도 (Hz)|리프레시 속도"), ("캐비닛 크기", "캐비닛 크기 (W x H x D)|캐비닛 크기 (가로x높이x깊이)|캐비닛 크기")],
+        "facts": [("픽셀 피치", "픽셀 피치|Pixel Pitch"), ("LED 구성", "LED 구성 (Pixel Configuration)|Pixel Configuration"),
+                  ("밝기", "밝기|Brightness"), ("명암비", "명암비|Contrast Ratio"), ("리프레시 속도", "리프레시 속도|Refresh Rate"),
+                  ("소비전력 (최대)", "소비전력 (Max)|Power Consumption (Max)"), ("제품 크기 (가로x높이x깊이)", "제품(가로x높이x깊이)"),
+                  ("동작 온도", "동작온도|Working Temperature")],
         "guide_h": "보는 거리에 맞는 픽셀 피치부터,<br>구조물과 화면 조정까지.",
         "guide_p": "설치 벽면의 크기와 구조, 보는 거리를 실측하고<br>알맞은 픽셀 피치와 화면 구성을 함께 정합니다.",
         "process": [
