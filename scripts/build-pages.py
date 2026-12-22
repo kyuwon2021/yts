@@ -1597,14 +1597,36 @@ LED_DIR = "assets/led-signage"
 AIR = load("scripts/system-aircon-data.json")
 AIR_DIR = "assets/system-aircon"
 
+# 대표 지시(2026-12-22): 우리가 취급하지 않는 시스템에어컨 품목은 목록·상세·사이트맵에서 뺀다.
+# 수집 자료(json)는 삼성 원본 그대로 두고(제품·모델 수 확인용), 화면에 내보낼 때만 거른다.
+AIR_DROP_PAGES = {"central", "cold"}  # 중앙공조, 콜드체인 시스템 분류 전체
+AIR_DROP_IDS = {"G500155490", "G500135091", "G500124803"}  # GHP, 바닥상치형, DVM S GEO/WATER
+AIR_DROP_OPTS = {("dvms1", "dvm-s-geo-water"), ("dvms1", "ghp"), ("dvms2", "floor")}  # 위 제품에만 걸리던 필터 선택지
 
-def samsung_items(d, fam):
-    """삼성 목록 자료 -> build_list 제품·필터. 분류(page)마다 삼성 목록과 제품·모델 수가 같은지 확인한다."""
-    label = {pg["id"]: pg["label"] for pg in d["pages"]}
+
+def air_dropped(p):
+    return p["id"] in AIR_DROP_IDS or any(x in AIR_DROP_PAGES for x in p["pages"])
+
+
+def air_kept(d):
+    """AIR 자료에서 취급하지 않는 품목·분류·필터를 뺀 사본."""
+    pages = [pg for pg in d["pages"] if pg["id"] not in AIR_DROP_PAGES]
+    prods = [p for p in d["products"] if not air_dropped(p)]
+    groups = [{**g, "items": [it for it in g["items"] if (g["id"], it["v"]) not in AIR_DROP_OPTS]}
+              for g in d["groups"] if g["page"] not in AIR_DROP_PAGES]
+    return {**d, "pages": pages, "products": prods, "groups": groups}
+
+
+def samsung_items(d, fam, keep=None):
+    """삼성 목록 자료 -> build_list 제품·필터. 분류(page)마다 삼성 목록과 제품·모델 수가 같은지 확인한다.
+    keep: 확인을 마친 뒤 화면에 내보낼 자료로 바꾸는 함수(취급하지 않는 품목 빼기) 또는 None"""
     for pg in d["pages"]:
         mine = [p for p in d["products"] if pg["id"] in p["pages"]]
         assert len(mine) == pg["samsungCount"] == pg["listCount"], (pg["id"], len(mine), pg["samsungCount"])
         assert sum(len(p["models"]) for p in mine) == pg["samsungModels"], pg["id"]
+    if keep:
+        d = keep(d)
+    label = {pg["id"]: pg["label"] for pg in d["pages"]}
     multi = len(d["pages"]) > 1
     out = []
     for p in d["products"]:
@@ -1625,10 +1647,10 @@ def samsung_items(d, fam):
     return out, groups
 
 
-def samsung_source(d, what):
+def samsung_source(d, what, scope="삼성전자 목록에 있는 품절 제품도 모두 포함했습니다."):
     pages = ", ".join(f'<a href="{pg["url"]}" target="_blank" rel="noopener">{esc(pg["label"])}</a>' for pg in d["pages"] if not pg.get("gnbOnly"))
     return (f'제품 목록·이름·모델명·사양·이미지 출처: 삼성전자 {what} 목록({pages}) 및 각 모델 제품 페이지. 확인일: {d["checked"]}. '
-            '삼성전자 목록에 있는 품절 제품도 모두 포함했습니다. 공식 이미지는 제품 이해를 위한 자료이며 자사 시공실적이 아닙니다. 제품 외관·사양은 변경될 수 있습니다.')
+            f'{scope} 공식 이미지는 제품 이해를 위한 자료이며 자사 시공실적이 아닙니다. 제품 외관·사양은 변경될 수 있습니다.')
 
 
 LIST_NOTE_TAIL = ("사양 값은 삼성전자 제품 페이지 표기 그대로이며, 삼성 사양표에 없는 값은 -로 두었습니다. "
@@ -1656,22 +1678,24 @@ def build_led_signage():
 
 
 def build_system_aircon():
-    items, groups = samsung_items(AIR, "air")
+    items, groups = samsung_items(AIR, "air", air_kept)
+    air = air_kept(AIR)
     nmodel = sum(len(p["models"]) for p in items)
-    names = ", ".join(pg["label"] for pg in AIR["pages"])
+    names = ", ".join(pg["label"] for pg in air["pages"])
     build_list({
         "slug": "system-air-conditioner", "dir": AIR_DIR, "label": "시스템에어컨", "eyebrow": "SYSTEM AIR CONDITIONER",
-        "lead": f"삼성 시스템에어컨 전 제품 {len(items)}종, 용량·유형별 {nmodel}개 모델을 한곳에 모았습니다. 분류를 고르면 삼성전자 목록과 같은 필터로 좁혀 볼 수 있고, 건물에 맞는 구성은 상담으로 함께 정하세요.",
+        "lead": f"유승토탈솔루션이 취급하는 삼성 시스템에어컨 {len(items)}종, 용량·유형별 {nmodel}개 모델을 한곳에 모았습니다. 분류를 고르면 삼성전자 목록과 같은 필터로 좁혀 볼 수 있고, 건물에 맞는 구성은 상담으로 함께 정하세요.",
         "hero_img": "/assets/hero/hvac.webp", "links": [("설계·시공 안내", "/system-aircon/"), ("시공사례", "/cases/#system-aircon")],
-        "groups": groups, "scope": [(pg["id"], pg["label"]) for pg in AIR["pages"]], "products": items,
+        "groups": groups, "scope": [(pg["id"], pg["label"]) for pg in air["pages"]], "products": items,
         "facts": [tuple(x) for x in AIR["facts"]], "chip_label": "옵션 선택",
         "note": "용량·색상·유형 버튼을 누르면 카드의 모델명·이미지·사양이 그 모델로 바뀝니다. 용량은 삼성전자 표기 그대로입니다. "
                 "삼성 목록 두 곳에 함께 실린 제품은 카드 하나로 보여 주고 두 분류에 모두 표시했습니다. " + LIST_NOTE_TAIL,
         "guide": ("냉난방 설계부터 시공까지 함께합니다", "건물 용도와 면적, 배관 경로를 확인한 뒤 알맞은 실내기·실외기 구성과 용량을 안내합니다.",
                   [("도입 상담", "/#contact", True), ("설계·시공 안내 보기", "/system-aircon/", False)]),
-        "source": samsung_source(AIR, "시스템에어컨") + " 솔루션 제품은 삼성전자 시스템에어컨 메뉴의 솔루션 제품 페이지에서 확인했습니다.",
-        "title": f"삼성 시스템에어컨 전 제품 {len(items)}종 | 유승토탈솔루션",
-        "desc": (f"삼성 시스템에어컨 전 제품 {len(items)}종·{nmodel}개 모델. {names}을 삼성 목록과 같은 필터로 찾아보세요. "
+        "source": samsung_source(air, "시스템에어컨", "삼성전자 목록 가운데 당사가 취급하는 품목만 실었고, 그 안의 품절 제품도 포함했습니다.")
+        + " 솔루션 제품은 삼성전자 시스템에어컨 메뉴의 솔루션 제품 페이지에서 확인했습니다.",
+        "title": f"삼성 시스템에어컨 취급 제품 {len(items)}종 | 유승토탈솔루션",
+        "desc": (f"유승토탈솔루션이 취급하는 삼성 시스템에어컨 {len(items)}종·{nmodel}개 모델. {names}을 삼성 목록과 같은 필터로 찾아보세요. "
                  f"도입 상담 (주)유승토탈솔루션 {PHONE}."),
         "varies": None,
     })
@@ -1866,6 +1890,17 @@ for _d in DETAIL.values():
             _added = supp_specs(_m)
             if _added:
                 _p.setdefault("supp", []).append(_added)
+# 취급하지 않는 시스템에어컨 품목(위 AIR_DROP_*)은 상세 페이지를 만들지 않고, 예전 주소는 목록으로 보낸다.
+AIR_PAGES_OF = {p["id"]: p["pages"] for p in AIR["products"]}
+DETAIL_GONE = []  # [(가족, 예전 상세 주소)]
+if DETAIL["air"]:
+    _keep = []
+    for p in DETAIL["air"]["products"]:
+        if air_dropped({"id": p["id"], "pages": AIR_PAGES_OF[p["id"]]}):
+            DETAIL_GONE.append(("air", f'/{DETAIL_FAMILY["air"]["list"]}/{p["slug"]}/'))
+        else:
+            _keep.append(p)
+    DETAIL["air"] = {**DETAIL["air"], "products": _keep}
 
 
 def detail_url(fam, p):
@@ -2111,7 +2146,23 @@ def build_details():
         for p in d["products"]:
             build_detail(fam, p, d["checked"])
         n[fam] = len(d["products"])
+    for fam, path in DETAIL_GONE:
+        build_gone(fam, path)
     return n
+
+
+def build_gone(fam, path):
+    """없앤 상세 페이지 주소: 검색엔진에 남지 않게 noindex, 들어온 사람은 제품 목록으로 바로 보낸다(정적 호스팅이라 meta refresh)."""
+    to = f'/{DETAIL_FAMILY[fam]["list"]}/'
+    label = DETAIL_FAMILY[fam]["list_label"]
+    page = (
+        '<!doctype html>\n<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+        f'<title>{esc(label)} 제품 목록으로 이동 | 유승토탈솔루션</title><meta name="robots" content="noindex,follow">'
+        f'<link rel="canonical" href="{SITE}{to}"><meta http-equiv="refresh" content="0; url={to}">'
+        f'<script>location.replace("{to}")</script></head>'
+        f'<body><p>이 제품은 더 이상 안내하지 않습니다. <a href="{to}">{esc(label)} 제품 목록</a>으로 이동합니다.</p></body></html>\n'
+    )
+    write(path.strip("/") + "/index.html", page)
 
 
 # ---------------------------------------------------------------- 사례 데이터
