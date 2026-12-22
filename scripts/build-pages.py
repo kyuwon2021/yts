@@ -1179,7 +1179,7 @@ def build_smart_lcd():
     build_list({
         "slug": "smart-lcd-signage", "dir": SMART_DIR, "label": PRODUCT_LABEL["signage"], "eyebrow": "SMART LCD SIGNAGE",
         "lead": f"삼성 스마트 사이니지 전 제품 {len(prods)}종, 사이즈별 {nmodel}개 모델을 한곳에 모았습니다. 유형·사이즈·해상도·밝기로 골라 보고, 설치 공간에 맞는 모델은 상담으로 함께 정하세요.",
-        "hero_img": "/assets/hero/lcd.webp", "links": [("설계·시공 안내", "/signage/"), ("시공사례", "/cases/#signage")],
+        "hero_img": "/assets/hero/lcd-case.webp", "links": [("설계·시공 안내", "/signage/"), ("시공사례", "/cases/#signage")],
         "groups": groups, "scope": None, "products": items,
         "facts": [("size", "화면 크기"), ("res", "해상도"), ("bri", "밝기"), ("hours", "사용 시간")], "chip_label": "사이즈 선택",
         "note": "사이즈 버튼을 누르면 카드의 모델명·이미지·사양이 그 사이즈로 바뀝니다. cm 옆의 인치는 삼성 모델명 기준입니다. "
