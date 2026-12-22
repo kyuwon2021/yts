@@ -647,6 +647,7 @@ def build_flip_pro():
     c = CATS["flip-pro"]
     data = load("scripts/flip-pro-data.json")
     models = data["models"]
+    supp = [x for x in (supp_specs(m) for m in models) if x]
     by = {m["model"]: m for m in models}
     dm = by[data["default"]]
     url = f"{SITE}/flip-pro/"
@@ -827,6 +828,7 @@ def build_flip_pro():
     src_links = " · ".join(f'<a href="{m["url"]}" target="_blank" rel="noopener">{m["model"]} ↗</a>' for m in models)
     source = (
         f'<div class="fp-source fp-wrap"><p>제품 설명·사양·제품 이미지·영상 출처: 삼성전자 공식 Flip Pro 전자칠판(WMFX) 제품 페이지 4개 모델. 확인일: {data["checked"]}.</p>'
+        + "".join(supp_note(*x) for x in supp) +
         '<p>이미지는 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다. 공식 이미지는 제품 이해를 위한 자료로 자사 시공실적이 아닙니다. 제품 외관·사양과 지원 기능은 변경될 수 있습니다. 매뉴얼은 각 모델의 삼성전자 제품 페이지에서 확인할 수 있습니다.</p>'
         f'<p>{src_links}</p></div>'
     )
@@ -854,7 +856,7 @@ def build_flip_pro():
 # 삼성 스마트 사이니지 전체 목록(all-smart-signage)의 제품·모델을 하나도 빼지 않고 싣는다.
 # 필터 항목 이름은 삼성 화면 그대로, cm 옆에는 항상 삼성 모델명의 인치를 함께 적는다. 가격 없음.
 SMART = load("scripts/smart-lcd-data.json")
-# 삼성 한국 페이지 사양표에 빠진 값을 같은 제품의 삼성 다른 나라 공식 페이지 값으로 보완(출처는 상세 페이지에 적는다)
+# 삼성 한국 페이지 사양표에 빠진 값을 같은 제품의 삼성 다른 나라 공식 페이지·사양서 값으로 보완(출처는 목록·상세 페이지에 적는다)
 SUPP = load("scripts/spec-supplement.json") if os.path.exists("scripts/spec-supplement.json") else {"items": []}
 SUPP_BY = {it["model"]: it for it in SUPP["items"]}
 for _p in SMART["products"]:
@@ -862,6 +864,31 @@ for _p in SMART["products"]:
         for _k, _v in SUPP_BY.get(_m["model"], {}).get("list", {}).items():
             if not _m.get(_k):
                 _m[_k] = _v
+
+
+def supp_specs(m):
+    """보완 행을 모델 사양표에 끼워 넣고 (모델, 넣은 항목, 보완 항목)을 돌려준다. 넣은 것이 없으면 None."""
+    s = SUPP_BY.get(m["model"])
+    if not s:
+        return None
+    have = {k for _, rows in m["specs"] for k, _ in rows}
+    add = [r for r in s["rows"] if r[0] not in have]
+    if not add:
+        return None
+    g = next((g for g in m["specs"] if g[0] == s["group"]), None)
+    if g is None:
+        m["specs"].insert(0, [s["group"], [list(r) for r in add]])
+    else:
+        i = next((i + 1 for i, r in enumerate(g[1]) if r[0] == s.get("after")), len(g[1]))
+        g[1][i:i] = [list(r) for r in add]
+    return (m["model"], [r[0] for r in add], s)
+
+
+def supp_note(mm, ks, s):
+    return (f'<p>{esc(mm)} 모델의 {esc("·".join(ks))} 항목은 삼성전자 한국 제품 페이지 사양표에 없어, '
+            f'<a href="{esc(s["src"], quote=True)}" target="_blank" rel="noopener">{esc(s["srcName"])} ↗</a>의 사양을 옮겼습니다. 확인일: {esc(SUPP["checked"])}.</p>')
+
+
 SMART_COUNT = len(SMART["products"])
 SMART_DIR = "assets/smart-lcd"
 SMART_CSS = """
@@ -1157,6 +1184,36 @@ def smart_cm(m):
     return f'{m["cm"]}cm ({m["inch"]}인치)'
 
 
+def smart_supp_source(prods):
+    """목록 카드에 보완한 값의 출처 문구. 해당 사양이 없는 제품(전자종이 밝기 등)은 '해당 없음' 근거를 따로 적는다."""
+    lab = {"res": "해상도", "bri": "밝기", "hours": "사용 시간"}
+    groups = {}  # (해당 없음 여부, 항목, 출처 이름) 이 같은 모델은 한 줄로 묶고 모델별 출처 링크만 나열
+    for p in prods:
+        for m in p["models"]:
+            s = SUPP_BY.get(m["model"])
+            if not s:
+                continue
+            ks = "·".join(lab[k] for k in ("res", "bri", "hours") if k in s["list"])
+            groups.setdefault((bool(s.get("na")), ks, s["srcName"].split(" (")[0]), []).append((m, s))
+    filled, na = [], []
+    for (is_na, ks, src), ms in groups.items():
+        if len(ms) == 1:
+            m, s = ms[0]
+            txt = f'{esc(m["model"])}{"" if is_na else " " + ks} (<a href="{esc(s["src"], quote=True)}" target="_blank" rel="noopener">{esc(src)} ↗</a>)'
+        else:
+            links = " · ".join(f'<a href="{esc(s["src"], quote=True)}" target="_blank" rel="noopener">{m["inch"]}인치 ↗</a>' for m, s in ms)
+            txt = f'{", ".join(esc(m["model"]) for m, _ in ms)}{"" if is_na else " " + ks} ({esc(src)}: {links})'
+        (na if is_na else filled).append(txt)
+    out = ""
+    if filled:
+        out += (f'</p><p>삼성전자 한국 제품 페이지 사양표에 없는 카드 사양은 같은 제품의 삼성전자 다른 나라 공식 자료로 보완했습니다: '
+                + ", ".join(filled) + f'. 확인일: {esc(SUPP["checked"])}.')
+    if na:
+        out += ('</p><p>전자종이는 스스로 빛을 내지 않는 반사형 화면이라 삼성전자 사양서에도 밝기 값이 없어(N/A) 카드에 "해당 없음"으로 표기했습니다: '
+                + ", ".join(na) + ".")
+    return out
+
+
 def build_smart_lcd():
     d = SMART
     prods = d["products"]
@@ -1195,7 +1252,8 @@ def build_smart_lcd():
         "guide": ("제품 선택부터 설치까지 함께합니다", "설치 공간의 크기와 밝기, 보는 거리를 확인한 뒤 알맞은 유형과 사이즈를 안내합니다.",
                   [("도입 상담", "/#contact", True), ("설계·시공 안내 보기", "/signage/", False)]),
         "source": f'제품 목록·이름·모델명·사양·이미지 출처: <a href="{d["source"]}" target="_blank" rel="noopener">삼성전자 스마트 사이니지 전체 제품</a> 및 각 모델 제품 페이지. 확인일: {d["checked"]}. '
-                  '삼성전자 목록에 있는 품절 제품도 모두 포함했습니다. 공식 이미지는 제품 이해를 위한 자료이며 자사 시공실적이 아닙니다. 제품 외관·사양은 변경될 수 있습니다.',
+                  '삼성전자 목록에 있는 품절 제품도 모두 포함했습니다. 공식 이미지는 제품 이해를 위한 자료이며 자사 시공실적이 아닙니다. 제품 외관·사양은 변경될 수 있습니다.'
+                  + smart_supp_source(prods),
         "title": f"삼성 스마트 LCD 사이니지 전 제품 {len(prods)}종 | 유승토탈솔루션",
         "desc": (f"삼성 스마트 LCD 사이니지 전 제품 {len(prods)}종·{nmodel}개 모델. 단독형, 비즈니스TV, 비디오월, 실외용(창문형), 전자칠판, E Paper, "
                  f"스페이셜 사이니지를 유형·사이즈(cm·인치)·해상도·밝기로 찾아보세요. 도입 상담 (주)유승토탈솔루션 {PHONE}."),
@@ -1477,20 +1535,9 @@ DETAIL = {f: (load(f"scripts/detail-{f}.json") if os.path.exists(f"scripts/detai
 for _d in DETAIL.values():
     for _p in (_d or {}).get("products", []):
         for _m in _p["models"]:
-            _s = SUPP_BY.get(_m["model"])
-            if not _s:
-                continue
-            _have = {k for _, rows in _m["specs"] for k, _ in rows}
-            _add = [r for r in _s["rows"] if r[0] not in _have]
-            if not _add:
-                continue
-            _g = next((g for g in _m["specs"] if g[0] == _s["group"]), None)
-            if _g is None:
-                _m["specs"].insert(0, [_s["group"], list(_add)])
-            else:
-                _i = next((i + 1 for i, r in enumerate(_g[1]) if r[0] == _s.get("after")), len(_g[1]))
-                _g[1][_i:_i] = [list(r) for r in _add]
-            _p.setdefault("supp", []).append((_m["model"], [r[0] for r in _add], _s))
+            _added = supp_specs(_m)
+            if _added:
+                _p.setdefault("supp", []).append(_added)
 
 
 def detail_url(fam, p):
@@ -1690,9 +1737,7 @@ def build_detail(fam, p, checked):
         + (f'<p>삼성전자 이 제품 페이지가 확인일 현재 열리지 않아, 특장점과 제품 이미지는 같은 제품군인 '
            f'<a href="{esc(p["featuresFrom"]["src"], quote=True)}" target="_blank" rel="noopener">{esc(p["featuresFrom"]["name"])} ({esc(p["featuresFrom"]["model"])}) 제품 페이지 ↗</a>의 내용을 실었습니다. 사양표는 이 제품 모델별 삼성전자 공식 사양입니다.</p>'
            if p.get("featuresFrom") else '') +
-        "".join(f'<p>{esc(mm)} 모델의 {esc("·".join(ks))} 항목은 삼성전자 한국 제품 페이지 사양표에 없어, '
-                f'<a href="{esc(s["src"], quote=True)}" target="_blank" rel="noopener">{esc(s["srcName"])} ↗</a>의 사양을 옮겼습니다. 확인일: {esc(SUPP["checked"])}.</p>'
-                for mm, ks, s in p.get("supp", [])) +
+        "".join(supp_note(*x) for x in p.get("supp", [])) +
         '<p>이미지는 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다. 공식 이미지는 제품 이해를 위한 자료로 자사 시공실적이 아닙니다. '
         '제품 외관·사양과 지원 기능은 변경될 수 있습니다. 설치 안내와 자주 묻는 질문은 유승토탈솔루션이 작성한 제품군 공통 안내입니다.</p></div>'
     )

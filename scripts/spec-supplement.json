@@ -1,15 +1,230 @@
 {
  "checked": "2026-12-22",
- "note": "삼성전자 한국 제품 페이지 사양표에 빠진 항목을 같은 제품의 삼성전자 다른 나라 공식 제품 페이지 사양으로 보완한다. build-pages.py 가 상세 페이지 사양표와 목록 카드에 합친다.",
+ "note": "삼성전자 한국 제품 페이지 사양표에 빠진 항목을 같은 제품의 삼성전자 다른 나라 공식 제품 페이지·사양서로 보완한다. build-pages.py 가 상세 페이지(Flip Pro 포함) 사양표와 목록 카드에 합치고 출처 문구를 단다. rows 가 비어 있으면 목록 카드에만 쓴다.",
  "items": [
   {
    "model": "LH115QHFEBGXKR",
    "group": "디스플레이",
    "after": "대각선 사이즈 (cm)",
-   "rows": [["해상도", "3,840 x 2,160"], ["밝기 (Typ)", "1,000 nit"]],
-   "list": {"res": "3,840 x 2,160", "bri": "1,000 nit", "resolution": "3840-x-2160", "brightness": ["500nits ~ 1000nits"]},
+   "rows": [
+    [
+     "해상도",
+     "3,840 x 2,160"
+    ],
+    [
+     "밝기 (Typ)",
+     "1,000 nit"
+    ]
+   ],
+   "list": {
+    "res": "3,840 x 2,160",
+    "bri": "1,000 nit",
+    "resolution": "3840-x-2160",
+    "brightness": [
+     "500nits ~ 1000nits"
+    ]
+   },
    "src": "https://www.samsung.com/uk/business/smart-signage/uhd-4k-signage/professional-smart-signage-qhfx-115-inch-lh115qhfebgxen/",
    "srcName": "삼성전자 영국 공식 제품 페이지 (같은 제품 LH115QHFEBGXEN, Resolution 4K (3840 x 2160) · Brightness (Typ) 1000 nit)"
+  },
+  {
+   "model": "LH43BEHHLBFXKR",
+   "group": "디스플레이",
+   "after": "화면 해상도",
+   "rows": [
+    [
+     "밝기 (Typ)",
+     "300 nit"
+    ]
+   ],
+   "list": {
+    "bri": "300 nit",
+    "brightness": [
+     "450nits-under"
+    ]
+   },
+   "src": "https://images.samsung.com/is/content/samsung/assets/de/business/displays/pdf/Datenblatt_Smart_Signage_LH43BEHHLGUXEN.pdf",
+   "srcName": "삼성전자 독일 공식 제품 사양서 (같은 제품 BE43HX-H · LH43BEHHLGUXEN, Helligkeitswert (typ.) 300 cd/m²)"
+  },
+  {
+   "model": "LH50BEHHLBFXKR",
+   "group": "디스플레이",
+   "after": "화면 해상도",
+   "rows": [
+    [
+     "밝기 (Typ)",
+     "300 nit"
+    ]
+   ],
+   "list": {
+    "bri": "300 nit",
+    "brightness": [
+     "450nits-under"
+    ]
+   },
+   "src": "https://images.samsung.com/is/content/samsung/assets/de/business/displays/pdf/Datenblatt_Smart_Signage_LH50BEHHLGUXEN.pdf",
+   "srcName": "삼성전자 독일 공식 제품 사양서 (같은 제품 BE50HX-H · LH50BEHHLGUXEN, Helligkeitswert (typ.) 300 cd/m²)"
+  },
+  {
+   "model": "LH55BEHHLBFXKR",
+   "group": "디스플레이",
+   "after": "화면 해상도",
+   "rows": [
+    [
+     "밝기 (Typ)",
+     "300 nit"
+    ]
+   ],
+   "list": {
+    "bri": "300 nit",
+    "brightness": [
+     "450nits-under"
+    ]
+   },
+   "src": "https://images.samsung.com/is/content/samsung/assets/de/business/displays/pdf/Datenblatt_Smart_Signage_LH55BEHHLGUXEN.pdf",
+   "srcName": "삼성전자 독일 공식 제품 사양서 (같은 제품 BE55HX-H · LH55BEHHLGUXEN, Helligkeitswert (typ.) 300 cd/m²)"
+  },
+  {
+   "model": "LH65BEHHLBFXKR",
+   "group": "디스플레이",
+   "after": "화면 해상도",
+   "rows": [
+    [
+     "밝기 (Typ)",
+     "300 nit"
+    ]
+   ],
+   "list": {
+    "bri": "300 nit",
+    "brightness": [
+     "450nits-under"
+    ]
+   },
+   "src": "https://images.samsung.com/is/content/samsung/assets/de/business/displays/pdf/Datenblatt_Smart_Signage_LH65BEHHLGUXEN.pdf",
+   "srcName": "삼성전자 독일 공식 제품 사양서 (같은 제품 BE65HX-H · LH65BEHHLGUXEN, Helligkeitswert (typ.) 300 cd/m²)"
+  },
+  {
+   "model": "LH75BEHHLBFXKR",
+   "group": "디스플레이",
+   "after": "화면 해상도",
+   "rows": [
+    [
+     "밝기 (Typ)",
+     "300 nit"
+    ]
+   ],
+   "list": {
+    "bri": "300 nit",
+    "brightness": [
+     "450nits-under"
+    ]
+   },
+   "src": "https://images.samsung.com/is/content/samsung/assets/de/business/displays/pdf/Datenblatt_Smart_Signage_LH75BEHHLGUXEN.pdf",
+   "srcName": "삼성전자 독일 공식 제품 사양서 (같은 제품 BE75HX-H · LH75BEHHLGUXEN, Helligkeitswert (typ.) 300 cd/m²)"
+  },
+  {
+   "model": "LH85BEHHLBFXKR",
+   "group": "디스플레이",
+   "after": "화면 해상도",
+   "rows": [
+    [
+     "밝기 (Typ)",
+     "300 nit"
+    ]
+   ],
+   "list": {
+    "bri": "300 nit",
+    "brightness": [
+     "450nits-under"
+    ]
+   },
+   "src": "https://images.samsung.com/is/content/samsung/assets/de/business/displays/pdf/Datenblatt_Smart_Signage_LH85BEHHLGUXEN.pdf",
+   "srcName": "삼성전자 독일 공식 제품 사양서 (같은 제품 BE85HX-H · LH85BEHHLGUXEN, Helligkeitswert (typ.) 300 cd/m²)"
+  },
+  {
+   "model": "LH98BEDHLBFXKR",
+   "group": "디스플레이",
+   "after": "화면 해상도",
+   "rows": [
+    [
+     "밝기 (Typ)",
+     "400 nit"
+    ]
+   ],
+   "list": {
+    "bri": "400 nit",
+    "brightness": [
+     "450nits-under"
+    ]
+   },
+   "src": "https://image-us.samsung.com/SamsungUS/home/pdf/Samsung_Business_TV_BE98D-H_Datasheet.pdf",
+   "srcName": "삼성전자 미국 공식 제품 사양서 (같은 제품 BE98D-H, Brightness (Typ.) 400 nit)"
+  },
+  {
+   "model": "LH55WMFWBGCXKR",
+   "group": "디스플레이",
+   "after": "대각선 사이즈 (cm)",
+   "rows": [
+    [
+     "패널 타입",
+     "VA"
+    ],
+    [
+     "해상도",
+     "3,840 x 2,160"
+    ],
+    [
+     "밝기 (Typ)",
+     "450 (w/o glass), 300 (w/ glass) nit"
+    ]
+   ],
+   "list": {
+    "res": "3,840 x 2,160",
+    "bri": "450 (w/o glass), 300 (w/ glass) nit",
+    "resolution": "3840-x-2160"
+   },
+   "src": "https://www.samsung.com/uk/business/smart-signage/interactive-display/the-flip-55-inch-wmfx-lh55wmfwbgcxen/",
+   "srcName": "삼성전자 영국 공식 제품 페이지 (같은 제품 LH55WMFWBGCXEN, Panel Type VA · Resolution 3,840 x 2,160 · Brightness (Typ) 450 (w/o glass), 300 (w/ glass))"
+  },
+  {
+   "model": "LH55OMNDSGBXKR",
+   "group": "디스플레이",
+   "after": "밝기 (Typ)",
+   "rows": [
+    [
+     "제품 사용 시간",
+     "24/7"
+    ]
+   ],
+   "list": {
+    "hours": "24/7"
+   },
+   "src": "https://images.samsung.com/is/content/samsung/assets/de/business/displays/pdf/Datenblatt_Smart_Signage_LH55OMNDSGBXEN.pdf",
+   "srcName": "삼성전자 독일 공식 제품 사양서 (같은 제품 OM55N-DS · LH55OMNDSGBXEN, Betriebsdauer 24/7)"
+  },
+  {
+   "model": "LH13EMDIBGBXKR",
+   "group": "디스플레이",
+   "after": "패널 타입",
+   "rows": [],
+   "list": {
+    "bri": "해당 없음 (전자종이)"
+   },
+   "na": true,
+   "src": "https://images.samsung.com/is/content/samsung/assets/de/business/displays/pdf/Datenblatt_Smart_Signage_LH13EMDIBGBXEN.pdf",
+   "srcName": "삼성전자 독일 공식 제품 사양서 (같은 제품 LH13EMDIBGBXEN, Helligkeitswert (typ.) N/A)"
+  },
+  {
+   "model": "LH32EMDIAGBXKR",
+   "group": "디스플레이",
+   "after": "패널 타입",
+   "rows": [],
+   "list": {
+    "bri": "해당 없음 (전자종이)"
+   },
+   "na": true,
+   "src": "https://images.samsung.com/is/content/samsung/assets/de/business/displays/pdf/Datenblatt_Smart_Signage_LH32EMDIAGBXEN.pdf",
+   "srcName": "삼성전자 독일 공식 제품 사양서 (같은 제품 LH32EMDIAGBXEN, Helligkeitswert (typ.) N/A)"
   }
  ]
 }
