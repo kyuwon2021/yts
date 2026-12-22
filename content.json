@@ -17,12 +17,12 @@
       "image": "assets/space-hero.webp",
       "alt": "디스플레이가 설치된 프리미엄 로비 공간 콘셉트",
       "label": "(주)유승토탈솔루션",
-      "link": "#cases",
-      "cta": "실제 시공사례 보기",
+      "link": "#biz",
+      "cta": "제품보기",
       "position": "center",
       "mobilePosition": "62% center",
-      "cta2": "도입 상담하기",
-      "link2": "#contact"
+      "cta2": "설치사례 보기",
+      "link2": "/cases/"
     },
     {
       "key": "hvac",
@@ -32,10 +32,12 @@
       "image": "assets/hero/hvac.webp",
       "alt": "천장형 시스템에어컨을 갖춘 사무실 공간 콘셉트",
       "label": "시스템에어컨",
-      "link": "#cases",
-      "cta": "설치 사례 보기",
+      "link": "/system-air-conditioner/",
+      "cta": "제품보기",
       "position": "center",
-      "mobilePosition": "68% center"
+      "mobilePosition": "68% center",
+      "link2": "/cases/#system-aircon",
+      "cta2": "설치사례 보기"
     },
     {
       "key": "ehs",
@@ -45,11 +47,13 @@
       "image": "assets/hero/ehs.webp",
       "alt": "주택 외벽에 설치된 EHS 히트펌프 보일러 실외기",
       "label": "EHS 보일러",
-      "link": "ehs.html",
-      "cta": "자세히 보기",
+      "link": "/ehs.html",
+      "cta": "제품보기",
       "position": "center 70%",
       "mobilePosition": "60% center",
-      "concept": false
+      "concept": false,
+      "link2": "/cases/",
+      "cta2": "설치사례 보기"
     },
     {
       "key": "led",
@@ -59,10 +63,12 @@
       "image": "assets/hero/led.webp",
       "alt": "대형 LED 전광판이 설치된 기업 회의실 콘셉트",
       "label": "LED 전광판",
-      "link": "#cases",
-      "cta": "설치 사례 보기",
+      "link": "/led-signage/",
+      "cta": "제품보기",
       "position": "center",
-      "mobilePosition": "70% center"
+      "mobilePosition": "70% center",
+      "link2": "/cases/#led-display",
+      "cta2": "설치사례 보기"
     },
     {
       "key": "lcd",
@@ -72,11 +78,13 @@
       "image": "assets/hero/lcd.webp",
       "alt": "대리석 벽면에 설치된 세로형 LCD 사이니지 3대",
       "label": "스마트 LCD 사이니지",
-      "link": "smart-lcd-signage/",
-      "cta": "제품 보기",
+      "link": "/smart-lcd-signage/",
+      "cta": "제품보기",
       "position": "center",
       "mobilePosition": "58% center",
-      "concept": false
+      "concept": false,
+      "link2": "/cases/#signage",
+      "cta2": "설치사례 보기"
     },
     {
       "key": "flip",
@@ -86,11 +94,13 @@
       "image": "assets/hero/flip-pro.webp",
       "alt": "회의실 벽면의 삼성 Flip Pro 전자칠판 앞에서 발표하는 모습 (삼성전자 연출 이미지)",
       "label": "Flip Pro 전자칠판",
-      "link": "flip-pro/",
-      "cta": "자세히 보기",
+      "link": "/flip-pro/",
+      "cta": "제품보기",
       "position": "center",
       "mobilePosition": "40% center",
-      "concept": false
+      "concept": false,
+      "link2": "/cases/",
+      "cta2": "설치사례 보기"
     },
     {
       "key": "mobile",
@@ -100,10 +110,12 @@
       "image": "assets/hero/mobile.webp",
       "alt": "SK텔레콤 임직원 특별 상담 부스 콘셉트",
       "label": "SKT 임직원 특판",
-      "link": "https://skt.jb2b.co.kr",
-      "cta": "임직원 혜택 바로가기 ↗",
+      "link": "/mobile/",
+      "cta": "제품보기",
       "position": "center",
-      "mobilePosition": "77% center"
+      "mobilePosition": "77% center",
+      "link2": "/cases/#mobile",
+      "cta2": "설치사례 보기"
     },
     {
       "key": "vxt",
@@ -113,10 +125,12 @@
       "image": "assets/hero/vxt.webp",
       "alt": "노트북과 매장 디스플레이로 표현한 VXT 운영 콘셉트",
       "label": "VXT 솔루션",
-      "link": "#vxt",
-      "cta": "VXT 알아보기",
+      "link": "/signage-solution/",
+      "cta": "제품보기",
       "position": "center",
-      "mobilePosition": "75% center"
+      "mobilePosition": "75% center",
+      "link2": "/cases/#signage-solution",
+      "cta2": "설치사례 보기"
     }
   ],
   "products": [
