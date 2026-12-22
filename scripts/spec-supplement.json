@@ -1,0 +1,15 @@
+{
+ "checked": "2026-12-22",
+ "note": "삼성전자 한국 제품 페이지 사양표에 빠진 항목을 같은 제품의 삼성전자 다른 나라 공식 제품 페이지 사양으로 보완한다. build-pages.py 가 상세 페이지 사양표와 목록 카드에 합친다.",
+ "items": [
+  {
+   "model": "LH115QHFEBGXKR",
+   "group": "디스플레이",
+   "after": "대각선 사이즈 (cm)",
+   "rows": [["해상도", "3,840 x 2,160"], ["밝기 (Typ)", "1,000 nit"]],
+   "list": {"res": "3,840 x 2,160", "bri": "1,000 nit", "resolution": "3840-x-2160", "brightness": ["500nits ~ 1000nits"]},
+   "src": "https://www.samsung.com/uk/business/smart-signage/uhd-4k-signage/professional-smart-signage-qhfx-115-inch-lh115qhfebgxen/",
+   "srcName": "삼성전자 영국 공식 제품 페이지 (같은 제품 LH115QHFEBGXEN, Resolution 4K (3840 x 2160) · Brightness (Typ) 1000 nit)"
+  }
+ ]
+}

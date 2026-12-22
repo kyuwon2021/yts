@@ -125,6 +125,7 @@
 !/scripts/detail-lcd.json
 !/scripts/detail-led.json
 !/scripts/detail-air.json
+!/scripts/spec-supplement.json
 !/assets/smart-lcd/*/
 /assets/smart-lcd/*/*
 !/assets/smart-lcd/*/*.webp

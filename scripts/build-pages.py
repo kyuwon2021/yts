@@ -854,6 +854,14 @@ def build_flip_pro():
 # 삼성 스마트 사이니지 전체 목록(all-smart-signage)의 제품·모델을 하나도 빼지 않고 싣는다.
 # 필터 항목 이름은 삼성 화면 그대로, cm 옆에는 항상 삼성 모델명의 인치를 함께 적는다. 가격 없음.
 SMART = load("scripts/smart-lcd-data.json")
+# 삼성 한국 페이지 사양표에 빠진 값을 같은 제품의 삼성 다른 나라 공식 페이지 값으로 보완(출처는 상세 페이지에 적는다)
+SUPP = load("scripts/spec-supplement.json") if os.path.exists("scripts/spec-supplement.json") else {"items": []}
+SUPP_BY = {it["model"]: it for it in SUPP["items"]}
+for _p in SMART["products"]:
+    for _m in _p["models"]:
+        for _k, _v in SUPP_BY.get(_m["model"], {}).get("list", {}).items():
+            if not _m.get(_k):
+                _m[_k] = _v
 SMART_COUNT = len(SMART["products"])
 SMART_DIR = "assets/smart-lcd"
 SMART_CSS = """
@@ -1311,7 +1319,7 @@ function select(code,push){var m=M.filter(function(x){return x.model===code})[0]
  $$('[data-opt]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-opt')===m.opt[0]))});
  $$('[data-model]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-model')===m.model))});
  $('#fp-spec-model').value=m.model;
- $$('[data-fact]').forEach(function(dd){dd.textContent=find(m,dd.getAttribute('data-fact'))});
+ $$('[data-fact]').forEach(function(dd){var v=find(m,dd.getAttribute('data-fact'));dd.textContent=v;dd.parentNode.hidden=(v==='—')});
  $('#fp-spec-name').textContent=m.model;$('#fp-spec-label').textContent=(optText(m)===m.model?'':optText(m)+' · ')+'사양 '+count(m)+'개 항목';
  $('#fp-spec-content').innerHTML=specHTML(m);$('#fp-spec-link').href=m.url;$('#fp-nav-model').textContent=D.name+' · '+m.model;
  drawGallery();
@@ -1366,6 +1374,7 @@ DETAIL_CSS = """
 @media(max-width:800px){.dt-page .fp-nav-name{display:none}}
 @media(max-width:700px){.dt-page .fp-nav-consult{display:none}.dt-page .fp-nav nav a{padding:0 4px}}
 .fp-pdp h1{word-break:keep-all}
+.dt-page .fp-facts div[hidden]{display:none}
 @media(max-width:700px){.dt-items{gap:32px}.dt-item h3{font-size:19px}.dt-text-only{padding:56px 0 16px}}
 """
 
@@ -1465,6 +1474,23 @@ DETAIL_FAMILY = {
     },
 }
 DETAIL = {f: (load(f"scripts/detail-{f}.json") if os.path.exists(f"scripts/detail-{f}.json") else None) for f in DETAIL_FAMILY}
+for _d in DETAIL.values():
+    for _p in (_d or {}).get("products", []):
+        for _m in _p["models"]:
+            _s = SUPP_BY.get(_m["model"])
+            if not _s:
+                continue
+            _have = {k for _, rows in _m["specs"] for k, _ in rows}
+            _add = [r for r in _s["rows"] if r[0] not in _have]
+            if not _add:
+                continue
+            _g = next((g for g in _m["specs"] if g[0] == _s["group"]), None)
+            if _g is None:
+                _m["specs"].insert(0, [_s["group"], list(_add)])
+            else:
+                _i = next((i + 1 for i, r in enumerate(_g[1]) if r[0] == _s.get("after")), len(_g[1]))
+                _g[1][_i:_i] = [list(r) for r in _add]
+            _p.setdefault("supp", []).append((_m["model"], [r[0] for r in _add], _s))
 
 
 def detail_url(fam, p):
@@ -1579,7 +1605,8 @@ def build_detail(fam, p, checked):
                         return v
         return "—"
     facts_def = [(t, k) for t, k in F["facts"] if any(fact(m, k) != "—" for m in models)]
-    facts = "".join(f'<div><dt>{esc(t)}</dt><dd data-fact="{esc(k, quote=True)}">{esc(fact(dm, k))}</dd></div>' for t, k in facts_def)
+    # 삼성 원본에 없는 값은 — 로 두지 않고 그 줄을 숨긴다(모델을 바꾸면 스크립트가 다시 판단)
+    facts = "".join(f'<div{" hidden" if fact(dm, k) == "—" else ""}><dt>{esc(t)}</dt><dd data-fact="{esc(k, quote=True)}">{esc(fact(dm, k))}</dd></div>' for t, k in facts_def)
 
     def glabel(m, it):
         a = it[1].replace(name, "").replace(m["model"], "").strip(" ·-")
@@ -1663,6 +1690,9 @@ def build_detail(fam, p, checked):
         + (f'<p>삼성전자 이 제품 페이지가 확인일 현재 열리지 않아, 특장점과 제품 이미지는 같은 제품군인 '
            f'<a href="{esc(p["featuresFrom"]["src"], quote=True)}" target="_blank" rel="noopener">{esc(p["featuresFrom"]["name"])} ({esc(p["featuresFrom"]["model"])}) 제품 페이지 ↗</a>의 내용을 실었습니다. 사양표는 이 제품 모델별 삼성전자 공식 사양입니다.</p>'
            if p.get("featuresFrom") else '') +
+        "".join(f'<p>{esc(mm)} 모델의 {esc("·".join(ks))} 항목은 삼성전자 한국 제품 페이지 사양표에 없어, '
+                f'<a href="{esc(s["src"], quote=True)}" target="_blank" rel="noopener">{esc(s["srcName"])} ↗</a>의 사양을 옮겼습니다. 확인일: {esc(SUPP["checked"])}.</p>'
+                for mm, ks, s in p.get("supp", [])) +
         '<p>이미지는 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다. 공식 이미지는 제품 이해를 위한 자료로 자사 시공실적이 아닙니다. '
         '제품 외관·사양과 지원 기능은 변경될 수 있습니다. 설치 안내와 자주 묻는 질문은 유승토탈솔루션이 작성한 제품군 공통 안내입니다.</p></div>'
     )
