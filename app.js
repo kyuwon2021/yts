@@ -85,7 +85,6 @@ const form=$('#contact-form');const inquiry=()=>{const d=new FormData(form);retu
 form.elements.phone.removeAttribute('pattern');
 function valid(){const phone=form.elements.phone;phone.setCustomValidity(/^[0-9+()\s-]{8,20}$/.test(phone.value)?'':'연락처를 숫자와 하이픈으로 8~20자 입력해 주세요.');return form.reportValidity();}form.elements.phone.addEventListener('input',()=>form.elements.phone.setCustomValidity(''));
 const mailtoHref=()=>`mailto:${data.config.email}?subject=${encodeURIComponent('[프로젝트 상담] '+form.elements.name.value)}&body=${encodeURIComponent(inquiry())}`;
-{const ct=document.querySelector('#cases-title');if(ct&&data.cases&&data.cases.length)ct.textContent='유승이 설치한 현장 '+data.cases.length+'곳';}
 form.addEventListener('submit',async e=>{
   e.preventDefault();
   if(!valid())return;

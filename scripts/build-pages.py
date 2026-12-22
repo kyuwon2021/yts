@@ -1401,7 +1401,7 @@ def build_category(slug):
 
     cases_block = ""
     if selected:
-        more = (f'<p class="cat-more"><a class="text-link" href="/cases/#{slug}">이 품목 사례 {total}곳 모두 보기 →</a></p>' if total > 6
+        more = (f'<p class="cat-more"><a class="text-link" href="/cases/#{slug}">이 품목 사례 모두 보기 →</a></p>' if total > 6
                 else '<p class="cat-more"><a class="text-link" href="/cases/">전체 시공사례 보기 →</a></p>')
         cases_block = (
             f'<section class="cat-section" id="cases"><h2>{esc(PRODUCT_LABEL[slug])} 시공사례</h2>'
@@ -1501,8 +1501,8 @@ def build_case(r):
 
 def build_case_index():
     url = f"{SITE}/cases/"
-    title = f"구미·경북 시공사례 {len(case_rows)}곳 | (주)유승토탈솔루션"
-    desc = f"(주)유승토탈솔루션이 시공·납품한 시스템에어컨, LED 전광판, 사이니지, 가전 시공사례 {len(case_rows)}곳. 구미·경북 현장 사진과 내용을 품목별로 확인하세요."
+    title = "주요 시공사례 | (주)유승토탈솔루션"
+    desc = f"(주)유승토탈솔루션이 시공·납품한 시스템에어컨, LED 전광판, 사이니지, 가전 주요 시공사례. 현장 사진과 내용을 품목별로 확인하세요."
     ld = [
         BUSINESS, breadcrumb_ld([("홈", "/"), ("시공사례", "/cases/")]),
         {"@context": "https://schema.org", "@type": "CollectionPage", "@id": url + "#page", "url": url, "name": title, "description": desc,
@@ -1519,12 +1519,12 @@ def build_case_index():
             f'<li><a href="/cases/{r["id"]}/"><b>{esc(r["title"])}</b><span>{esc(r["year"])} · {esc(r["place"])}</span></a></li>' for r in rows
         )
         secs.append(
-            f'<section class="cat-section" id="{p}"><h2><a href="{PRODUCT_URL[p]}">{esc(PRODUCT_LABEL[p])}</a> 시공사례 {len(rows)}곳</h2><ul class="case-list-index">{items}</ul></section>'
+            f'<section class="cat-section" id="{p}"><h2><a href="{PRODUCT_URL[p]}">{esc(PRODUCT_LABEL[p])}</a> 시공사례</h2><ul class="case-list-index">{items}</ul></section>'
         )
     body = (
         f'<body class="case-page">{HEADER}<main id="main" class="detail-main"><div class="wrap">'
         + breadcrumb_html([("홈", "/"), ("시공사례", "")])
-        + f'<div class="detail-heading"><p class="eyebrow">PROJECT REFERENCES</p><h1>구미·경북 시공사례 {len(case_rows)}곳</h1></div>'
+        + f'<div class="detail-heading"><p class="eyebrow">PROJECT REFERENCES</p><h1>주요 시공사례</h1></div>'
         + '<p class="lead-copy">(주)유승토탈솔루션이 설계·시공·납품한 현장입니다. 품목별로 모아 보았고, 사례 이름을 누르면 사진과 내용을 볼 수 있습니다. 한 사례가 두 품목에 걸치면 각 품목에 모두 나옵니다.</p>'
         + "".join(secs) + "</div></main>" + FOOTER + '<a class="floating-contact" href="/#contact"><span>↗</span><b>상담문의</b></a></body></html>'
     )
@@ -1545,7 +1545,7 @@ def build_llms():
     marker = "## 시공사례 페이지 (전체 목록)"
     if marker in s:
         s = s[: s.index(marker)].rstrip() + "\n"
-    s += f"\n{marker}\n\n- [시공사례 전체 목록]({SITE}/cases/): 품목별로 모은 시공사례 {len(case_rows)}곳\n"
+    s += f"\n{marker}\n\n- [시공사례 전체 목록]({SITE}/cases/): 품목별로 모은 주요 시공사례\n"
     for r in case_rows:
         labels = ", ".join(PRODUCT_LABEL[p] for p in r["products"])
         s += f'- [{r["title"]}]({SITE}/cases/{r["id"]}/): {labels}, {r["place"]}, {r["year"]}\n'
