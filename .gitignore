@@ -82,6 +82,14 @@
 /assets/flip-pro/*
 !/assets/flip-pro/*.webp
 !/assets/flip-pro/*.mp4
+!/vxt-solution/
+/vxt-solution/*
+!/vxt-solution/index.html
+!/scripts/vxt-data.json
+!/assets/vxt-solution/
+/assets/vxt-solution/*
+!/assets/vxt-solution/*.webp
+!/assets/vxt-solution/*.mp4
 !/mobile/
 /mobile/*
 !/mobile/index.html

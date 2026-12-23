@@ -852,6 +852,334 @@ def build_flip_pro():
     write("flip-pro/index.html", page)
 
 
+# ---------------------------------------------------------------- VXT 솔루션(삼성 VXT CMS) 전용 상세 페이지
+# Flip Pro 상세와 같은 구성·디자인(FLIP_CSS 재사용). 문구·이미지·영상·FAQ 는 scripts/vxt-data.json
+# (삼성전자 VXT CMS ETC30-VXTCMS 공식 제품 페이지 원문). 원문에 모델·옵션 선택과 가격이 없어 선택 UI 는 없고,
+# 원문의 탭 영역(간편한 배포/무료 체험/비용 절감/신속한 복구, 원격 관리/태깅 구조)은 탭 그대로 옮긴다.
+VXT_DIR = "assets/vxt-solution"
+VXT_PAGE = {
+    "title": "삼성 VXT CMS(ETC30-VXTCMS) 클라우드 사이니지 솔루션 | 유승토탈솔루션",
+    "desc": "삼성 VXT CMS(ETC30-VXTCMS) 클라우드 기반 사이니지 콘텐츠 제작·배포·원격 관리 솔루션. VXT Canvas 콘텐츠 제작, 원격 제어, 태그 시스템, 무료 체험. 도입 상담 (주)유승토탈솔루션 054-472-6678.",
+    "service": "삼성 VXT CMS 도입 상담·구축",
+    "serviceType": "디지털 사이니지 콘텐츠 제작·배포·원격 관리 솔루션 구축",
+    "process": [
+        ("운영 환경 확인", "화면 수와 위치, 사용 중인 디스플레이,\n콘텐츠 담당자와 운영 방식을 확인합니다."),
+        ("구성·견적", "지원 기기와 필요한 라이선스 수,\n설치 구성을 정해 견적을 드립니다."),
+        ("설치·연동", "디스플레이 설치와 VXT Player 설정,\n화면 등록과 연결을 확인합니다."),
+        ("운영 안내", "콘텐츠 제작·편성·배포와\n원격 관리 방법을 안내합니다."),
+    ],
+    "faq_ours": [
+        ("VXT CMS 라이선스 가격은 얼마인가요?",
+         "요금 플랜과 화면 수, 함께 설치하는 구성에 따라 달라서 이 페이지에는 가격을 적지 않습니다. 상담 후 견적을 드립니다.", COST_FAQ_NOTE),
+        ("지금 쓰는 사이니지에도 VXT CMS를 쓸 수 있나요?",
+         "앱에 VXT Player가 있는 삼성 사이니지(Tizen 6.5 이상, Flip용 Tizen 7.0)에서 쓸 수 있습니다. 사용 중인 모델과 펌웨어를 알려주시면 지원 여부를 확인해 드립니다.", ""),
+        ("화면 설치와 VXT 설정까지 함께 맡길 수 있나요?",
+         "디스플레이 납품·설치와 VXT Player 설정, 화면 등록, 콘텐츠 편성 방법 안내까지 함께 상담합니다.", ""),
+        ("서비스 지역은 어디까지인가요?",
+         "전국 어디서나 상담할 수 있습니다. 설치 일정은 현장 위치와 설치 조건을 확인한 뒤 상담 시 안내해 드립니다.", ""),
+    ],
+}
+VXT_CSS = """
+.vx-hero{position:relative;display:flex;align-items:center;color:#fff;background:#111;overflow:hidden;aspect-ratio:var(--ar);min-height:300px}
+.vx-hero picture,.vx-banner picture{position:absolute;inset:0;border-radius:0}
+.vx-hero img,.vx-banner img{width:100%;height:100%!important;object-fit:cover;object-position:right center}
+.vx-hero .vx-text,.vx-banner .vx-text{position:relative;z-index:1;padding:0 0 0 7%;max-width:52%}
+.vx-hero h1{font-size:clamp(34px,3.6vw,56px);font-weight:750;letter-spacing:-.05em;line-height:1.2}
+.vx-hero p{font-size:clamp(15px,1.3vw,20px);margin-top:18px;opacity:.92}
+.vx-feature-media{max-width:1080px;margin:0 auto}
+.vx-tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:-12px auto 40px}
+.vx-tabs button{min-height:44px;padding:10px 22px;border:1px solid #cfd6dd;border-radius:100px;background:#fff;color:#4f5a66;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.vx-tabs button[aria-selected=true]{background:#121820;border-color:#121820;color:#fff}
+.vx-panel .fp-split{grid-template-columns:.85fr 1.15fr}
+.vx-panel h3{font-size:clamp(26px,2.4vw,36px);font-weight:720;line-height:1.3;letter-spacing:-.05em}
+.vx-panel .fp-sub{margin-top:0;margin-bottom:12px;font-size:15px}
+.vx-media{position:relative;border-radius:6px;overflow:hidden;background:#eef1f4}
+.vx-media video{display:block;width:100%;height:auto;background:#000}
+.vx-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:0;background:transparent;cursor:pointer;padding:0}
+.vx-play span{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:100px;background:#fffffff0;color:#121820;font-size:15px;font-weight:700;box-shadow:0 8px 30px #0003}
+.vx-play:hover span,.vx-play:focus-visible span{background:#fff;transform:scale(1.03)}
+.vx-use .fp-split{grid-template-columns:1fr 1.1fr}
+.vx-use.flip .fp-split>div:first-child{order:2}
+.vx-label{display:inline-block;font-size:14px;font-weight:700;color:var(--fp-blue);margin-top:16px}
+.vx-resources{padding:96px 0}
+.vx-brochure{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:56px}
+.vx-brochure picture{border-radius:6px;overflow:hidden;max-width:570px;justify-self:end;width:100%}
+.vx-brochure h3,.vx-banner h3{font-size:clamp(26px,2.6vw,38px);font-weight:720;letter-spacing:-.05em;line-height:1.3}
+.vx-brochure .vx-kind{font-size:17px;color:#59636c;margin-top:10px}
+.vx-brochure .fp-lead{margin-top:18px}
+.vx-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:10px 24px;margin-top:24px;border-radius:100px;background:#121820;color:#fff;font-size:14px;font-weight:650}
+.vx-btn:hover{background:#234771}
+.vx-btn.light{background:#fff;color:#121820}
+.vx-hero,.vx-banner{width:100%;min-width:0}
+.vx-banner{position:relative;display:flex;align-items:center;min-height:300px;aspect-ratio:var(--ar);overflow:hidden;border-radius:8px;background:#f5f5f5;margin-top:32px}
+.vx-banner .fp-lead{margin-top:14px;font-size:15px}
+.vx-banner.dark{background:#222;color:#fff}
+.vx-banner.dark .fp-lead{color:#e8ecf0}
+.vx-warranty{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:32px;padding:26px 32px;border:1px solid var(--fp-line);border-radius:8px}
+.vx-warranty b{font-size:17px}
+.vx-warranty p{font-size:14px;color:#59636c;margin-top:6px}
+.vx-warranty .vx-btn{margin-top:0;background:#fff;color:#121820;border:1px solid #c9d1d9}
+.vx-faq-group{font-size:13px;font-weight:700;color:#68747f;letter-spacing:.04em;margin:40px 0 0;padding-bottom:12px}
+.vx-faq-group:first-child{margin-top:0}
+.fp-faq-list+.vx-faq-group{margin-top:56px}
+.fp-faq details p.vx-faq-note{font-size:12px;color:#7a838d;margin-top:-14px}
+#vx-video{width:calc(100% - 48px);max-width:1200px;padding:0;border:0;border-radius:12px;background:#000;box-shadow:0 25px 80px #0006}
+#vx-video::backdrop{background:#101820c8}
+#vx-video .fp-zoom-top{background:#121820;color:#fff}
+#vx-video .fp-zoom-top button{background:#fff;color:#121820}
+#vx-video video{display:block;width:100%;max-height:78vh;background:#000}
+@media(max-width:800px){.vx-brochure{grid-template-columns:1fr;gap:28px}.vx-brochure picture{justify-self:stretch}.vx-use.flip .fp-split>div:first-child{order:0}.vx-panel .fp-split,.vx-use .fp-split{grid-template-columns:1fr;gap:28px}}
+@media(max-width:700px){.vx-hero,.vx-banner{aspect-ratio:var(--arm);align-items:flex-start;min-height:0}.vx-hero .vx-text,.vx-banner .vx-text{max-width:none;padding:44px 22px 0}.vx-hero h1{font-size:30px}.vx-banner{border-radius:6px}.vx-banner .fp-lead br{display:inline}.vx-tabs{margin:-4px auto 26px;gap:6px}.vx-tabs button{font-size:13px;padding:8px 14px;min-height:40px}.vx-resources{padding:60px 0}.vx-warranty{padding:22px 20px}.vx-play span{font-size:13px;min-height:42px;padding:10px 18px}#vx-video{width:calc(100% - 20px)}}
+"""
+
+VXT_JS = r"""
+(function(){'use strict';
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var mq=window.matchMedia('(max-width:700px)'),still=window.matchMedia('(prefers-reduced-motion: reduce)');
+function srcOf(v){return mq.matches&&v.getAttribute('data-mo')?v.getAttribute('data-mo'):v.getAttribute('data-pc')}
+function visible(el){while(el){if(el.hidden)return false;el=el.parentElement}return true}
+var seen=new Set();
+function sync(v){if(!visible(v)||!seen.has(v)||still.matches){v.pause();return}var s=srcOf(v);if(v.getAttribute('src')!==s){v.src=s}var p=v.play();if(p&&p.catch)p.catch(function(){})}
+var auto=$$('video[data-pc]');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)seen.add(e.target);else seen.delete(e.target);sync(e.target)})},{threshold:.35});auto.forEach(function(v){io.observe(v)})}
+else auto.forEach(function(v){seen.add(v);sync(v)});
+if(mq.addEventListener)mq.addEventListener('change',function(){auto.forEach(sync)});
+$$('.vx-tabs').forEach(function(tl){var tabs=$$('[role=tab]',tl);
+ function pick(i,focus){tabs.forEach(function(t,j){var on=i===j;t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on});if(focus)tabs[i].focus();auto.forEach(sync)}
+ tabs.forEach(function(t,i){t.onclick=function(){pick(i)};t.onkeydown=function(e){var n=tabs.length,k=e.key;if(k==='ArrowRight'||k==='ArrowLeft'){e.preventDefault();pick((i+(k==='ArrowRight'?1:n-1))%n,true)}else if(k==='Home'){e.preventDefault();pick(0,true)}else if(k==='End'){e.preventDefault();pick(n-1,true)}}})});
+var vd=$('#vx-video'),vv=$('#vx-video-el'),vt=null;
+$$('.vx-play').forEach(function(b){b.onclick=function(){vt=b;$('#vx-video-title').textContent=b.getAttribute('data-title');vv.src=b.getAttribute('data-video');vv.setAttribute('aria-label',b.getAttribute('data-title'));if(vd.showModal)vd.showModal();var p=vv.play();if(p&&p.catch)p.catch(function(){})}});
+$('#vx-video-close').onclick=function(){vd.close()};
+vd.addEventListener('click',function(e){if(e.target===vd)vd.close()});
+vd.addEventListener('close',function(){vv.pause();vv.removeAttribute('src');vv.load();if(vt)vt.focus({preventScroll:true})});
+var dlg=$('#fp-dialog'),trig=null;function openZoom(e){trig=e.currentTarget;if(dlg.showModal)dlg.showModal()}
+$('#fp-gallery-main').onclick=openZoom;$('#fp-zoom-open').onclick=openZoom;$('#fp-zoom-close').onclick=function(){dlg.close()};
+dlg.addEventListener('close',function(){if(trig)trig.focus({preventScroll:true})});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+var links=$$('.fp-nav nav a'),secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))}),tick=false;
+function nav(){var act=0;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<170)act=i});links.forEach(function(a,i){a.classList.toggle('active',i===act);if(i===act)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});tick=false}
+window.addEventListener('scroll',function(){if(!tick){requestAnimationFrame(nav);tick=true}},{passive:true});nav();
+})();
+"""
+
+
+BR_HTML = br_html
+
+
+def vxt_picture(pc, mo, alt, lazy=True, high=False):
+    extra = ' fetchpriority="high"' if high else (' loading="lazy" decoding="async"' if lazy else "")
+    return (
+        f'<picture><source media="(max-width:700px)" srcset="/{VXT_DIR}/{mo[0]}" width="{mo[1]}" height="{mo[2]}">'
+        f'<img src="/{VXT_DIR}/{pc[0]}" alt="{esc(alt, quote=True)}" width="{pc[1]}" height="{pc[2]}"{extra}></picture>'
+    )
+
+
+def build_vxt():
+    def br_html(s):  # 모바일에서 <br> 을 숨길 때 문장이 붙지 않도록 줄바꿈 앞에 공백
+        return BR_HTML(s).replace("<br>", " <br>")
+    c = VXT_PAGE
+    d = load("scripts/vxt-data.json")
+    url = f"{SITE}/vxt-solution/"
+    files = [g[0] for g in d["gallery"]]
+    for blk in [d["hero"], d["intro"], d["canvas"], d["brochure"], d["manual"], d["trial"]] + d["uses"] + [it for t in d["tabs"] for it in t["items"]]:
+        files += [blk["pc"][0], blk["mo"][0]]
+        v = blk.get("video")
+        files += v if isinstance(v, list) else ([v] if v else [])
+    for f in files:
+        assert os.path.exists(f"{VXT_DIR}/{f}"), f
+    faq_all = [(q, re.sub(r"<br\s*/?>", " ", a), "") for q, a in d["faq"]] + c["faq_ours"]
+
+    org = {k: v for k, v in BUSINESS.items() if k not in ("address",)}
+    ld = [
+        org,
+        {
+            "@context": "https://schema.org", "@type": "Product", "@id": url + "#product", "name": "삼성 VXT CMS",
+            "brand": {"@type": "Brand", "name": "Samsung"}, "sku": d["model"], "model": d["model"], "category": "사이니지 솔루션",
+            "description": c["desc"], "url": url, "image": f'{SITE}/{VXT_DIR}/{d["gallery"][0][0]}',
+        },
+        {
+            "@context": "https://schema.org", "@type": "Service", "@id": url + "#service", "name": c["service"], "serviceType": c["serviceType"],
+            "description": c["desc"], "url": url, "provider": {"@id": BUSINESS["@id"]},
+            "areaServed": {"@type": "Country", "name": "대한민국"}, "image": f'{SITE}/{VXT_DIR}/{d["hero"]["pc"][0]}',
+        },
+        {
+            "@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a, _ in faq_all
+            ],
+        },
+        breadcrumb_ld([("홈", "/"), (PRODUCT_LABEL["signage-solution"], "/signage-solution/"), ("VXT CMS", "/vxt-solution/")]),
+    ]
+
+    g = d["gallery"][0]
+    pdp = (
+        '<section class="fp-pdp" aria-labelledby="fp-title"><div class="fp-gallery">'
+        f'<div class="fp-thumbs" role="group" aria-label="제품 이미지"><button type="button" aria-pressed="true" aria-label="대표 이미지"><img src="/{VXT_DIR}/{g[0]}" alt="" width="{g[2]}" height="{g[3]}"><span>대표 이미지</span></button></div>'
+        f'<button class="fp-gallery-main" id="fp-gallery-main" type="button" aria-label="제품 이미지 크게 보기"><img src="/{VXT_DIR}/{g[0]}" alt="{esc(g[1], quote=True)}" width="{g[2]}" height="{g[3]}" fetchpriority="high"></button>'
+        '<button class="fp-zoom-open" id="fp-zoom-open" type="button">크게 보기 ⤢</button><span class="fp-position">01 / 01</span></div>'
+        f'<div class="fp-summary"><p class="fp-category">삼성 {esc(" · ".join(d["crumb"]))}</p>'
+        f'<h1 id="fp-title">{esc(d["name"])}</h1><p class="fp-model">{d["model"]}</p>'
+        '<dl class="fp-facts">'
+        '<div><dt>구분</dt><dd>클라우드 기반 사이니지 CMS</dd></div>'
+        '<div><dt>지원 기기</dt><dd>VXT Player 탑재 삼성 사이니지</dd></div>'
+        '<div><dt>관리 기기</dt><dd>웹브라우저(모바일/PC)</dd></div>'
+        '<div><dt>무료 체험</dt><dd>최대 5개 라이선스</dd></div></dl>'
+        '<div class="fp-recap"><span>선택 제품</span><b>VXT CMS · ' + d["model"] + '</b></div>'
+        '<a class="fp-quote" href="/#contact">견적문의</a>'
+        f'<p class="fp-quote-caption">{br_html(d["quote_caption"])}</p></div></section>'
+    )
+    pnav = (
+        f'<div class="fp-nav"><div class="fp-nav-inner"><a class="fp-nav-name" href="#main">VXT CMS · {d["model"]}</a>'
+        '<nav aria-label="제품 상세 메뉴"><a class="active" href="#features">특장점</a><a href="#specs">스펙</a><a href="#resources">자료</a><a href="#guide">설치 안내</a><a href="#faq">FAQ</a></nav>'
+        '<a href="#consult" class="fp-nav-consult">견적문의</a></div></div>'
+    )
+    h = d["hero"]
+    hero = (
+        f'<section class="vx-hero" id="features" style="--ar:{h["pc"][1]}/{h["pc"][2]};--arm:{h["mo"][1]}/{h["mo"][2]}">'
+        f'{vxt_picture(h["pc"], h["mo"], h["alt"], lazy=False)}<div class="vx-text"><h2>{br_html(h["title"])}</h2><p>{br_html(h["sub"])}</p></div></section>'
+    )
+    hero = hero.replace("<h2>", '<h2 style="font-size:clamp(30px,3.6vw,56px)">', 1)
+    total = 6
+    secs = [hero]
+
+    def eyebrow(n):
+        return f'<p class="fp-eyebrow">FEATURE {n:02d} / {total:02d}</p>'
+    it = d["intro"]
+    secs.append(
+        f'<section class="fp-feature"><div class="fp-wrap"><div class="fp-heading">{eyebrow(1)}<h2>{br_html(it["title"])}</h2>'
+        f'<p class="fp-lead">{br_html(it["desc"])}</p></div><div class="vx-feature-media">{vxt_picture(it["pc"], it["mo"], it["alt"])}</div></div></section>'
+    )
+
+    def tab_block(t, n, soft):
+        tabs, panels = [], []
+        for i, x in enumerate(t["items"]):
+            tid, pid = f'vx-tab-{t["id"]}-{i}', f'vx-panel-{t["id"]}-{i}'
+            on = i == 0
+            tabs.append(f'<button type="button" role="tab" id="{tid}" aria-controls="{pid}" aria-selected="{"true" if on else "false"}" tabindex="{0 if on else -1}">{esc(x["tab"])}</button>')
+            if x.get("video"):
+                pc_v, mo_v = x["video"]
+                media = (
+                    f'<div class="vx-media"><video data-pc="/{VXT_DIR}/{pc_v}" data-mo="/{VXT_DIR}/{mo_v}" poster="/{VXT_DIR}/{x["pc"][0]}" '
+                    f'width="{x["pc"][1]}" height="{x["pc"][2]}" muted loop playsinline controls preload="none" aria-label="{esc(x["alt"], quote=True)}"></video></div>'
+                )
+            else:
+                media = f'<div class="vx-media">{vxt_picture(x["pc"], x["mo"], x["alt"])}</div>'
+            panels.append(
+                f'<div class="vx-panel" role="tabpanel" id="{pid}" aria-labelledby="{tid}" tabindex="0"{"" if on else " hidden"}><div class="fp-split">'
+                f'<div><p class="fp-sub">{esc(x["tab"])}</p><h3>{br_html(x["title"])}</h3><p class="fp-lead">{br_html(x["desc"])}</p>'
+                + (f'<p class="fp-footnote">{br_html(x["disc"])}</p>' if x["disc"] else "") + f'</div><div>{media}</div></div></div>'
+            )
+        return (
+            f'<section class="fp-feature{soft}" id="vx-{t["id"]}"><div class="fp-wrap"><div class="fp-heading">{eyebrow(n)}<h2>{br_html(t["head"])}</h2></div>'
+            f'<div class="vx-tabs" role="tablist" aria-label="{esc(re.sub("<br>", " ", t["head"]), quote=True)}">{"".join(tabs)}</div>{"".join(panels)}</div></section>'
+        )
+
+    def play_media(x, title):
+        return (
+            f'<div class="vx-media">{vxt_picture(x["pc"], x["mo"], x["alt"])}'
+            f'<button class="vx-play" type="button" data-video="/{VXT_DIR}/{x["video"]}" data-title="{esc(title, quote=True)}" aria-label="{esc(title, quote=True)} 영상보기">'
+            '<span>▶ 영상보기</span></button></div>'
+        )
+    secs.append(tab_block(d["tabs"][0], 2, " soft"))
+    cv = d["canvas"]
+    secs.append(
+        f'<section class="fp-feature" id="vx-canvas"><div class="fp-wrap"><div class="fp-heading">{eyebrow(3)}<h2>{br_html(cv["title"])}</h2>'
+        f'<p class="fp-lead">{br_html(cv["desc"])}</p></div><div class="vx-feature-media">{play_media(cv, "VXT Canvas 콘텐츠 제작")}'
+        f'<p class="fp-footnote">{br_html(cv["disc"])}</p></div></div></section>'
+    )
+    secs.append(tab_block(d["tabs"][1], 4, " soft"))
+    for i, u in enumerate(d["uses"]):
+        flip = " flip" if i % 2 else ""
+        soft = " soft" if i % 2 else ""
+        secs.append(
+            f'<section class="fp-feature vx-use{flip}{soft}"{" id=\"uses\"" if i == 0 else ""}><div class="fp-wrap"><div class="fp-split">'
+            f'<div class="fp-heading">{eyebrow(5 + i)}<h2>{br_html(u["title"])}</h2><span class="vx-label">{esc(u["label"])}</span><p class="fp-lead">{br_html(u["desc"])}</p></div>'
+            f'<div>{play_media(u, u["label"] + " 활용 영상")}</div></div></div></section>'
+        )
+
+    SPEC = [
+        ("제품 정보", [("제품명", d["name"]), ("모델명", d["model"]), ("분류", "사이니지 > 사이니지 솔루션")]),
+        ("서비스 형태", [("구조", "스마트 사이니지를 위한 클라우드 기반 솔루션(클라우드 네이티브 구조)"),
+                     ("소프트웨어 배포·업데이트", "클라우드 포털에서 직접 배포·업데이트"),
+                     ("서버 관리", "클라우드 서비스 공급자가 관리(요금 플랜에 따른 라이선스 비용 납부)")]),
+        ("지원 기기", [("지원 사이니지", "앱에 VXT Player가 있는 삼성 사이니지"),
+                   ("VXT Player 설치 환경", "Tizen 6.5 이상(Flip용 Tizen 7.0)"),
+                   ("최소 펌웨어", "Tizen 6.5 기준 버전 1090"),
+                   ("관리 기기", "웹브라우저를 사용할 수 있는 모바일/PC")]),
+        ("계정·체험", [("로그인", "삼성 계정 기반(본인의 삼성 계정 필요)"),
+                   ("무료 체험판", "최대 5개 라이선스"),
+                   ("VXT Player 앱", "추가 비용 없이 사이니지 앱 메뉴에서 다운로드")]),
+    ]
+    nspec = sum(len(r) for _, r in SPEC)
+    specs = (
+        '<section class="fp-specs" id="specs"><div class="fp-wrap"><div class="fp-spec-heading"><div><p class="fp-eyebrow">SPECIFICATIONS</p><h2>스펙</h2></div></div>'
+        f'<div class="fp-spec-bar"><strong>{d["model"]}</strong><span>{esc(d["name"])} · {nspec}개 항목</span></div>'
+        f'<div>{flip_spec_html({"specs": SPEC})}</div>'
+        '<p class="fp-footnote fp-spec-source">* 삼성전자 공식 제품 페이지의 스펙 항목에는 제품명(VXT CMS)만 공개되어 있습니다. 위 표는 같은 페이지의 본문과 FAQ에 적힌 내용을 항목별로 모은 것입니다. '
+        f'제품 사양은 변경될 수 있습니다. <a href="{d["source"]}" target="_blank" rel="noopener">삼성전자 공식 정보 확인 ↗</a></p></div></section>'
+    )
+
+    b, mn, tr, w = d["brochure"], d["manual"], d["trial"], d["warranty"]
+
+    def banner(x, dark):
+        return (
+            f'<div class="vx-banner{" dark" if dark else ""}" style="--ar:{x["pc"][1]}/{x["pc"][2]};--arm:{x["mo"][1]}/{x["mo"][2]}">{vxt_picture(x["pc"], x["mo"], x["alt"])}'
+            f'<div class="vx-text"><h3>{br_html(x["title"])}</h3><p class="fp-lead">{br_html(x["desc"])}</p>'
+            f'<a class="vx-btn{" light" if dark else ""}" href="{x["href"]}" target="_blank" rel="noopener">{esc(x["btn"])} ↗</a></div></div>'
+        )
+    resources = (
+        '<section class="vx-resources" id="resources"><div class="fp-wrap"><div class="fp-heading"><p class="fp-eyebrow">BROCHURE · MANUAL · FREE TRIAL</p><h2>브로슈어와 매뉴얼</h2></div>'
+        f'<div class="vx-brochure">{vxt_picture(b["pc"], b["mo"], b["alt"])}<div><h3>{esc(b["title"])}</h3><p class="vx-kind">{esc(b["label"])}</p>'
+        f'<p class="fp-lead">{br_html(b["desc"])}</p><a class="vx-btn" href="{b["href"]}" target="_blank" rel="noopener">{esc(b["btn"])} ↗</a></div></div>'
+        + banner(mn, False) + banner(tr, True)
+        + f'<div class="vx-warranty"><div><b>{esc(w["title"])}</b><p>{esc(w["desc"])}</p></div><a class="vx-btn" href="{w["href"]}" target="_blank" rel="noopener">{esc(w["btn"])} ↗</a></div>'
+        + '<p class="fp-footnote">* 브로슈어·웹 매뉴얼·무료 체험·워런티 정보는 삼성전자 사이트로 연결됩니다.</p></div></section>'
+    )
+    steps = "".join(
+        f'<article><span>{i + 1:02d}</span><h3>{esc(n)}</h3><p>{esc(x).replace(chr(10), "<br>")}</p></article>' for i, (n, x) in enumerate(c["process"])
+    )
+    guide = (
+        '<section class="fp-guide" id="guide"><div class="fp-wrap"><div class="fp-heading"><p class="fp-eyebrow">INSTALLATION WITH YUSEUNG</p>'
+        '<h2>화면 설치부터,<br>콘텐츠 운영 안내까지.</h2><p class="fp-lead">운영할 화면과 콘텐츠 방식을 확인하고<br>VXT CMS에 맞는 구성과 설치를 함께 정합니다.</p></div>'
+        f'<div class="fp-steps">{steps}</div></div></section>'
+    )
+    faq = (
+        '<section class="fp-faq" id="faq"><div class="fp-wrap"><div class="fp-heading"><p class="fp-eyebrow">QUESTIONS &amp; ANSWERS</p><h2>자주 묻는 질문</h2></div>'
+        '<p class="vx-faq-group">삼성전자 VXT CMS FAQ</p><div class="fp-faq-list">'
+        + "".join(f'<details><summary>{esc(q)}<span aria-hidden="true">+</span></summary><p>{br_html(a)}</p></details>' for q, a in d["faq"])
+        + '</div><p class="vx-faq-group">도입 상담 FAQ</p><div class="fp-faq-list">'
+        + "".join(f'<details><summary>{esc(q)}<span aria-hidden="true">+</span></summary>{note}<p>{esc(a)}</p></details>' for q, a, note in c["faq_ours"])
+        + '</div><p class="fp-footnote">* 삼성전자 FAQ는 원문 그대로 옮겼습니다. 비삼성 기기 지원 일정 등 시점이 적힌 내용은 원문 작성 당시 기준이며, 현재 지원 여부는 상담 때 확인해 드립니다.</p></div></section>'
+    )
+    consult = (
+        '<section class="fp-consult" id="consult"><div class="fp-wrap fp-consult-inner"><div><p class="fp-eyebrow">YUSEUNG TOTAL SOLUTION</p>'
+        '<h2>여러 화면의 콘텐츠 운영,<br>VXT CMS로 시작하세요.</h2><p class="fp-consult-text">운영할 화면 수와 설치 공간, 사용 중인 디스플레이를 알려주세요.<br>VXT CMS 도입과 사이니지 설치를 함께 검토하겠습니다.</p></div>'
+        f'<div class="fp-consult-actions"><a href="/#contact" class="fp-light">도입 상담 신청 ↗</a><a class="fp-phone" href="{PHONE_TEL}">{PHONE}</a><span>유승토탈솔루션 대표전화</span></div></div></section>'
+    )
+    source = (
+        f'<div class="fp-source fp-wrap"><p>제품 설명·이미지·영상·FAQ 출처: 삼성전자 공식 VXT CMS(ETC30-VXTCMS) 제품 페이지 '
+        f'<a href="{d["source"]}" target="_blank" rel="noopener">samsung.com ↗</a>. 확인일: {d["checked"]}. 원문 문구는 줄바꿈만 맞추고 그대로 옮겼습니다.</p>'
+        '<p>이미지와 영상은 이해를 돕기 위해 연출된 장면으로 실사용 시 차이가 있을 수 있습니다. 공식 이미지는 제품 이해를 위한 자료로 자사 시공실적이 아닙니다. '
+        '지원 기능과 서비스 조건은 삼성전자 정책에 따라 변경될 수 있습니다.</p>'
+        '<p>사이니지 운영 솔루션 구축 안내는 <a href="/signage-solution/">사이니지 솔루션(VXT) 페이지</a>에서 볼 수 있습니다.</p></div>'
+    )
+    dialogs = (
+        '<dialog id="fp-dialog" aria-label="제품 이미지 크게 보기"><div class="fp-zoom-top"><p>VXT CMS · 대표 이미지</p><button id="fp-zoom-close" type="button" aria-label="크게 보기 닫기">닫기 ×</button></div>'
+        f'<div class="fp-zoom-canvas"><img src="/{VXT_DIR}/{g[0]}" alt="{esc(g[1], quote=True)}" loading="lazy"></div></dialog>'
+        '<dialog id="vx-video" aria-labelledby="vx-video-title"><div class="fp-zoom-top"><p id="vx-video-title"></p><button id="vx-video-close" type="button" aria-label="영상 닫기">닫기 ×</button></div>'
+        '<video id="vx-video-el" controls playsinline preload="none"></video></dialog>'
+    )
+    body = (
+        f'<body class="cat-page flip-page vxt-page">{HEADER}<main id="main" class="fp-main">'
+        '<div class="fp-crumb"><a href="/">홈</a><span>/</span><a href="/#biz">제품</a><span>/</span><a href="/signage-solution/">사이니지 솔루션(VXT)</a><span>/</span><span>VXT CMS</span></div>'
+        + pdp + pnav + "".join(secs) + specs + resources + guide + faq + consult + source + "</main>" + FOOTER
+        + '<a class="floating-contact" href="#consult"><span>↗</span><b>상담문의</b></a>' + dialogs
+        + f'<script>{VXT_JS.strip()}</script></body></html>'
+    )
+    css = FLIP_CSS.strip() + VXT_CSS.strip()
+    page = head(c["title"], c["desc"], url, f'{VXT_DIR}/{d["hero"]["pc"][0]}', "website", ld).replace("</head>", f"<style>{css}</style></head>", 1) + body
+    write("vxt-solution/index.html", page)
+
+
 # ---------------------------------------------------------------- 제품 전체 목록(스마트 LCD 사이니지·LED 사이니지·시스템에어컨 공통)
 # 삼성 스마트 사이니지 전체 목록(all-smart-signage)의 제품·모델을 하나도 빼지 않고 싣는다.
 # 필터 항목 이름은 삼성 화면 그대로, cm 옆에는 항상 삼성 모델명의 인치를 함께 적는다. 가격 없음.
@@ -1932,6 +2260,8 @@ def build_category(slug):
         gallery += f'<p class="cat-more"><a class="text-link" href="/smart-lcd-signage/">스마트 LCD 사이니지 전체 제품 {SMART_COUNT}종 보기 →</a></p>'
     if slug == "led-display":
         gallery += f'<p class="cat-more"><a class="text-link" href="/led-signage/">LED 사이니지 전체 제품 {len(LED["products"])}종 보기 →</a></p>'
+    if slug == "signage-solution":
+        gallery += '<p class="cat-more"><a class="text-link" href="/vxt-solution/">삼성 VXT CMS 제품 상세 보기 →</a></p>'
     if slug == "system-aircon":
         gallery += f'<p class="cat-more"><a class="text-link" href="/system-air-conditioner/">시스템에어컨 전체 제품 {len(AIR["products"])}종 보기 →</a></p>'
     steps = "".join(f"<article><span>{i + 1:02d}</span><h3>{esc(n)}</h3><p>{esc(d)}</p></article>" for i, (n, d) in enumerate(c["process"]))
@@ -2036,7 +2366,7 @@ def build_case_index():
 
 # ---------------------------------------------------------------- sitemap / llms.txt
 def build_sitemap():
-    urls = [("/", "1.0"), ("/ehs.html", "0.7")] + [(f"/{s}/", "0.8") for s in CAT_ORDER] + [("/smart-lcd-signage/", "0.8"), ("/led-signage/", "0.8"), ("/system-air-conditioner/", "0.8"), ("/cases/", "0.7")] + [(f'/cases/{r["id"]}/', "0.6") for r in case_rows]
+    urls = [("/", "1.0"), ("/ehs.html", "0.7")] + [(f"/{s}/", "0.8") for s in CAT_ORDER] + [("/smart-lcd-signage/", "0.8"), ("/led-signage/", "0.8"), ("/system-air-conditioner/", "0.8"), ("/vxt-solution/", "0.8"), ("/cases/", "0.7")] + [(f'/cases/{r["id"]}/', "0.6") for r in case_rows]
     urls += [(detail_url(f, p), "0.6") for f, d in DETAIL.items() if d for p in d["products"]]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{LASTMOD}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
@@ -2065,6 +2395,7 @@ if __name__ == "__main__":
     build_smart_lcd()  # 스마트 LCD 사이니지 전 제품 목록(유형·사이즈·해상도·밝기 필터)
     build_led_signage()  # LED 사이니지 전 제품 목록(삼성 목록 필터 그대로)
     build_system_aircon()  # 시스템에어컨 전 제품 목록(분류별 삼성 목록 필터 그대로)
+    build_vxt()  # VXT 솔루션(삼성 VXT CMS) 전용 상세 페이지
     detail_n = build_details()  # 전 제품 상세(특장점·스펙·설치 안내·FAQ)
     for r in case_rows:
         build_case(r)
