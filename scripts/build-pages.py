@@ -1901,6 +1901,30 @@ if DETAIL["air"]:
         else:
             _keep.append(p)
     DETAIL["air"] = {**DETAIL["air"], "products": _keep}
+# 남겨 둔 제어기·솔루션 상세에서 취급하지 않는 설비(콜드체인·중앙공조·칠러·FCU)를 설명하는 문단과 구성도만 뺀다.
+# {슬러그: {기능 순번: (구성도 이미지 삭제 여부, [desc 에서 지울 문단])}}
+AIR_SCRUB = {
+    "aim-b30n": {7: (True, [])},
+    "aim-b30npp": {7: (True, [])},
+    "sac-solution-ast-bl1a": {
+        2: (True, ["중앙공조 관리효율화\n\n\n냉동기, 공조기의 최적 제어를 통해 중앙공조\n에너지 절감을 실현합니다.\n\n"
+                   "실시간으로 부하 열량을 감지하여, 중앙공조\n시스템 전체의 효율을 개선합니다.\n\n"]),
+        3: (False, ["통합 관제 화면\n\n\n개별/중앙공조 통합 관리가 단일 화면으로\n가능한 ONE VIEW 관제 화면으로 운영\n효율성이 뛰어납니다.\n\n"]),
+    },
+    "sac-solution-aim-d01an": {
+        0: (False, ["DVM Chiller 제어 및 모니터링\n· DMS2.5에서는 DVM CHILLER와 FCU kit를 함께 제어 및 모니터링\n"
+                    "· DMS2.5의 “복합공조 로직”을 이용하여 DVM Chiller와 FCU kit의 동작을 연동\n\n"]),
+    },
+}
+if DETAIL["air"]:
+    for p in DETAIL["air"]["products"]:
+        for _i, (_noimg, _cuts) in AIR_SCRUB.get(p["slug"], {}).items():
+            _f = p["features"][_i]
+            if _noimg:
+                _f["img"] = None
+            for _c in _cuts:
+                assert _c in _f["head"]["desc"], (p["slug"], _i, _c[:20])
+                _f["head"]["desc"] = _f["head"]["desc"].replace(_c, "")
 
 
 def detail_url(fam, p):
