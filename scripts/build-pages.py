@@ -14,7 +14,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 SITE = "https://jb2b.co.kr"
-LASTMOD = "2026-12-06"
+LASTMOD = "2026-12-06"  # git 기록을 못 읽을 때만 쓰는 기본 날짜
 ASSET_V = "20261221"
 PHONE = "054-472-6678"
 PHONE_TEL = "tel:0544726678"
@@ -1942,14 +1942,15 @@ def detail_text(s):
     return esc(s).replace("\n", "<br>")
 
 
-def detail_picture(i, cls=""):
+def detail_picture(i, cls="", fallback=""):
+    """fallback: 원문 alt 가 빈 내용 이미지에 넣을 짧은 설명(장식 이미지는 빈 값 유지)"""
     if not i or not i.get("pc"):
         return ""
     if i.get("video"):
         return (f'<video class="dt-video {cls}" src="/{i["video"]}" poster="/{i["pc"]}" width="{i["w"]}" height="{i["h"]}" muted loop playsinline '
                 f'preload="none" aria-label="{esc(i.get("alt") or "제품 기능 소개 영상", quote=True)}"></video>')
     src = f'<source media="(max-width:700px)" srcset="/{i["mo"]}">' if i.get("mo") else ""
-    return (f'<picture class="{cls}">{src}<img src="/{i["pc"]}" alt="{esc(i.get("alt") or "", quote=True)}" width="{i["w"]}" height="{i["h"]}" '
+    return (f'<picture class="{cls}">{src}<img src="/{i["pc"]}" alt="{esc(i.get("alt") or fallback, quote=True)}" width="{i["w"]}" height="{i["h"]}" '
             'loading="lazy" decoding="async"></picture>')
 
 
@@ -1973,7 +1974,7 @@ def detail_merge(feats):
     return merged
 
 
-def detail_features(feats):
+def detail_features(feats, pname=""):
     merged = detail_merge(feats)
     total = len(merged)
     secs = []
@@ -1990,7 +1991,9 @@ def detail_features(feats):
                 + (f'<p class="fp-sub">{detail_text(h["below"])}</p>' if h["below"] else "")
                 + (f'<p class="fp-lead">{detail_text(h["desc"])}</p>' if h["desc"] else "") + "</div>"
             )
-        media = detail_picture(c["img"], "dt-feature-img") if c["img"] else ""
+        title = re.sub(r"\s+", " ", h["title"] or "").strip()
+        alt = f"{pname} {title}".strip() if title else f"{pname} 기능 소개 이미지".strip()
+        media = detail_picture(c["img"], "dt-feature-img", alt) if c["img"] else ""
         items = ""
         if c["items"]:
             cards = []
@@ -2087,7 +2090,7 @@ def build_detail(fam, p, checked):
         '<nav aria-label="제품 상세 메뉴"><a class="active" href="#features">특장점</a><a href="#specs">스펙</a><a href="#guide">설치 안내</a><a href="#faq">FAQ</a></nav>'
         '<a href="#consult" class="fp-nav-consult">견적문의</a></div></div>'
     )
-    secs = detail_features(p["features"])
+    secs = detail_features(p["features"], name)
     model_opts = "".join(
         f'<option value="{esc(m["model"], quote=True)}"{" selected" if m is dm else ""}>{esc(olabel(m) + m["model"])}</option>' for m in models)
     spec_html = flip_spec_html(dm) if dm["specs"] else '<p class="dt-nospec">삼성전자 제품 페이지에 공개된 사양표가 없습니다.</p>'
@@ -2144,8 +2147,13 @@ def build_detail(fam, p, checked):
         org,
         {"@context": "https://schema.org", "@type": "ProductGroup", "@id": url + "#product", "name": f"삼성 {name}", "brand": {"@type": "Brand", "name": "Samsung"},
          "productGroupID": p["id"], "description": desc, "url": url, "image": f'{SITE}/{g0[0][0]}',
+         "isRelatedTo": {"@id": url + "#service"},
          "hasVariant": [{"@type": "Product", "name": f'{name} {m["model"]}', "sku": m["model"], "model": m["model"],
                          "image": f'{SITE}/{m["gallery"][0][0]}', "url": f'{url}?model={m["model"]}'} for m in models]},
+        # 판매처 연결: 가격이 없어 offers 대신 판매·설치 서비스(provider = 회사)를 두고 제품과 isRelatedTo 로 잇는다.
+        {"@context": "https://schema.org", "@type": "Service", "@id": url + "#service", "name": f"삼성 {name} 판매·설계·시공",
+         "serviceType": f'{F["list_label"]} 판매·설계·시공', "url": url, "provider": {"@id": BUSINESS["@id"]},
+         "areaServed": {"@type": "Country", "name": "대한민국"}, "isRelatedTo": {"@id": url + "#product"}},
         {"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in F["faq"]]},
         breadcrumb_ld([("홈", "/"), (F["list_label"], f'/{F["list"]}/'), (name, path)]),
@@ -2227,7 +2235,7 @@ for c in cases:
         "id": cid, "title": c["title"], "place": d.get("place") or c.get("place", ""), "year": d.get("year") or c.get("year", ""),
         "tags": d.get("tags") or c.get("tags", []), "summary": d.get("summary") or c.get("note", ""), "note": c.get("note", ""),
         "cover": cover, "gallery": list(d.get("gallery") or []), "sections": d.get("sections") or [],
-        "products": mt["products"], "region": mt["region"], "order": len(case_rows),
+        "products": mt["products"], "region": mt["region"], "facts": mt.get("facts") or {}, "order": len(case_rows),
     })
 for r in case_rows:
     assert r["cover"] and os.path.exists(r["cover"]), r["id"]
@@ -2385,11 +2393,11 @@ def build_case(r):
             f'<a href="/{u}"><img src="/{u}" alt="{esc(r["title"], quote=True)} 현장 {i + 1}"{dims(u)} loading="lazy"></a>' for i, u in enumerate(gal)
         ) + "</div>"
     tags = "".join(f"<span>{esc(t)}</span>" for t in r["tags"])
-    facts = (
-        '<dl class="case-facts">'
-        f'<dt>현장</dt><dd>{esc(r["title"])}</dd><dt>위치·구분</dt><dd>{esc(r["place"])}</dd><dt>연도</dt><dd>{esc(r["year"])}</dd>'
-        f'<dt>품목</dt><dd>{product_links(r)}</dd><dt>시공·납품</dt><dd>(주)유승토탈솔루션</dd></dl>'
-    )
+    # 모든 사례가 같은 순서·이름으로 보이게 한다. 자료에 없는 값(빈 칸)은 줄째 숨긴다.
+    fx = r["facts"]
+    rows = [("현장", esc(r["title"])), ("설치 장소", esc(fx.get("place", ""))), ("건물 용도", esc(fx.get("use", ""))),
+            ("설치 제품", esc(fx.get("products", ""))), ("시공 연도", esc(r["year"])), ("품목", product_links(r)), ("시공·납품", "(주)유승토탈솔루션")]
+    facts = '<dl class="case-facts">' + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows if v) + "</dl>"
     pool = [x for x in cases_for(r["products"][0]) if x["id"] != r["id"]][:3]
     related = ""
     if pool:
@@ -2440,11 +2448,54 @@ def build_case_index():
 
 
 # ---------------------------------------------------------------- sitemap / llms.txt
+def page_file(u):
+    """사이트 주소 → 저장소 안 HTML 파일 경로"""
+    if u == "/":
+        return "index.html"
+    if u.endswith(".html"):
+        return u.lstrip("/")
+    return u.strip("/") + "/index.html"
+
+
+def git_lastmod():
+    """파일별 마지막 커밋 날짜. 아직 커밋하지 않은(내용이 바뀐) 파일은 오늘 날짜."""
+    import subprocess
+    from datetime import date
+
+    def git(*args):
+        return subprocess.run(["git", *args], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+
+    dates = {}
+    try:
+        cur = None
+        for line in git("-c", "core.quotepath=off", "log", "--format=@%cs", "--name-only").splitlines():
+            if line.startswith("@"):
+                cur = line[1:]
+            elif line and line not in dates:
+                dates[line] = cur  # 최신 커밋부터 나오므로 처음 본 날짜가 마지막 수정일
+        changed = git("-c", "core.quotepath=off", "diff", "--ignore-cr-at-eol", "--name-only", "HEAD").split()
+        changed += git("-c", "core.quotepath=off", "ls-files", "--others", "--exclude-standard").split()
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    today = date.today().isoformat()
+    for p in changed:
+        dates[p] = today
+    return dates
+
+
 def build_sitemap():
+    """lastmod = 페이지 파일의 실제 최종 수정일(git 기준). 홈은 화면을 그리는 content.json·app.js 수정일도 함께 본다."""
+    dates = git_lastmod()
+
+    def lastmod(u):
+        files = [page_file(u)] + (["content.json", "app.js"] if u == "/" else [])
+        found = [dates[x] for x in files if dates and dates.get(x)]
+        return max(found) if found else LASTMOD
+
     urls = [("/", "1.0"), ("/ehs.html", "0.7")] + [(f"/{s}/", "0.8") for s in CAT_ORDER] + [("/smart-lcd-signage/", "0.8"), ("/led-signage/", "0.8"), ("/system-air-conditioner/", "0.8"), ("/vxt-solution/", "0.8"), ("/cases/", "0.7")] + [(f'/cases/{r["id"]}/', "0.6") for r in case_rows]
     urls += [(detail_url(f, p), "0.6") for f, d in DETAIL.items() if d for p in d["products"]]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    xml += "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{LASTMOD}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
+    xml += "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{lastmod(u)}</lastmod><priority>{p}</priority></url>\n" for u, p in urls)
     xml += "</urlset>\n"
     write("sitemap.xml", xml)
 
@@ -2461,6 +2512,36 @@ def build_llms():
     write("llms.txt", s)
 
 
+def build_ehs_ld():
+    """손으로 쓴 ehs.html 의 구조화 데이터(회사정보·서비스·FAQ·이동경로)를 다른 품목 페이지와 같은 형식으로 채운다.
+    FAQ 는 화면에 보이는 질문·답을 그대로 읽어 쓴다(본문을 고치면 다음 빌드 때 함께 바뀜)."""
+    f = "ehs.html"
+    s = open(f, encoding="utf-8").read()
+    url = f"{SITE}/ehs.html"
+    faq = []
+    for q, a in re.findall(r"<details><summary>(.*?)</summary><p>(.*?)</p></details>", s, re.S):
+        q = html.unescape(re.sub(r"<span[^>]*>.*?</span>|<[^>]+>", "", q)).strip()
+        a = html.unescape(re.sub(r"<[^>]+>", "", a)).strip()
+        faq.append((q, a))
+    assert faq, "ehs.html FAQ 를 찾지 못함"
+    desc = re.search(r'<meta name="description" content="([^"]*)"', s).group(1)
+    org = {k: v for k, v in BUSINESS.items() if k not in ("address",)}
+    ld = [
+        org,
+        {"@context": "https://schema.org", "@type": "Service", "@id": url + "#service", "name": "삼성 EHS 히트펌프 보일러 판매·설계·시공",
+         "serviceType": "히트펌프 보일러 판매·설계·시공", "description": html.unescape(desc), "url": url, "provider": {"@id": BUSINESS["@id"]},
+         "areaServed": {"@type": "Country", "name": "대한민국"}, "image": f"{SITE}/assets/ehs/front.webp"},
+        {"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+        breadcrumb_ld([("홈", "/"), ("EHS 히트펌프 보일러", "/ehs.html")]),
+    ]
+    s = re.sub(r'<script type="application/ld\+json">.*?</script>', "", s, flags=re.S)
+    canon = f'<link rel="canonical" href="{url}">'
+    assert s.count(canon) == 1
+    s = s.replace(canon, canon + "".join(ldjson(o) for o in ld))
+    write(f, s)
+
+
 if __name__ == "__main__":
     for slug in CAT_ORDER:
         if slug == "flip-pro":
@@ -2475,6 +2556,7 @@ if __name__ == "__main__":
     for r in case_rows:
         build_case(r)
     build_case_index()
+    build_ehs_ld()
     build_sitemap()
     build_llms()
     print(f"OK: 품목 {len(CAT_ORDER)}개, 사례 {len(case_rows)}개, 상세 {detail_n}")
