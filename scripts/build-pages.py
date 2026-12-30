@@ -18,6 +18,7 @@ LASTMOD = "2026-12-06"  # git 기록을 못 읽을 때만 쓰는 기본 날짜
 ASSET_V = "20261221"
 PHONE = "054-472-6678"
 PHONE_TEL = "tel:0544726678"
+HOURS = "영업시간 평일 10:00~19:00 · 토 11:00~16:00 · 일요일·공휴일 휴무"  # 구조화 데이터는 index.html 회사정보의 openingHoursSpecification
 EMAIL = "samsungdk@daum.net"
 esc = html.escape
 
@@ -386,7 +387,8 @@ FOOTER = (
     '<a class="back-top" href="#main" aria-label="맨 위로">↑</a></div>'
     f'<nav class="footer-products" aria-label="품목별 안내">{drop_links()}</nav>'
     '<div class="footer-info"><p>(주)유승토탈솔루션 <span>대표이사 정규원</span><span>사업자등록번호 513-81-47397</span><span>통신판매업신고 2015-경북구미-0242</span></p>'
-    f'<p>경북 구미시 1공단로 197-3 파라디아 상가 402호 <span>대표전화 <a href="{PHONE_TEL}">{PHONE}</a></span><span>이메일 <a href="mailto:{EMAIL}">{EMAIL}</a></span></p></div>'
+    f'<p>경북 구미시 1공단로 197-3 파라디아 상가 402호 <span>대표전화 <a href="{PHONE_TEL}">{PHONE}</a></span><span>이메일 <a href="mailto:{EMAIL}">{EMAIL}</a></span></p>'
+    f'<p>{HOURS}</p></div>'
     '<div class="footer-bottom"><span>© 2026 YUSEUNG TOTAL SOLUTION. All rights reserved.</span><span>Yuseung Total Solution</span></div></div></footer>'
 )
 
