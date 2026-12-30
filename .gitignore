@@ -146,3 +146,8 @@
 /assets/system-aircon/*/*
 !/assets/system-aircon/*/*.webp
 !/assets/system-aircon/*/*.mp4
+
+# EHS 페이지 스타일(인라인에서 분리), IndexNow 키 파일과 전송 스크립트
+!/ehs.css
+!/de6d8cd4a0a902081a5c3c5dc1c805fe.txt
+!/scripts/indexnow.py
